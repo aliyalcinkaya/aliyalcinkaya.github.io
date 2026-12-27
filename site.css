@@ -1912,10 +1912,17 @@ a.repo-row:hover {
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 12px;
   font-family: var(--font-mono);
   font-size: 11px;
   color: var(--ink-dim);
+}
+
+.footer-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
 }
 
 .footer-inner a:hover {
@@ -2000,19 +2007,22 @@ a.repo-row:hover {
     grid-template-columns: minmax(0, 1fr);
   }
   .header-inner {
-    padding: 10px 14px;
+    min-height: 54px;
+    padding: 8px 14px;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 8px;
   }
   .header-left {
-    width: 100%;
+    flex: 1 1 auto;
     justify-content: space-between;
-    flex-wrap: wrap;
     gap: 10px;
   }
   .header-right {
-    width: 100%;
+    width: auto;
     justify-content: flex-end;
+  }
+  .header-right:has(#mini-audio-pill[hidden]) {
+    display: none;
   }
   .page-main {
     padding: 14px 14px 28px;
@@ -2041,11 +2051,26 @@ a.repo-row:hover {
   .feed-select-btn {
     width: 100%;
   }
-  .exp-table .col-date {
+  .exp-table thead,
+  .exp-table .col-source,
+  .exp-table .col-type,
+  .exp-table .col-date,
+  .exp-table .col-action {
     display: none;
   }
-  .exp-table td,
-  .exp-table thead th {
-    padding: 10px 12px;
+  .exp-table td {
+    padding: 13px 14px;
+  }
+  .exp-row-main {
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .exp-table tbody tr.is-clickable:active {
+    background: var(--surface-hover);
+  }
+  .footer-inner {
+    padding: 14px;
+    flex-direction: column;
+    align-items: flex-start;
   }
 }

@@ -300,8 +300,8 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
                 </div>
               </div>
             </td>
-            <td>${sourceBadge(item.source)}</td>
-            <td>${typeBadge(item.type, item)}</td>
+            <td class="col-source">${sourceBadge(item.source)}</td>
+            <td class="col-type">${typeBadge(item.type, item)}</td>
             <td class="col-date">${esc(item.date)}</td>
             <td class="col-action"><div class="exp-row-actions">${primaryBtn}${extBtn}</div></td>
           </tr>
