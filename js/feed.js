@@ -148,9 +148,12 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
   function openItem(item) {
     if (!item) return;
     if (item.kind === "experiment" && item.demoPath) {
+      const isBook = String(item.demoPath).includes("choose-your-own-adventure");
       openModal({
         title: item.title,
         url: item.demoPath,
+        slug: item.rawSlug || item.slug,
+        kind: isBook ? "book" : "experiment",
         fullscreen: true,
       });
       return;
@@ -347,7 +350,7 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
 
     const playDetailBtn = detailArticle.querySelector("#detail-play-track");
     if (playDetailBtn) {
-      playDetailBtn.addEventListener("click", () => player?.toggleTrackById?.(item.trackId));
+      playDetailBtn.addEventListener("click", () => player?.toggleTrackById?.(item.trackId, "post_detail"));
     }
     const visualDetailBtn = detailArticle.querySelector("#detail-open-visual");
     if (visualDetailBtn) {
@@ -356,7 +359,14 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
     const launchEl = detailArticle.querySelector("#detail-launch-exp");
     if (launchEl) {
       launchEl.addEventListener("click", () => {
-        openModal({ title: item.title, url: item.demoPath, fullscreen: true });
+        const isBook = String(item.demoPath || "").includes("choose-your-own-adventure");
+        openModal({
+          title: item.title,
+          url: item.demoPath,
+          slug: item.rawSlug || item.slug,
+          kind: isBook ? "book" : "experiment",
+          fullscreen: true,
+        });
       });
     }
 
@@ -374,6 +384,7 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
           : `<div></div>`
       }
     `;
+    return item;
   }
 
   function toggleDropdown(trigger, menu) {

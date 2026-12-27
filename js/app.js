@@ -1,6 +1,7 @@
 import { initPlayerWidget } from "./player-widget.js";
 import { renderVelocitySection } from "./velocity.js";
 import { initFeed } from "./feed.js";
+import { initOutboundTracking, trackExperimentOpen, trackPageView } from "./tracking.js";
 
 function esc(str) {
   return String(str ?? "")
@@ -70,7 +71,7 @@ function initModal() {
     }
   });
 
-  function openModal({ title, url, onClose, fullscreen = true }) {
+  function openModal({ title, url, onClose, fullscreen = true, slug = null, kind = "experiment" }) {
     titleEl.textContent = title || "Visual Stage";
     openTab.href = url;
     frame.src = url;
@@ -79,6 +80,12 @@ function initModal() {
     document.body.style.overflow = "hidden";
     modal.hidden = false;
     frame.focus();
+    trackExperimentOpen({
+      slug,
+      title: title || "Visual Stage",
+      demoPath: url,
+      kind,
+    });
   }
 
   closeBtn.addEventListener("click", closeModal);
@@ -284,6 +291,7 @@ async function loadJson(path) {
 async function boot() {
   initTheme();
   initTooltips();
+  initOutboundTracking();
   const { openModal } = initModal();
 
   const player = initPlayerWidget({ openModal });
@@ -302,11 +310,16 @@ async function boot() {
   const router = createRouter({
     onRoute: (section, slug, presetSource) => {
       if (!feedApi) return;
+      let pageTitle = "Ali Yalcin Kaya";
       if (section === "post" && slug) {
-        feedApi.renderPostDetail(slug);
-      } else if (section === "feed" && presetSource) {
-        feedApi.filterBySource(presetSource);
+        const item = feedApi.renderPostDetail(slug);
+        if (item?.title) pageTitle = `${item.title} · Ali Yalcin Kaya`;
+      } else if (section === "feed") {
+        pageTitle = "Feed · Ali Yalcin Kaya";
+        if (presetSource) feedApi.filterBySource(presetSource);
       }
+      document.title = pageTitle;
+      trackPageView({ section, slug, title: pageTitle });
     },
   });
 

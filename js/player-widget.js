@@ -1,5 +1,6 @@
 import { tracks as publishedTracks } from "../tracks.js";
 import { createListeningStats } from "../listening-stats.js";
+import { trackAudioPlay } from "./tracking.js";
 
 const spore = {
   title: "Spore",
@@ -69,6 +70,9 @@ export function initPlayerWidget({ openModal }) {
   let visualEnabled = false;
   let activeSketch;
   let hasInteracted = false;
+  let pendingPlayTrigger = "deck";
+  let lastLoggedTrackKey = null;
+  let lastPausedAt = 0;
 
   audio.volume = 1;
   audio.muted = false;
@@ -189,6 +193,21 @@ export function initPlayerWidget({ openModal }) {
       if (audio.muted) audio.muted = false;
       if (audio.volume === 0) audio.volume = 0.85;
       await audio.play();
+      const activeTrack = tracks[current];
+      const trackKey = activeTrack?.id || activeTrack?.title || String(current);
+      const isFreshPlay =
+        trackKey !== lastLoggedTrackKey ||
+        audio.currentTime < 2 ||
+        (lastPausedAt > 0 && Date.now() - lastPausedAt > 30000);
+      if (activeTrack && isFreshPlay) {
+        lastLoggedTrackKey = trackKey;
+        lastPausedAt = 0;
+        trackAudioPlay({
+          trackId: activeTrack.id || "local",
+          trackTitle: activeTrack.title,
+          trigger: pendingPlayTrigger,
+        });
+      }
       if (!visualEnabled && !reducedMotion.matches) {
         visualEnabled = true;
         syncVisualStage();
@@ -201,11 +220,14 @@ export function initPlayerWidget({ openModal }) {
     updateUI();
   }
 
-  function togglePlayback() {
+  function togglePlayback(trigger = "deck") {
     hasInteracted = true;
-    if (audio.paused || audio.ended) startPlayback();
-    else {
+    if (audio.paused || audio.ended) {
+      pendingPlayTrigger = trigger;
+      startPlayback();
+    } else {
       audio.pause();
+      lastPausedAt = Date.now();
       updateUI();
     }
   }
@@ -226,7 +248,8 @@ export function initPlayerWidget({ openModal }) {
     state.style.fontSize = "10.5px";
     btn.append(left, state);
     btn.addEventListener("click", () => {
-      if (idx === current) togglePlayback();
+      pendingPlayTrigger = "deck_queue";
+      if (idx === current) togglePlayback("deck_queue");
       else selectTrack(idx, true);
     });
     queueEl.append(btn);
@@ -268,15 +291,24 @@ export function initPlayerWidget({ openModal }) {
     updateUI();
   });
 
-  playBtn.addEventListener("click", togglePlayback);
-  miniPill.addEventListener("click", togglePlayback);
-  stagePlayOverlay.addEventListener("click", togglePlayback);
+  playBtn.addEventListener("click", () => togglePlayback("deck"));
+  miniPill.addEventListener("click", () => togglePlayback("mini_player"));
+  stagePlayOverlay.addEventListener("click", () => togglePlayback("stage"));
 
-  prevBtn.addEventListener("click", () => selectTrack(current - 1, !audio.paused));
-  nextBtn.addEventListener("click", () => selectTrack(current + 1, !audio.paused));
+  prevBtn.addEventListener("click", () => {
+    pendingPlayTrigger = "deck_prev";
+    selectTrack(current - 1, !audio.paused);
+  });
+  nextBtn.addEventListener("click", () => {
+    pendingPlayTrigger = "deck_next";
+    selectTrack(current + 1, !audio.paused);
+  });
   audio.addEventListener("ended", () => {
-    if (current + 1 < tracks.length) selectTrack(current + 1, true);
-    else updateUI();
+    lastLoggedTrackKey = null;
+    if (current + 1 < tracks.length) {
+      pendingPlayTrigger = "autoplay_next";
+      selectTrack(current + 1, true);
+    } else updateUI();
   });
 
   seek.addEventListener("input", () => {
@@ -315,6 +347,8 @@ export function initPlayerWidget({ openModal }) {
     openModal({
       title: `${sketch.title} — ${tracks[current]?.title ?? ""}`,
       url,
+      slug: tracks[current]?.id || sketch.title.toLowerCase(),
+      kind: "visualizer",
       onClose: () => {
         if (wasInline) {
           visualEnabled = true;
@@ -342,14 +376,16 @@ export function initPlayerWidget({ openModal }) {
         playing: !audio.paused && !audio.ended,
       };
     },
-    toggleTrackById(id) {
+    toggleTrackById(id, trigger = "feed") {
       const idx = tracks.findIndex(t => t.id === id);
       if (idx < 0) return;
-      if (idx === current) togglePlayback();
+      pendingPlayTrigger = trigger;
+      if (idx === current) togglePlayback(trigger);
       else selectTrack(idx, true);
     },
     openTrackVisualById(id) {
       const idx = tracks.findIndex(t => t.id === id);
+      pendingPlayTrigger = "post_detail";
       if (idx >= 0 && idx !== current) selectTrack(idx, true);
       else if (audio.paused) startPlayback();
       expandBtn.click();
