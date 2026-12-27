@@ -60,6 +60,16 @@ function initModal() {
     if (cb) cb();
   }
 
+  frame.addEventListener("load", () => {
+    if (!modal.hidden && frame.src && frame.src !== "about:blank") {
+      try {
+        frame.contentWindow?.focus();
+      } catch {
+        // Ignore cross-origin focus restrictions
+      }
+    }
+  });
+
   function openModal({ title, url, onClose, fullscreen = true }) {
     titleEl.textContent = title || "Visual Stage";
     openTab.href = url;
@@ -68,7 +78,7 @@ function initModal() {
     modal.classList.toggle("is-fullscreen", Boolean(fullscreen));
     document.body.style.overflow = "hidden";
     modal.hidden = false;
-    closeBtn.focus();
+    frame.focus();
   }
 
   closeBtn.addEventListener("click", closeModal);

@@ -1527,6 +1527,7 @@ a.repo-row:hover {
   height: 40px;
   border-radius: 7px;
   border: 1px solid var(--border);
+  object-fit: cover;
   display: block;
   flex: none;
 }

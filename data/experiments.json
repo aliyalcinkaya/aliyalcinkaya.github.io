@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "slug": "the-light-below",
+      "title": "The Light Below (Choose Your Own Adventure)",
+      "date": "2026-12-27",
+      "category": "interactive",
+      "status": "Playable",
+      "statusTone": "green",
+      "icon": "experiments/choose-your-own-adventure/cover.jpg",
+      "summary": "Six hundred metres down, a lighthouse flickers on and your own voice warns you over the radio. Illustrated interactive branching story with keyboard controls and optional narration.",
+      "demoPath": "experiments/choose-your-own-adventure/the-light-below.html",
+      "sourceUrl": "https://github.com/aliyalcinkaya/choose-your-own-adventure-books",
+      "stack": ["Interactive Fiction", "HTML", "Audio Narration"]
+    },
+    {
+      "slug": "the-light-below-styles",
+      "title": "The Light Below — Three Illustration Styles",
+      "date": "2026-12-27",
+      "category": "interactive",
+      "status": "Playable",
+      "statusTone": "green",
+      "icon": "assets/icons/oss-cyoa.svg",
+      "summary": "Interactive style study playing the same branching deep-sea story across Pulp Comic, Painted Film, and Noir Manga with sound effects.",
+      "demoPath": "experiments/choose-your-own-adventure/styles.html",
+      "sourceUrl": "https://github.com/aliyalcinkaya/choose-your-own-adventure-books",
+      "stack": ["Interactive Fiction", "Style Study", "Sound FX"]
+    },
+    {
       "slug": "audio-reactive-stage",
       "title": "Audio-Reactive WebGL Stage",
       "date": "2026-11-26",
