@@ -3,6 +3,21 @@
   "private": true,
   "type": "module",
   "engines": { "node": ">=24" },
-  "scripts": { "start": "node server.js", "stats": "node server.js --stats" },
-  "dependencies": { "sirv": "3.0.2" }
+  "scripts": {
+    "start": "node server.js",
+    "stats": "node server.js --stats",
+    "sync:github": "node scripts/sync-github-stats.mjs",
+    "sync:sites": "node scripts/sync-sites-content.mjs",
+    "import:kayayalcin": "node scripts/import-kayayalcin-tumblr.mjs && node scripts/build-bookmarks.mjs",
+    "import:twitter": "node scripts/import-twitter-bookmarks.mjs",
+    "build:posts": "node scripts/build-bookmarks.mjs",
+    "build:bookmarks": "node scripts/build-bookmarks.mjs",
+    "post": "node scripts/add-bookmark.mjs",
+    "bookmark": "node scripts/add-bookmark.mjs",
+    "sync": "node scripts/sync-sites-content.mjs && node scripts/build-bookmarks.mjs && node scripts/sync-github-stats.mjs",
+    "build": "node scripts/sync-sites-content.mjs && node scripts/build-bookmarks.mjs && node scripts/sync-github-stats.mjs"
+  },
+  "dependencies": {
+    "sirv": "3.0.2"
+  }
 }

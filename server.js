@@ -121,18 +121,36 @@ async function handleApi(req, res, pathname) {
 }
 
 const files = new Set([
-  "/", "/index.html", "/about.html", "/site.css", "/player.js", "/tracks.js",
-  "/listening-stats.js", "/scene.js", "/track-timing.js", "/visual-audio.js",
-  "/visual-stage.js", "/codevember-scene.js",
+  "/",
+  "/index.html",
+  "/about.html",
+  "/site.css",
+  "/tracks.js",
+  "/listening-stats.js",
+  "/scene.js",
+  "/track-timing.js",
+  "/visual-audio.js",
+  "/codevember-scene.js",
+  "/robots.txt",
+  "/sitemap.xml",
 ]);
+const allowedPrefixes = ["/assets/", "/js/", "/data/", "/experiments/"];
 const staticFiles = sirv(root, { dev: true, dotfiles: false });
 const notFound = res => sendJson(res, 404, { error: "Not found" });
+
 const server = createServer(async (req, res) => {
   try {
     const pathname = decodeURIComponent(new URL(req.url, "http://localhost").pathname);
     if (pathname.includes("\\") || pathname.split("/").some(part => part.startsWith("."))) return notFound(res);
     if (pathname.startsWith("/api/")) return await handleApi(req, res, pathname);
-    if (["GET", "HEAD"].includes(req.method) && (files.has(pathname) || pathname.startsWith("/assets/"))) {
+    if (
+      ["GET", "HEAD"].includes(req.method) &&
+      (files.has(pathname) || allowedPrefixes.some(prefix => pathname.startsWith(prefix)))
+    ) {
+      if (pathname.startsWith("/assets/music/")) {
+        res.setHeader("Accept-Ranges", "bytes");
+        res.setHeader("Cache-Control", "public, max-age=3600");
+      }
       return staticFiles(req, res, () => notFound(res));
     }
     notFound(res);
@@ -142,6 +160,7 @@ const server = createServer(async (req, res) => {
     else res.end();
   }
 });
+
 const port = Number(process.env.PORT ?? 8274);
 const host = process.env.HOST ?? "127.0.0.1";
-server.listen(port, host, () => console.log(`Music site listening on http://${host}:${port}`));
+server.listen(port, host, () => console.log(`Site listening on http://${host}:${port}`));

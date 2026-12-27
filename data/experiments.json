@@ -1,0 +1,121 @@
+{
+  "items": [
+    {
+      "slug": "audio-reactive-stage",
+      "title": "Audio-Reactive WebGL Stage",
+      "date": "2026-11-26",
+      "category": "interactive",
+      "status": "Live",
+      "statusTone": "green",
+      "icon": "assets/icons/oss-studio.svg",
+      "summary": "Interactive Three.js generative sketches (Tesseract, Spore, Feather) synchronized to original track BPM and cue transitions.",
+      "demoPath": "experiments/audio-reactive-stage/index.html",
+      "sourceUrl": "https://github.com/aliyalcinkaya/aliyalcinkaya.github.io",
+      "stack": ["Three.js", "WebGL", "Audio Sync"]
+    },
+    {
+      "slug": "interactive-light-canvas",
+      "title": "Interactive Light Canvas",
+      "date": "2026-05-23",
+      "category": "interactive",
+      "status": "Live",
+      "statusTone": "green",
+      "icon": "assets/icons/oss-canvas.svg",
+      "summary": "Real-time HTML5 Canvas dynamic light field responding to pointer movement and ambient motion.",
+      "demoPath": "experiments/interactive-light-canvas/index.html",
+      "sourceUrl": null,
+      "stack": ["Canvas", "JavaScript", "CSS"]
+    },
+    {
+      "slug": "liquid-gradient-css",
+      "title": "Liquid CSS Gradient",
+      "date": "2026-05-24",
+      "category": "interactive",
+      "status": "Live",
+      "statusTone": "green",
+      "icon": "assets/icons/oss-gradient.svg",
+      "summary": "Fluid organic color-field animation crafted purely in CSS gradients and blend layers.",
+      "demoPath": "experiments/liquid-gradient-css/index.html",
+      "sourceUrl": null,
+      "stack": ["CSS", "Motion"]
+    },
+    {
+      "slug": "apple-glass-css",
+      "title": "macOS Liquid Glass Effect",
+      "date": "2025-06-11",
+      "category": "interactive",
+      "status": "Live",
+      "statusTone": "green",
+      "icon": "assets/icons/oss-glass.svg",
+      "summary": "Optical glass distortion and specular lighting experiment using SVG feTurbulence and backdrop filters.",
+      "demoPath": "experiments/apple-glass-css/index.html",
+      "sourceUrl": null,
+      "stack": ["SVG Filters", "CSS"]
+    },
+    {
+      "slug": "studio-local",
+      "title": "studio-local",
+      "date": "2026-12-26",
+      "category": "audio",
+      "status": "Prototype",
+      "statusTone": "vermilion",
+      "icon": "assets/icons/oss-studio.svg",
+      "summary": "Local music video editor with waveform timeline, storyboard, beat markers, subtitles, and MP4 or Blender export.",
+      "demoPath": null,
+      "sourceUrl": "https://github.com/aliyalcinkaya/studio-local",
+      "stack": ["TypeScript", "FFmpeg", "Blender"]
+    },
+    {
+      "slug": "data-rack",
+      "title": "data-rack",
+      "date": "2026-12-26",
+      "category": "data",
+      "status": "Component",
+      "statusTone": "teal",
+      "icon": "assets/icons/oss-rack.svg",
+      "summary": "Modular hardware-rack visualization for marketing data pipelines built with React Flow and Tailwind.",
+      "demoPath": null,
+      "sourceUrl": "https://github.com/aliyalcinkaya/data-rack",
+      "stack": ["React", "React Flow", "Tailwind"]
+    },
+    {
+      "slug": "coach-macos",
+      "title": "Coach for macOS",
+      "date": "2026-12-26",
+      "category": "mac",
+      "status": "Beta",
+      "statusTone": "teal",
+      "icon": "assets/icons/coach.svg",
+      "summary": "Menu bar sprint planner unifying human priorities with read-only tracking of Claude Code, Codex, and Antigravity sessions.",
+      "demoPath": null,
+      "sourceUrl": null,
+      "stack": ["Swift", "Rust", "MCP"]
+    },
+    {
+      "slug": "ai-gtm-qa",
+      "title": "AI-GTM-QA",
+      "date": "2026-12-26",
+      "category": "ai",
+      "status": "Tool",
+      "statusTone": "amber",
+      "icon": "assets/icons/oss-gtm.svg",
+      "summary": "Automated Google Tag Manager QA and analytics audit workflow powered by LLMs.",
+      "demoPath": null,
+      "sourceUrl": "https://github.com/Growth-Analytics-Marketing/AI-GTM-QA",
+      "stack": ["AI", "GTM", "Analytics"]
+    },
+    {
+      "slug": "obsidian-slash-menu",
+      "title": "obsidian-slash-menu",
+      "date": "2026-12-26",
+      "category": "tools",
+      "status": "Plugin",
+      "statusTone": "amber",
+      "icon": "assets/icons/oss-slash.svg",
+      "summary": "Notion-style slash command menu plugin bringing quick block formatting and commands to Obsidian.",
+      "demoPath": null,
+      "sourceUrl": "https://github.com/aliyalcinkaya/obsidian-slash-menu",
+      "stack": ["TypeScript", "Obsidian"]
+    }
+  ]
+}

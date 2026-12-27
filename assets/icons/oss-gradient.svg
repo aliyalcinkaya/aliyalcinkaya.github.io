@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="liqGrad" x1="6" y1="6" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07164F"/>
+      <stop offset="50%" stop-color="#166FFF"/>
+      <stop offset="100%" stop-color="#74D7EF"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="8" fill="url(#liqGrad)"/>
+  <path d="M10 29C15 21 21 35 28 24C32 18 36 22 39 18" stroke="#E8FFF3" stroke-width="3" stroke-linecap="round"/>
+</svg>

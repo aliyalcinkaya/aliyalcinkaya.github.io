@@ -5,7 +5,6 @@ async function request(path, method = "GET", data) {
     method,
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(data),
-    keepalive: true,
   };
   const response = await fetch("./api/" + path, options);
   if (!response.ok) throw new Error("Music stats request failed");

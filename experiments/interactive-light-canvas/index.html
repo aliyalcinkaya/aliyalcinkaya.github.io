@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Interactive Light Canvas</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="light-canvas" aria-hidden="true"></canvas>
+
+    <main class="stage">
+      <header class="topbar" aria-label="Page header">
+        <a class="wordmark" href="#" aria-label="Interactive Light Canvas home">
+          <span class="wordmark__mark"></span>
+          <span>Light Canvas</span>
+        </a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#">Studio</a>
+          <a href="#">Systems</a>
+          <a href="#">Contact</a>
+        </nav>
+      </header>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Ambient interface</p>
+        <h1 id="hero-title">Soft light, shaped by motion</h1>
+        <p class="lede">
+          A quiet surface for focused work, sketches, and experiments.
+        </p>
+        <div class="actions" aria-label="Canvas actions">
+          <a class="button button--primary" href="#">Open Studio</a>
+          <a class="button button--secondary" href="#">View Work</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1351 @@
+{
+  "generatedAt": "2026-12-27T02:35:35.083Z",
+  "stats": {
+    "total": 54,
+    "sources": 3,
+    "years": 5,
+    "tags": 27,
+    "bySource": {
+      "vendodata.com": 7,
+      "gam": 8,
+      "kayayalc.in": 39
+    }
+  },
+  "sources": [
+    {
+      "name": "kayayalc.in",
+      "count": 39
+    },
+    {
+      "name": "gam",
+      "count": 8
+    },
+    {
+      "name": "vendodata.com",
+      "count": 7
+    }
+  ],
+  "tags": [
+    {
+      "name": "video",
+      "count": 13
+    },
+    {
+      "name": "photo",
+      "count": 12
+    },
+    {
+      "name": "quote",
+      "count": 9
+    },
+    {
+      "name": "gam",
+      "count": 8
+    },
+    {
+      "name": "vendodata",
+      "count": 7
+    },
+    {
+      "name": "note",
+      "count": 4
+    },
+    {
+      "name": "ai",
+      "count": 2
+    },
+    {
+      "name": "carl sagan",
+      "count": 2
+    },
+    {
+      "name": "operations",
+      "count": 2
+    },
+    {
+      "name": "analytics",
+      "count": 1
+    },
+    {
+      "name": "archive",
+      "count": 1
+    },
+    {
+      "name": "attribution",
+      "count": 1
+    },
+    {
+      "name": "case study",
+      "count": 1
+    },
+    {
+      "name": "company news",
+      "count": 1
+    },
+    {
+      "name": "customer success",
+      "count": 1
+    },
+    {
+      "name": "data architecture",
+      "count": 1
+    },
+    {
+      "name": "data governance",
+      "count": 1
+    },
+    {
+      "name": "data ownership",
+      "count": 1
+    },
+    {
+      "name": "deming",
+      "count": 1
+    },
+    {
+      "name": "diffusion of innovations",
+      "count": 1
+    },
+    {
+      "name": "gumtree",
+      "count": 1
+    },
+    {
+      "name": "marketing effectiveness",
+      "count": 1
+    },
+    {
+      "name": "press release",
+      "count": 1
+    },
+    {
+      "name": "product management",
+      "count": 1
+    },
+    {
+      "name": "strategy",
+      "count": 1
+    },
+    {
+      "name": "tqm",
+      "count": 1
+    },
+    {
+      "name": "workflows",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "slug": "2026-07-17-vendodata-com-signal-recovery-in-practice",
+      "file": "content/bookmarks/2026-07-17-vendodata-com-signal-recovery-in-practice.md",
+      "title": "Signal Recovery in Practice: Measuring and Fixing Conversion Loss",
+      "date": "2026-07-17",
+      "year": "2026",
+      "type": "article",
+      "source": "vendodata.com",
+      "url": "https://vendodata.com/blog/signal-recovery-in-practice",
+      "domain": "vendodata.com",
+      "tags": [
+        "vendodata"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "A step-by-step playbook: quantify how many conversions platforms miss, fix identity capture, ship deduplicated server-side events, and prove the lift honestly.",
+      "words": 25,
+      "readMinutes": 1,
+      "html": "<p>A step-by-step playbook: quantify how many conversions platforms miss, fix identity capture, ship deduplicated server-side events, and prove the lift honestly.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/signal-recovery-in-practice\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>",
+      "fullHtml": "<p>A step-by-step playbook: quantify how many conversions platforms miss, fix identity capture, ship deduplicated server-side events, and prove the lift honestly.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/signal-recovery-in-practice\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>"
+    },
+    {
+      "slug": "2026-07-17-vendodata-com-server-side-tracking-conversion-apis-guide",
+      "file": "content/bookmarks/2026-07-17-vendodata-com-server-side-tracking-conversion-apis-guide.md",
+      "title": "Server-Side Tracking and Conversion APIs: A Practical Guide",
+      "date": "2026-07-17",
+      "year": "2026",
+      "type": "article",
+      "source": "vendodata.com",
+      "url": "https://vendodata.com/blog/server-side-tracking-conversion-apis-guide",
+      "domain": "vendodata.com",
+      "tags": [
+        "vendodata"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Why browser tracking lost signal, how conversion APIs work, and how to plan a server-side setup across Meta, Google, and the rest of your stack.",
+      "words": 29,
+      "readMinutes": 1,
+      "html": "<p>Why browser tracking lost signal, how conversion APIs work, and how to plan a server-side setup across Meta, Google, and the rest of your stack.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/server-side-tracking-conversion-apis-guide\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>",
+      "fullHtml": "<p>Why browser tracking lost signal, how conversion APIs work, and how to plan a server-side setup across Meta, Google, and the rest of your stack.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/server-side-tracking-conversion-apis-guide\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>"
+    },
+    {
+      "slug": "2026-07-17-vendodata-com-meta-conversions-api-guide",
+      "file": "content/bookmarks/2026-07-17-vendodata-com-meta-conversions-api-guide.md",
+      "title": "Meta Conversions API: Setup Guide for Marketing Teams",
+      "date": "2026-07-17",
+      "year": "2026",
+      "type": "article",
+      "source": "vendodata.com",
+      "url": "https://vendodata.com/blog/meta-conversions-api-guide",
+      "domain": "vendodata.com",
+      "tags": [
+        "vendodata"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "What the Meta Conversions API does, how deduplication and match keys work, the setup options compared, and the mistakes that quietly break measurement.",
+      "words": 27,
+      "readMinutes": 1,
+      "html": "<p>What the Meta Conversions API does, how deduplication and match keys work, the setup options compared, and the mistakes that quietly break measurement.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/meta-conversions-api-guide\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>",
+      "fullHtml": "<p>What the Meta Conversions API does, how deduplication and match keys work, the setup options compared, and the mistakes that quietly break measurement.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/meta-conversions-api-guide\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>"
+    },
+    {
+      "slug": "2026-07-17-vendodata-com-google-enhanced-conversions-guide",
+      "file": "content/bookmarks/2026-07-17-vendodata-com-google-enhanced-conversions-guide.md",
+      "title": "Google Enhanced Conversions: Setup Guide for Marketing Teams",
+      "date": "2026-07-17",
+      "year": "2026",
+      "type": "article",
+      "source": "vendodata.com",
+      "url": "https://vendodata.com/blog/google-enhanced-conversions-guide",
+      "domain": "vendodata.com",
+      "tags": [
+        "vendodata"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "How enhanced conversions for web and for leads work, what consent mode changes, the setup options, and how to verify Google is receiving your data.",
+      "words": 29,
+      "readMinutes": 1,
+      "html": "<p>How enhanced conversions for web and for leads work, what consent mode changes, the setup options, and how to verify Google is receiving your data.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/google-enhanced-conversions-guide\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>",
+      "fullHtml": "<p>How enhanced conversions for web and for leads work, what consent mode changes, the setup options, and how to verify Google is receiving your data.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/google-enhanced-conversions-guide\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>"
+    },
+    {
+      "slug": "2026-07-17-gam-why-businesses-learn-too-slowly",
+      "file": "content/bookmarks/2026-07-17-gam-why-businesses-learn-too-slowly.md",
+      "title": "Why businesses learn too slowly",
+      "date": "2026-07-17",
+      "year": "2026",
+      "type": "article",
+      "source": "gam",
+      "url": "https://www.growthanalyticsmarketing.com/blog/why-businesses-learn-too-slowly",
+      "domain": "growthanalyticsmarketing.com",
+      "tags": [
+        "operations",
+        "analytics",
+        "gam"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "The best teams we have worked with share one trait: everyone can do their own analysis. The rest lose to the friction between tools, teams, and timing.",
+      "words": 40,
+      "readMinutes": 1,
+      "html": "<p>The best teams we have worked with share one trait: everyone can do their own analysis. The rest lose to the friction between tools, teams, and timing.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/why-businesses-learn-too-slowly\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 5 min read.</p>",
+      "fullHtml": "<p>The best teams we have worked with share one trait: everyone can do their own analysis. The rest lose to the friction between tools, teams, and timing.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/why-businesses-learn-too-slowly\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 5 min read.</p>"
+    },
+    {
+      "slug": "2026-07-17-gam-why-a-best-in-class-stack-cant-answer-basic-questions",
+      "file": "content/bookmarks/2026-07-17-gam-why-a-best-in-class-stack-cant-answer-basic-questions.md",
+      "title": "Why a best-in-class analytics stack still can't answer basic questions",
+      "date": "2026-07-17",
+      "year": "2026",
+      "type": "article",
+      "source": "gam",
+      "url": "https://www.growthanalyticsmarketing.com/blog/why-a-best-in-class-stack-cant-answer-basic-questions",
+      "domain": "growthanalyticsmarketing.com",
+      "tags": [
+        "case study",
+        "data architecture",
+        "gam"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "A seven-figure ecommerce brand had GA4, a BI platform, an attribution tool, and an event tracker — and still could not tell us their new-customer conversion rate. What fixed it was not another tool.",
+      "words": 47,
+      "readMinutes": 1,
+      "html": "<p>A seven-figure ecommerce brand had GA4, a BI platform, an attribution tool, and an event tracker — and still could not tell us their new-customer conversion rate. What fixed it was not another tool.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/why-a-best-in-class-stack-cant-answer-basic-questions\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 6 min read.</p>",
+      "fullHtml": "<p>A seven-figure ecommerce brand had GA4, a BI platform, an attribution tool, and an event tracker — and still could not tell us their new-customer conversion rate. What fixed it was not another tool.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/why-a-best-in-class-stack-cant-answer-basic-questions\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 6 min read.</p>"
+    },
+    {
+      "slug": "2026-07-17-gam-the-unsolved-problem-of-marketing-roi",
+      "file": "content/bookmarks/2026-07-17-gam-the-unsolved-problem-of-marketing-roi.md",
+      "title": "Why marketing ROI is still an unsolved problem",
+      "date": "2026-07-17",
+      "year": "2026",
+      "type": "article",
+      "source": "gam",
+      "url": "https://www.growthanalyticsmarketing.com/blog/the-unsolved-problem-of-marketing-roi",
+      "domain": "growthanalyticsmarketing.com",
+      "tags": [
+        "marketing effectiveness",
+        "attribution",
+        "gam"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Ad costs keep rising, platform data cannot be trusted for spend decisions, and nobody in the value chain is incentivised to fix it. Here is why owning your own measurement is the only way out.",
+      "words": 48,
+      "readMinutes": 1,
+      "html": "<p>Ad costs keep rising, platform data cannot be trusted for spend decisions, and nobody in the value chain is incentivised to fix it. Here is why owning your own measurement is the only way out.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/the-unsolved-problem-of-marketing-roi\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 5 min read.</p>",
+      "fullHtml": "<p>Ad costs keep rising, platform data cannot be trusted for spend decisions, and nobody in the value chain is incentivised to fix it. Here is why owning your own measurement is the only way out.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/the-unsolved-problem-of-marketing-roi\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 5 min read.</p>"
+    },
+    {
+      "slug": "2026-07-17-gam-text-to-sql-is-solved-self-serve-isnt",
+      "file": "content/bookmarks/2026-07-17-gam-text-to-sql-is-solved-self-serve-isnt.md",
+      "title": "Text-to-SQL is solved. Self-serve analytics isn't.",
+      "date": "2026-07-17",
+      "year": "2026",
+      "type": "article",
+      "source": "gam",
+      "url": "https://www.growthanalyticsmarketing.com/blog/text-to-sql-is-solved-self-serve-isnt",
+      "domain": "growthanalyticsmarketing.com",
+      "tags": [
+        "ai",
+        "data governance",
+        "gam"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Language models now write correct SQL almost every time — yet AI data analysts are still rare. The bottleneck moved somewhere less glamorous: context and documentation.",
+      "words": 39,
+      "readMinutes": 1,
+      "html": "<p>Language models now write correct SQL almost every time — yet AI data analysts are still rare. The bottleneck moved somewhere less glamorous: context and documentation.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/text-to-sql-is-solved-self-serve-isnt\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 5 min read.</p>",
+      "fullHtml": "<p>Language models now write correct SQL almost every time — yet AI data analysts are still rare. The bottleneck moved somewhere less glamorous: context and documentation.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/text-to-sql-is-solved-self-serve-isnt\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 5 min read.</p>"
+    },
+    {
+      "slug": "2026-07-10-vendodata-com-server-side-conversion-signals-playbook",
+      "file": "content/bookmarks/2026-07-10-vendodata-com-server-side-conversion-signals-playbook.md",
+      "title": "Server-Side Conversion Signals: Validation Checklist",
+      "date": "2026-07-10",
+      "year": "2026",
+      "type": "article",
+      "source": "vendodata.com",
+      "url": "https://vendodata.com/blog/server-side-conversion-signals-playbook",
+      "domain": "vendodata.com",
+      "tags": [
+        "vendodata"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "How to plan, deliver, and validate server-observed conversion events without overstating coverage or performance impact.",
+      "words": 19,
+      "readMinutes": 1,
+      "html": "<p>How to plan, deliver, and validate server-observed conversion events without overstating coverage or performance impact.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/server-side-conversion-signals-playbook\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>",
+      "fullHtml": "<p>How to plan, deliver, and validate server-observed conversion events without overstating coverage or performance impact.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/server-side-conversion-signals-playbook\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>"
+    },
+    {
+      "slug": "2026-07-10-vendodata-com-marketing-cdp-playbook-growth-teams",
+      "file": "content/bookmarks/2026-07-10-vendodata-com-marketing-cdp-playbook-growth-teams.md",
+      "title": "Marketing CDP Checklist for Growth Teams",
+      "date": "2026-07-10",
+      "year": "2026",
+      "type": "article",
+      "source": "vendodata.com",
+      "url": "https://vendodata.com/blog/marketing-cdp-playbook-growth-teams",
+      "domain": "vendodata.com",
+      "tags": [
+        "vendodata"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "A practical checklist for deciding whether a customer data platform will fix your reporting, identity, and data-delivery problems.",
+      "words": 22,
+      "readMinutes": 1,
+      "html": "<p>A practical checklist for deciding whether a customer data platform will fix your reporting, identity, and data-delivery problems.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/marketing-cdp-playbook-growth-teams\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>",
+      "fullHtml": "<p>A practical checklist for deciding whether a customer data platform will fix your reporting, identity, and data-delivery problems.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/marketing-cdp-playbook-growth-teams\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>"
+    },
+    {
+      "slug": "2026-07-10-vendodata-com-growth-marketing-data-audit-checklist",
+      "file": "content/bookmarks/2026-07-10-vendodata-com-growth-marketing-data-audit-checklist.md",
+      "title": "Marketing Data Audit Checklist",
+      "date": "2026-07-10",
+      "year": "2026",
+      "type": "article",
+      "source": "vendodata.com",
+      "url": "https://vendodata.com/blog/growth-marketing-data-audit-checklist",
+      "domain": "vendodata.com",
+      "tags": [
+        "vendodata"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "A repeatable review of source freshness, identity, attribution, conversion definitions, reporting, and destination jobs.",
+      "words": 18,
+      "readMinutes": 1,
+      "html": "<p>A repeatable review of source freshness, identity, attribution, conversion definitions, reporting, and destination jobs.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/growth-marketing-data-audit-checklist\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>",
+      "fullHtml": "<p>A repeatable review of source freshness, identity, attribution, conversion definitions, reporting, and destination jobs.</p>\n<p>Originally published on <a href=\"https://vendodata.com/blog/growth-marketing-data-audit-checklist\" target=\"_blank\" rel=\"noopener noreferrer\">vendodata.com</a>.</p>"
+    },
+    {
+      "slug": "2026-04-12-gam-vendo-appoints-chris-conway-performance-marketing",
+      "file": "content/bookmarks/2026-04-12-gam-vendo-appoints-chris-conway-performance-marketing.md",
+      "title": "Growth Analytics Marketing launches Performance Marketing framework and appoints Chris Conway as Director",
+      "date": "2026-04-12",
+      "year": "2026",
+      "type": "article",
+      "source": "gam",
+      "url": "https://www.growthanalyticsmarketing.com/blog/vendo-appoints-chris-conway-performance-marketing",
+      "domain": "growthanalyticsmarketing.com",
+      "tags": [
+        "press release",
+        "company news",
+        "gam"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Growth Analytics Marketing has launched a Performance Marketing framework built for measurable, incremental growth — and appointed Chris Conway, who has managed $300M+ in paid media spend, to lead it.",
+      "words": 44,
+      "readMinutes": 1,
+      "html": "<p>Growth Analytics Marketing has launched a Performance Marketing framework built for measurable, incremental growth — and appointed Chris Conway, who has managed $300M+ in paid media spend, to lead it.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/vendo-appoints-chris-conway-performance-marketing\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Growth Analytics Marketing · 5 min read.</p>",
+      "fullHtml": "<p>Growth Analytics Marketing has launched a Performance Marketing framework built for measurable, incremental growth — and appointed Chris Conway, who has managed $300M+ in paid media spend, to lead it.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/vendo-appoints-chris-conway-performance-marketing\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Growth Analytics Marketing · 5 min read.</p>"
+    },
+    {
+      "slug": "2026-03-12-gam-why-client-owned-data-systems-win",
+      "file": "content/bookmarks/2026-03-12-gam-why-client-owned-data-systems-win.md",
+      "title": "Why client-owned data systems win",
+      "date": "2026-03-12",
+      "year": "2026",
+      "type": "article",
+      "source": "gam",
+      "url": "https://www.growthanalyticsmarketing.com/blog/why-client-owned-data-systems-win",
+      "domain": "growthanalyticsmarketing.com",
+      "tags": [
+        "strategy",
+        "data ownership",
+        "gam"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Most analytics engagements leave the client locked into a black box. Here is why we build the opposite — and how it changes the economics of data work.",
+      "words": 41,
+      "readMinutes": 1,
+      "html": "<p>Most analytics engagements leave the client locked into a black box. Here is why we build the opposite — and how it changes the economics of data work.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/why-client-owned-data-systems-win\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 6 min read.</p>",
+      "fullHtml": "<p>Most analytics engagements leave the client locked into a black box. Here is why we build the opposite — and how it changes the economics of data work.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/why-client-owned-data-systems-win\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 6 min read.</p>"
+    },
+    {
+      "slug": "2026-02-04-gam-the-operational-layer-most-stacks-are-missing",
+      "file": "content/bookmarks/2026-02-04-gam-the-operational-layer-most-stacks-are-missing.md",
+      "title": "The operational layer most data stacks are missing",
+      "date": "2026-02-04",
+      "year": "2026",
+      "type": "article",
+      "source": "gam",
+      "url": "https://www.growthanalyticsmarketing.com/blog/the-operational-layer-most-stacks-are-missing",
+      "domain": "growthanalyticsmarketing.com",
+      "tags": [
+        "operations",
+        "workflows",
+        "gam"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "You can have a warehouse, a BI tool, and a CDP, and still have a team running the business out of spreadsheets. Here is the layer that closes the gap.",
+      "words": 43,
+      "readMinutes": 1,
+      "html": "<p>You can have a warehouse, a BI tool, and a CDP, and still have a team running the business out of spreadsheets. Here is the layer that closes the gap.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/the-operational-layer-most-stacks-are-missing\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 5 min read.</p>",
+      "fullHtml": "<p>You can have a warehouse, a BI tool, and a CDP, and still have a team running the business out of spreadsheets. Here is the layer that closes the gap.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/the-operational-layer-most-stacks-are-missing\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 5 min read.</p>"
+    },
+    {
+      "slug": "2026-01-08-gam-practical-ai-for-revenue-teams",
+      "file": "content/bookmarks/2026-01-08-gam-practical-ai-for-revenue-teams.md",
+      "title": "Practical AI for revenue teams (without the buzzwords)",
+      "date": "2026-01-08",
+      "year": "2026",
+      "type": "article",
+      "source": "gam",
+      "url": "https://www.growthanalyticsmarketing.com/blog/practical-ai-for-revenue-teams",
+      "domain": "growthanalyticsmarketing.com",
+      "tags": [
+        "ai",
+        "customer success",
+        "gam"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Where AI actually saves time for customer success, marketing, and revenue ops — and where it just hides weak data.",
+      "words": 33,
+      "readMinutes": 1,
+      "html": "<p>Where AI actually saves time for customer success, marketing, and revenue ops — and where it just hides weak data.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/practical-ai-for-revenue-teams\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 7 min read.</p>",
+      "fullHtml": "<p>Where AI actually saves time for customer success, marketing, and revenue ops — and where it just hides weak data.</p>\n<p>Originally published on <a href=\"https://www.growthanalyticsmarketing.com/blog/practical-ai-for-revenue-teams\" target=\"_blank\" rel=\"noopener noreferrer\">Growth Analytics Marketing</a> by Yalçın Kaya · 7 min read.</p>"
+    },
+    {
+      "slug": "2014-08-18-photo-2014-08-18",
+      "file": "content/bookmarks/2014-08-18-photo-2014-08-18.md",
+      "title": "Photo · 2014-08-18",
+      "date": "2014-08-18",
+      "year": "2014",
+      "type": "photo",
+      "source": "kayayalc.in",
+      "url": "http://instagram.com/p/r1oN9DE0lj/",
+      "domain": "instagram.com",
+      "tags": [
+        "photo"
+      ],
+      "image": "https://64.media.tumblr.com/625ba7528466db9e02188f7e1dbd3103/tumblr_nai2iyl1H71qgan2bo1_640.jpg",
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "",
+      "words": 3,
+      "readMinutes": 1,
+      "html": "<p><img src=\"https://64.media.tumblr.com/625ba7528466db9e02188f7e1dbd3103/tumblr_nai2iyl1H71qgan2bo1_640.jpg\" alt=\"Photo · 2014-08-18\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>",
+      "fullHtml": "<p><img src=\"https://64.media.tumblr.com/625ba7528466db9e02188f7e1dbd3103/tumblr_nai2iyl1H71qgan2bo1_640.jpg\" alt=\"Photo · 2014-08-18\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+    },
+    {
+      "slug": "2014-08-14-conway-s-law-any-organisation-that-designs-a-system-will",
+      "file": "content/bookmarks/2014-08-14-conway-s-law-any-organisation-that-designs-a-system-will.md",
+      "title": "Conway’s Law: “Any organisation that designs a system … will produce a design who…",
+      "date": "2014-08-14",
+      "year": "2014",
+      "type": "note",
+      "source": "kayayalc.in",
+      "url": "https://dayone.me/H7Jzwg",
+      "domain": "dayone.me",
+      "tags": [
+        "note"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Conway’s Law: “Any organisation that designs a system … will produce a design whose structure is a copy of the organisation’s communication structure.",
+      "words": 25,
+      "readMinutes": 1,
+      "html": "<p>Conway’s Law: “Any organisation that designs a system … will produce a design whose structure is a copy of the organisation’s communication structure.”</p>\n<p>via <a href=\"https://dayone.me/H7Jzwg\" target=\"_blank\" rel=\"noopener noreferrer\">https://dayone.me/H7Jzwg</a></p>",
+      "fullHtml": "<p>Conway’s Law: “Any organisation that designs a system … will produce a design whose structure is a copy of the organisation’s communication structure.”</p>\n<p>via <a href=\"https://dayone.me/H7Jzwg\" target=\"_blank\" rel=\"noopener noreferrer\">https://dayone.me/H7Jzwg</a></p>"
+    },
+    {
+      "slug": "2014-07-30-richard-branson-on-taking-care-of-people",
+      "file": "content/bookmarks/2014-07-30-richard-branson-on-taking-care-of-people.md",
+      "title": "Richard Branson on taking care of people",
+      "date": "2014-07-30",
+      "year": "2014",
+      "type": "photo",
+      "source": "kayayalc.in",
+      "url": "https://dayone.me/Kouzkw",
+      "domain": "dayone.me",
+      "tags": [
+        "photo"
+      ],
+      "image": "https://64.media.tumblr.com/de08ed88486e54cb257084727294ddc1/tumblr_nb9o9im0l51qgan2bo1_640.jpg",
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Richard Branson on taking care of people via https://dayone.me/Kouzkw",
+      "words": 16,
+      "readMinutes": 1,
+      "html": "<p>Richard Branson on taking care of people</p>\n<p>via <a href=\"https://dayone.me/Kouzkw\" target=\"_blank\" rel=\"noopener noreferrer\">https://dayone.me/Kouzkw</a></p>",
+      "fullHtml": "<p>Richard Branson on taking care of people</p>\n<p>via <a href=\"https://dayone.me/Kouzkw\" target=\"_blank\" rel=\"noopener noreferrer\">https://dayone.me/Kouzkw</a></p>\n<p><img src=\"https://64.media.tumblr.com/de08ed88486e54cb257084727294ddc1/tumblr_nb9o9im0l51qgan2bo1_640.jpg\" alt=\"Richard Branson on taking care of people\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+    },
+    {
+      "slug": "2014-06-29-zappos-and-downtown-project-tony-hsieh",
+      "file": "content/bookmarks/2014-06-29-zappos-and-downtown-project-tony-hsieh.md",
+      "title": "Zappos and Downtown Project — Tony Hsieh",
+      "date": "2014-06-29",
+      "year": "2014",
+      "type": "video",
+      "source": "kayayalc.in",
+      "url": "https://www.youtube.com/watch?v=1kaAVbf-I7w",
+      "domain": "youtube.com",
+      "tags": [
+        "video"
+      ],
+      "image": null,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/1kaAVbf-I7w",
+      "embedProvider": "youtube",
+      "summary": "Watch: https://www.youtube.com/watch?v=1kaAVbf-I7w",
+      "words": 2,
+      "readMinutes": 1,
+      "html": "<p>Watch: <a href=\"https://www.youtube.com/watch?v=1kaAVbf-I7w\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=1kaAVbf-I7w</a></p>",
+      "fullHtml": "<p>Watch: <a href=\"https://www.youtube.com/watch?v=1kaAVbf-I7w\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=1kaAVbf-I7w</a></p>"
+    },
+    {
+      "slug": "2014-06-15-photo-2014-06-15",
+      "file": "content/bookmarks/2014-06-15-photo-2014-06-15.md",
+      "title": "Photo · 2014-06-15",
+      "date": "2014-06-15",
+      "year": "2014",
+      "type": "photo",
+      "source": "kayayalc.in",
+      "url": "https://kayayalc.in/post/88842860163",
+      "domain": "kayayalc.in",
+      "tags": [
+        "photo"
+      ],
+      "image": "https://64.media.tumblr.com/193cdeff5b9d21954b757caf5179546f/tumblr_n72x8lMukx1qgpr9go1_640.jpg",
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "",
+      "words": 3,
+      "readMinutes": 1,
+      "html": "<p><img src=\"https://64.media.tumblr.com/193cdeff5b9d21954b757caf5179546f/tumblr_n72x8lMukx1qgpr9go1_640.jpg\" alt=\"Photo · 2014-06-15\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>",
+      "fullHtml": "<p><img src=\"https://64.media.tumblr.com/193cdeff5b9d21954b757caf5179546f/tumblr_n72x8lMukx1qgpr9go1_640.jpg\" alt=\"Photo · 2014-06-15\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+    },
+    {
+      "slug": "2014-05-27-first-second-hand-book-purchase-from-gumtree-saved-10",
+      "file": "content/bookmarks/2014-05-27-first-second-hand-book-purchase-from-gumtree-saved-10.md",
+      "title": "First second hand book purchase from #Gumtree . Saved $10 :)",
+      "date": "2014-05-27",
+      "year": "2014",
+      "type": "photo",
+      "source": "kayayalc.in",
+      "url": "http://instagram.com/p/oe9xQAk0oP/",
+      "domain": "instagram.com",
+      "tags": [
+        "gumtree",
+        "photo"
+      ],
+      "image": "https://64.media.tumblr.com/d4f8d5f9e0df1f105c8926ec74a03a89/tumblr_n67oqaqTIc1qgan2bo1_640.jpg",
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "First second hand book purchase from #Gumtree . Saved $10 :)",
+      "words": 22,
+      "readMinutes": 1,
+      "html": "<p>First second hand book purchase from #Gumtree . Saved $10 :)</p>",
+      "fullHtml": "<p>First second hand book purchase from #Gumtree . Saved $10 :)</p>\n<p><img src=\"https://64.media.tumblr.com/d4f8d5f9e0df1f105c8926ec74a03a89/tumblr_n67oqaqTIc1qgan2bo1_640.jpg\" alt=\"First second hand book purchase from #Gumtree . Saved $10 :)\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+    },
+    {
+      "slug": "2013-04-01-photo-2013-04-01",
+      "file": "content/bookmarks/2013-04-01-photo-2013-04-01.md",
+      "title": "Photo · 2013-04-01",
+      "date": "2013-04-01",
+      "year": "2013",
+      "type": "photo",
+      "source": "kayayalc.in",
+      "url": "https://kayayalc.in/post/46834373252",
+      "domain": "kayayalc.in",
+      "tags": [
+        "photo"
+      ],
+      "image": "https://64.media.tumblr.com/80322f170fc77f9d5bc9dc9abc4a4a27/tumblr_mkkhu5j4IO1qgan2bo1_500.gif",
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "",
+      "words": 3,
+      "readMinutes": 1,
+      "html": "<p><img src=\"https://64.media.tumblr.com/80322f170fc77f9d5bc9dc9abc4a4a27/tumblr_mkkhu5j4IO1qgan2bo1_500.gif\" alt=\"Photo · 2013-04-01\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>",
+      "fullHtml": "<p><img src=\"https://64.media.tumblr.com/80322f170fc77f9d5bc9dc9abc4a4a27/tumblr_mkkhu5j4IO1qgan2bo1_500.gif\" alt=\"Photo · 2013-04-01\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+    },
+    {
+      "slug": "2012-08-06-i-am-learning-to-understand-rather-than-immediately-judg",
+      "file": "content/bookmarks/2012-08-06-i-am-learning-to-understand-rather-than-immediately-judg.md",
+      "title": "I am learning to understand rather than immediately judge or to be judged. I cann…",
+      "date": "2012-08-06",
+      "year": "2012",
+      "type": "quote",
+      "source": "kayayalc.in",
+      "url": "http://books.google.com.au/books?id=2NAuMRjSUSIC",
+      "domain": "books.google.com.au",
+      "tags": [
+        "quote"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "I am learning to understand rather than immediately judge or to be judged. I cannot blindly follow the crowd and accept their approach. I will not all",
+      "words": 119,
+      "readMinutes": 1,
+      "html": "<blockquote><p>I am learning to understand rather than immediately judge or to be judged. I cannot blindly follow the crowd and accept their approach. I will not allow myself to indulge in the usual manipulating game of role creation. Fortunately for me, my self-knowledge has transcended that and I have come to understand that life is best to be lived and not to be conceptualized. I am happy because I am growing daily and I am honestly not knowing where the limit lies. To be certain, every day there can be a revelation or a new discovery. I treasure the memory of the past misfortunes. It has added more to my bank of fortitude</p></blockquote>\n<p>— <a href=\"http://books.google.com.au/books?id=2NAuMRjSUSIC\" target=\"_blank\" rel=\"noopener noreferrer\">The Bruce Lee Story</a></p>",
+      "fullHtml": "<blockquote><p>I am learning to understand rather than immediately judge or to be judged. I cannot blindly follow the crowd and accept their approach. I will not allow myself to indulge in the usual manipulating game of role creation. Fortunately for me, my self-knowledge has transcended that and I have come to understand that life is best to be lived and not to be conceptualized. I am happy because I am growing daily and I am honestly not knowing where the limit lies. To be certain, every day there can be a revelation or a new discovery. I treasure the memory of the past misfortunes. It has added more to my bank of fortitude</p></blockquote>\n<p>— <a href=\"http://books.google.com.au/books?id=2NAuMRjSUSIC\" target=\"_blank\" rel=\"noopener noreferrer\">The Bruce Lee Story</a></p>"
+    },
+    {
+      "slug": "2012-05-15-mrdiv-worm",
+      "file": "content/bookmarks/2012-05-15-mrdiv-worm.md",
+      "title": "mrdiv: WORM",
+      "date": "2012-05-15",
+      "year": "2012",
+      "type": "photo",
+      "source": "kayayalc.in",
+      "url": "http://mrdiv.tumblr.com",
+      "domain": "mrdiv.tumblr.com",
+      "tags": [
+        "photo"
+      ],
+      "image": "https://64.media.tumblr.com/tumblr_m15ncrXjD31qzw1qyo1_500.gif",
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "mrdiv: WORM",
+      "words": 4,
+      "readMinutes": 1,
+      "html": "<p><a href=\"http://mrdiv.tumblr.com/post/19596067056/worm\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>WORM</p>",
+      "fullHtml": "<p><a href=\"http://mrdiv.tumblr.com/post/19596067056/worm\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>WORM</p>\n<p><img src=\"https://64.media.tumblr.com/tumblr_m15ncrXjD31qzw1qyo1_500.gif\" alt=\"mrdiv: WORM\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+    },
+    {
+      "slug": "2012-05-15-mrdiv-rough-seas",
+      "file": "content/bookmarks/2012-05-15-mrdiv-rough-seas.md",
+      "title": "mrdiv: rough_seas",
+      "date": "2012-05-15",
+      "year": "2012",
+      "type": "photo",
+      "source": "kayayalc.in",
+      "url": "http://mrdiv.tumblr.com",
+      "domain": "mrdiv.tumblr.com",
+      "tags": [
+        "photo"
+      ],
+      "image": "https://64.media.tumblr.com/tumblr_m3ar191WAk1qzw1qyo1_500.gif",
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "mrdiv: rough_seas",
+      "words": 4,
+      "readMinutes": 1,
+      "html": "<p><a href=\"http://mrdiv.tumblr.com/post/22122868403/rough-seas\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>rough_seas</p>",
+      "fullHtml": "<p><a href=\"http://mrdiv.tumblr.com/post/22122868403/rough-seas\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>rough_seas</p>\n<p><img src=\"https://64.media.tumblr.com/tumblr_m3ar191WAk1qzw1qyo1_500.gif\" alt=\"mrdiv: rough_seas\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+    },
+    {
+      "slug": "2012-05-15-mrdiv-expand",
+      "file": "content/bookmarks/2012-05-15-mrdiv-expand.md",
+      "title": "mrdiv: expand",
+      "date": "2012-05-15",
+      "year": "2012",
+      "type": "photo",
+      "source": "kayayalc.in",
+      "url": "http://mrdiv.tumblr.com/",
+      "domain": "mrdiv.tumblr.com",
+      "tags": [
+        "photo"
+      ],
+      "image": "https://64.media.tumblr.com/tumblr_m3ggjmJbR31qzw1qyo1_500.gif",
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "mrdiv: expand",
+      "words": 4,
+      "readMinutes": 1,
+      "html": "<p><a href=\"http://mrdiv.tumblr.com/post/22324898335/expand\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>expand</p>",
+      "fullHtml": "<p><a href=\"http://mrdiv.tumblr.com/post/22324898335/expand\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>expand</p>\n<p><img src=\"https://64.media.tumblr.com/tumblr_m3ggjmJbR31qzw1qyo1_500.gif\" alt=\"mrdiv: expand\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+    },
+    {
+      "slug": "2012-05-15-mrdiv-cage",
+      "file": "content/bookmarks/2012-05-15-mrdiv-cage.md",
+      "title": "mrdiv: cage",
+      "date": "2012-05-15",
+      "year": "2012",
+      "type": "photo",
+      "source": "kayayalc.in",
+      "url": "http://mrdiv.tumblr.com/",
+      "domain": "mrdiv.tumblr.com",
+      "tags": [
+        "photo"
+      ],
+      "image": "https://64.media.tumblr.com/tumblr_m3ogs6FB0A1qzw1qyo1_r1_500.gif",
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "mrdiv: cage",
+      "words": 4,
+      "readMinutes": 1,
+      "html": "<p><a href=\"http://mrdiv.tumblr.com/post/22619927006/cage\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>cage</p>",
+      "fullHtml": "<p><a href=\"http://mrdiv.tumblr.com/post/22619927006/cage\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>cage</p>\n<p><img src=\"https://64.media.tumblr.com/tumblr_m3ogs6FB0A1qzw1qyo1_r1_500.gif\" alt=\"mrdiv: cage\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+    },
+    {
+      "slug": "2012-02-26-ira-glass-on-storytelling-by-david-shiyang-liu",
+      "file": "content/bookmarks/2012-02-26-ira-glass-on-storytelling-by-david-shiyang-liu.md",
+      "title": "Ira Glass on Storytelling (by David Shiyang Liu)",
+      "date": "2012-02-26",
+      "year": "2012",
+      "type": "video",
+      "source": "kayayalc.in",
+      "url": "https://vimeo.com/24715531",
+      "domain": "vimeo.com",
+      "tags": [
+        "video"
+      ],
+      "image": null,
+      "embedUrl": "https://player.vimeo.com/video/24715531",
+      "embedProvider": "vimeo",
+      "summary": "Ira Glass on Storytelling (by David Shiyang Liu) Watch: https://vimeo.com/24715531",
+      "words": 10,
+      "readMinutes": 1,
+      "html": "<p>Ira Glass on Storytelling (by <a href=\"http://vimeo.com/24715531\" target=\"_blank\" rel=\"noopener noreferrer\">David Shiyang Liu</a>)</p>",
+      "fullHtml": "<p>Ira Glass on Storytelling (by <a href=\"http://vimeo.com/24715531\" target=\"_blank\" rel=\"noopener noreferrer\">David Shiyang Liu</a>)</p>\n<p>Watch: <a href=\"https://vimeo.com/24715531\" target=\"_blank\" rel=\"noopener noreferrer\">https://vimeo.com/24715531</a></p>"
+    },
+    {
+      "slug": "2012-02-19-the-secret-of-getting-ahead-is-getting-started-the-secre",
+      "file": "content/bookmarks/2012-02-19-the-secret-of-getting-ahead-is-getting-started-the-secre.md",
+      "title": "The secret of getting ahead is getting started. The secret to getting started is…",
+      "date": "2012-02-19",
+      "year": "2012",
+      "type": "quote",
+      "source": "kayayalc.in",
+      "url": "https://kayayalc.in/post/17876963652/the-secret-of-getting-ahead-is-getting-started",
+      "domain": "kayayalc.in",
+      "tags": [
+        "quote"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "The secret of getting ahead is getting started. The secret to getting started is breaking your complex overwhelming tasks into manageable tasks, and s",
+      "words": 31,
+      "readMinutes": 1,
+      "html": "<blockquote><p>The secret of getting ahead is getting started. The secret to getting started is breaking your complex overwhelming tasks into manageable tasks, and starting on the first one.</p></blockquote>\n<p>Mark Twain</p>",
+      "fullHtml": "<blockquote><p>The secret of getting ahead is getting started. The secret to getting started is breaking your complex overwhelming tasks into manageable tasks, and starting on the first one.</p></blockquote>\n<p>Mark Twain</p>"
+    },
+    {
+      "slug": "2012-01-11-demings-14-points-for-managing-the-improvement-of-qualit",
+      "file": "content/bookmarks/2012-01-11-demings-14-points-for-managing-the-improvement-of-qualit.md",
+      "title": "Demings 14 Points for managing the improvement of quality, productivity and competitive position.",
+      "date": "2012-01-11",
+      "year": "2012",
+      "type": "note",
+      "source": "kayayalc.in",
+      "url": "https://kayayalc.in/post/15672295166/demings-14-points-for-managing-the-improvement-of",
+      "domain": "kayayalc.in",
+      "tags": [
+        "deming",
+        "tqm",
+        "product management",
+        "note"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "- Create constancy of purpose for improving products and services. - Adopt the new philosophy. - Cease dependence on inspection to achieve quality. -",
+      "words": 144,
+      "readMinutes": 1,
+      "html": "<ul><li>Create constancy of purpose for improving products and services. </li></ul>\n<ul><li>Adopt the new philosophy. </li></ul>\n<ul><li>Cease dependence on inspection to achieve quality. </li></ul>\n<ul><li>End the practice of awarding business on price alone; instead, min- imize total cost by working with a single supplier. </li></ul>\n<ul><li>Improve constantly and forever every process for planning, pro- duction, and service. </li></ul>\n<ul><li>Institute training on the job. </li></ul>\n<ul><li>Adopt and institute leadership. </li></ul>\n<ul><li>Drive out fear. </li></ul>\n<ul><li>Break down barriers between staff areas. </li></ul>\n<ul><li>Eliminate slogans, exhortations, and targets for the workforce. </li></ul>\n<ul><li>Eliminate numerical quotas for the workforce and numerical goals for management. </li></ul>\n<ul><li>Remove barriers that rob people of pride in their work, and elimi- nate the annual rating or merit system. </li></ul>\n<ul><li>Institute a vigorous program of education and self-improvement for everyone. </li></ul>\n<ul><li>Put everybody in the company to work to accomplish the transfor- mation.</li></ul>",
+      "fullHtml": "<ul><li>Create constancy of purpose for improving products and services. </li></ul>\n<ul><li>Adopt the new philosophy. </li></ul>\n<ul><li>Cease dependence on inspection to achieve quality. </li></ul>\n<ul><li>End the practice of awarding business on price alone; instead, min- imize total cost by working with a single supplier. </li></ul>\n<ul><li>Improve constantly and forever every process for planning, pro- duction, and service. </li></ul>\n<ul><li>Institute training on the job. </li></ul>\n<ul><li>Adopt and institute leadership. </li></ul>\n<ul><li>Drive out fear. </li></ul>\n<ul><li>Break down barriers between staff areas. </li></ul>\n<ul><li>Eliminate slogans, exhortations, and targets for the workforce. </li></ul>\n<ul><li>Eliminate numerical quotas for the workforce and numerical goals for management. </li></ul>\n<ul><li>Remove barriers that rob people of pride in their work, and elimi- nate the annual rating or merit system. </li></ul>\n<ul><li>Institute a vigorous program of education and self-improvement for everyone. </li></ul>\n<ul><li>Put everybody in the company to work to accomplish the transfor- mation.</li></ul>"
+    },
+    {
+      "slug": "2011-11-02-if-you-truly-want-a-better-life-than-you-have-now-do-wha",
+      "file": "content/bookmarks/2011-11-02-if-you-truly-want-a-better-life-than-you-have-now-do-wha.md",
+      "title": "If you truly want a better life than you have now, do what it takes. Otherwise, g…",
+      "date": "2011-11-02",
+      "year": "2011",
+      "type": "quote",
+      "source": "kayayalc.in",
+      "url": "http://www.culturesync.net/articles/business-and-the-last-great-generalist",
+      "domain": "culturesync.net",
+      "tags": [
+        "quote"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "If you truly want a better life than you have now, do what it takes. Otherwise, give yourself and those around you a break and just admit that you don",
+      "words": 74,
+      "readMinutes": 1,
+      "html": "<blockquote><p>If you truly want a better life than you have now, do what it takes. Otherwise, give yourself and those around you a break and just admit that you don’t want to pay the price, that you’d rather whine and complain than step out of your comfort zone and do what’s necessary to make things better for yourself.” - John Assaraf</p></blockquote>\n<p>— <a href=\"http://www.culturesync.net/articles/business-and-the-last-great-generalist\" target=\"_blank\" rel=\"noopener noreferrer\">Business and The Last Great Generalist: The Medici Principle — CultureSync</a></p>",
+      "fullHtml": "<blockquote><p>If you truly want a better life than you have now, do what it takes. Otherwise, give yourself and those around you a break and just admit that you don’t want to pay the price, that you’d rather whine and complain than step out of your comfort zone and do what’s necessary to make things better for yourself.” - John Assaraf</p></blockquote>\n<p>— <a href=\"http://www.culturesync.net/articles/business-and-the-last-great-generalist\" target=\"_blank\" rel=\"noopener noreferrer\">Business and The Last Great Generalist: The Medici Principle — CultureSync</a></p>"
+    },
+    {
+      "slug": "2011-10-26-what-if-everyone-got-paid-the-same",
+      "file": "content/bookmarks/2011-10-26-what-if-everyone-got-paid-the-same.md",
+      "title": "What if everyone got paid the same?",
+      "date": "2011-10-26",
+      "year": "2011",
+      "type": "video",
+      "source": "kayayalc.in",
+      "url": "https://www.ted.com/talks/richard_wilkinson",
+      "domain": "ted.com",
+      "tags": [
+        "video"
+      ],
+      "image": null,
+      "embedUrl": "https://embed.ted.com/talks/richard_wilkinson",
+      "embedProvider": "ted",
+      "summary": "What if everyone got paid the same? Watch: https://www.ted.com/talks/richard_wilkinson",
+      "words": 9,
+      "readMinutes": 1,
+      "html": "<p>What if everyone got paid the same?</p>",
+      "fullHtml": "<p>What if everyone got paid the same?</p>\n<p>Watch: <a href=\"https://www.ted.com/talks/richard_wilkinson\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.ted.com/talks/richard_wilkinson</a></p>"
+    },
+    {
+      "slug": "2011-09-16-photo-2011-09-16",
+      "file": "content/bookmarks/2011-09-16-photo-2011-09-16.md",
+      "title": "Photo · 2011-09-16",
+      "date": "2011-09-16",
+      "year": "2011",
+      "type": "photo",
+      "source": "kayayalc.in",
+      "url": "https://kayayalc.in/post/10258050609",
+      "domain": "kayayalc.in",
+      "tags": [
+        "photo"
+      ],
+      "image": "https://64.media.tumblr.com/tumblr_lrl9ttTBoD1qgan2bo1_1280.png",
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "",
+      "words": 3,
+      "readMinutes": 1,
+      "html": "<p><img src=\"https://64.media.tumblr.com/tumblr_lrl9ttTBoD1qgan2bo1_1280.png\" alt=\"Photo · 2011-09-16\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>",
+      "fullHtml": "<p><img src=\"https://64.media.tumblr.com/tumblr_lrl9ttTBoD1qgan2bo1_1280.png\" alt=\"Photo · 2011-09-16\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+    },
+    {
+      "slug": "2011-09-13-saved-video-youtube-com",
+      "file": "content/bookmarks/2011-09-13-saved-video-youtube-com.md",
+      "title": "Saved video (youtube.com)",
+      "date": "2011-09-13",
+      "year": "2011",
+      "type": "video",
+      "source": "kayayalc.in",
+      "url": "https://www.youtube.com/watch?v=JOl4vwhwkW8",
+      "domain": "youtube.com",
+      "tags": [
+        "video"
+      ],
+      "image": null,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/JOl4vwhwkW8",
+      "embedProvider": "youtube",
+      "summary": "Watch: https://www.youtube.com/watch?v=JOl4vwhwkW8",
+      "words": 2,
+      "readMinutes": 1,
+      "html": "<p>Watch: <a href=\"https://www.youtube.com/watch?v=JOl4vwhwkW8\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=JOl4vwhwkW8</a></p>",
+      "fullHtml": "<p>Watch: <a href=\"https://www.youtube.com/watch?v=JOl4vwhwkW8\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=JOl4vwhwkW8</a></p>"
+    },
+    {
+      "slug": "2011-09-05-party",
+      "file": "content/bookmarks/2011-09-05-party.md",
+      "title": "Party",
+      "date": "2011-09-05",
+      "year": "2011",
+      "type": "video",
+      "source": "kayayalc.in",
+      "url": "https://64.media.tumblr.com/tumblr_lr1uuvPIMK1qgan2b_r1_frame1.jpg",
+      "domain": "64.media.tumblr.com",
+      "tags": [
+        "video"
+      ],
+      "image": "https://64.media.tumblr.com/tumblr_lr1uuvPIMK1qgan2b_r1_frame1.jpg",
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Party Watch:",
+      "words": 3,
+      "readMinutes": 1,
+      "html": "<p>Party</p>",
+      "fullHtml": "<p>Party</p>\n<p>Watch: <a href=\"https://64.media.tumblr.com/tumblr_lr1uuvPIMK1qgan2b_r1_frame1.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">https://64.media.tumblr.com/tumblr_lr1uuvPIMK1qgan2b_r1_frame1.jpg</a></p>"
+    },
+    {
+      "slug": "2011-09-05-ayasofya",
+      "file": "content/bookmarks/2011-09-05-ayasofya.md",
+      "title": "Ayasofya",
+      "date": "2011-09-05",
+      "year": "2011",
+      "type": "photo",
+      "source": "kayayalc.in",
+      "url": "https://kayayalc.in/post/9831389411/ayasofya",
+      "domain": "kayayalc.in",
+      "tags": [
+        "photo"
+      ],
+      "image": "https://64.media.tumblr.com/tumblr_lr1upiUvt71qgan2bo1_1280.png",
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Ayasofya",
+      "words": 2,
+      "readMinutes": 1,
+      "html": "<p>Ayasofya</p>",
+      "fullHtml": "<p>Ayasofya</p>\n<p><img src=\"https://64.media.tumblr.com/tumblr_lr1upiUvt71qgan2bo1_1280.png\" alt=\"Ayasofya\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+    },
+    {
+      "slug": "2011-09-04-the-best-launch-is-if-you-have-a-product-that-other-peop",
+      "file": "content/bookmarks/2011-09-04-the-best-launch-is-if-you-have-a-product-that-other-peop.md",
+      "title": "The best launch is if you have a product that other people like using so much tha…",
+      "date": "2011-09-04",
+      "year": "2011",
+      "type": "quote",
+      "source": "kayayalc.in",
+      "url": "http://www.quora.com/Whats-the-best-launch-strategy-for-a-web-startup",
+      "domain": "quora.com",
+      "tags": [
+        "quote"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "The best launch is if you have a product that other people like using so much that they tell other people about it. — http://www.quora.com/Whats-the-b",
+      "words": 26,
+      "readMinutes": 1,
+      "html": "<blockquote><p>The best launch is if you have a product that other people like using so much that they tell other people about it.</p></blockquote>\n<p>— <a href=\"http://www.quora.com/Whats-the-best-launch-strategy-for-a-web-startup\" target=\"_blank\" rel=\"noopener noreferrer\">http://www.quora.com/Whats-the-best-launch-strategy-for-a-web-startup</a></p>",
+      "fullHtml": "<blockquote><p>The best launch is if you have a product that other people like using so much that they tell other people about it.</p></blockquote>\n<p>— <a href=\"http://www.quora.com/Whats-the-best-launch-strategy-for-a-web-startup\" target=\"_blank\" rel=\"noopener noreferrer\">http://www.quora.com/Whats-the-best-launch-strategy-for-a-web-startup</a></p>"
+    },
+    {
+      "slug": "2011-09-04-innovators-are-the-first-individuals-to-adopt-an-innovat",
+      "file": "content/bookmarks/2011-09-04-innovators-are-the-first-individuals-to-adopt-an-innovat.md",
+      "title": "Innovators are the first individuals to adopt an innovation. Innovators are willi…",
+      "date": "2011-09-04",
+      "year": "2011",
+      "type": "quote",
+      "source": "kayayalc.in",
+      "url": "https://kayayalc.in/post/9766938428/innovators-are-the-first-individuals-to-adopt-an",
+      "domain": "kayayalc.in",
+      "tags": [
+        "diffusion of innovations",
+        "quote"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Innovators are the first individuals to adopt an innovation. Innovators are willing to take risks, youngest in age, have the highest social class, hav",
+      "words": 65,
+      "readMinutes": 1,
+      "html": "<blockquote><p>Innovators are the first individuals to adopt an innovation. Innovators are willing to take risks, youngest in age, have the highest social class, have great financial lucidity, very social and have closest contact to scientific sources and interaction with other innovators. Risk tolerance helps them adopting technologies which may ultimately fail. Financial resources help absorb these failures.</p></blockquote>\n<p>— Rogers 1962 5th ed, p. 282</p>",
+      "fullHtml": "<blockquote><p>Innovators are the first individuals to adopt an innovation. Innovators are willing to take risks, youngest in age, have the highest social class, have great financial lucidity, very social and have closest contact to scientific sources and interaction with other innovators. Risk tolerance helps them adopting technologies which may ultimately fail. Financial resources help absorb these failures.</p></blockquote>\n<p>— Rogers 1962 5th ed, p. 282</p>"
+    },
+    {
+      "slug": "2011-09-03-it-s-only-when-our-lifestyle-is-in-alignment-with-our-va",
+      "file": "content/bookmarks/2011-09-03-it-s-only-when-our-lifestyle-is-in-alignment-with-our-va.md",
+      "title": "It’s only when our lifestyle is in alignment with our values that we’re truly hap…",
+      "date": "2011-09-03",
+      "year": "2011",
+      "type": "quote",
+      "source": "kayayalc.in",
+      "url": "https://kayayalc.in/post/9765912604/its-only-when-our-lifestyle-is-in-alignment-with",
+      "domain": "kayayalc.in",
+      "tags": [
+        "quote"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "It’s only when our lifestyle is in alignment with our values that we’re truly happy. When we don’t live by our values, the stresses we run into become",
+      "words": 43,
+      "readMinutes": 1,
+      "html": "<blockquote><p>It’s only when our lifestyle is in alignment with our values that we’re truly happy. When we don’t live by our values, the stresses we run into become genuinely distressing and this is precisely when they trigger our fight or flight systems.</p></blockquote>",
+      "fullHtml": "<blockquote><p>It’s only when our lifestyle is in alignment with our values that we’re truly happy. When we don’t live by our values, the stresses we run into become genuinely distressing and this is precisely when they trigger our fight or flight systems.</p></blockquote>"
+    },
+    {
+      "slug": "2011-09-02-saved-video-vimeo-com",
+      "file": "content/bookmarks/2011-09-02-saved-video-vimeo-com.md",
+      "title": "Saved video (vimeo.com)",
+      "date": "2011-09-02",
+      "year": "2011",
+      "type": "video",
+      "source": "kayayalc.in",
+      "url": "https://vimeo.com/26774102",
+      "domain": "vimeo.com",
+      "tags": [
+        "video"
+      ],
+      "image": null,
+      "embedUrl": "https://player.vimeo.com/video/26774102",
+      "embedProvider": "vimeo",
+      "summary": "Watch: https://vimeo.com/26774102",
+      "words": 2,
+      "readMinutes": 1,
+      "html": "<p>Watch: <a href=\"https://vimeo.com/26774102\" target=\"_blank\" rel=\"noopener noreferrer\">https://vimeo.com/26774102</a></p>",
+      "fullHtml": "<p>Watch: <a href=\"https://vimeo.com/26774102\" target=\"_blank\" rel=\"noopener noreferrer\">https://vimeo.com/26774102</a></p>"
+    },
+    {
+      "slug": "2011-04-18-photo-2011-04-18",
+      "file": "content/bookmarks/2011-04-18-photo-2011-04-18.md",
+      "title": "Photo · 2011-04-18",
+      "date": "2011-04-18",
+      "year": "2011",
+      "type": "photo",
+      "source": "kayayalc.in",
+      "url": "http://thesourpuss.com/post/4580482688",
+      "domain": "thesourpuss.com",
+      "tags": [
+        "photo"
+      ],
+      "image": "https://64.media.tumblr.com/tumblr_ljli26qk571qzre7ko1_640.jpg",
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "",
+      "words": 3,
+      "readMinutes": 1,
+      "html": "<p><img src=\"https://64.media.tumblr.com/tumblr_ljli26qk571qzre7ko1_640.jpg\" alt=\"Photo · 2011-04-18\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>",
+      "fullHtml": "<p><img src=\"https://64.media.tumblr.com/tumblr_ljli26qk571qzre7ko1_640.jpg\" alt=\"Photo · 2011-04-18\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+    },
+    {
+      "slug": "2011-03-22-prince-of-persia-on-ipad-and-iphone-this-game-never-gets",
+      "file": "content/bookmarks/2011-03-22-prince-of-persia-on-ipad-and-iphone-this-game-never-gets.md",
+      "title": "Prince of Persia on Ipad and Iphone! This game never gets old!",
+      "date": "2011-03-22",
+      "year": "2011",
+      "type": "bookmark",
+      "source": "kayayalc.in",
+      "url": "http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&offerid=146261.373984189&type=2&subid=0",
+      "domain": "click.linksynergy.com",
+      "tags": [
+        "archive"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&offerid=146261.373984189&type=2&subid=0 Link: http://click.linksynergy.com/fs-bin/click?id=Iy",
+      "words": 3,
+      "readMinutes": 1,
+      "html": "<p>http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;offerid=146261.373984189&amp;type=2&amp;subid=0</p>\n<p>Link: <a href=\"http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;amp;offerid=146261.373984189&amp;amp;type=2&amp;amp;subid=0\" target=\"_blank\" rel=\"noopener noreferrer\">http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;offerid=146261.373984189&amp;type=2&amp;subid=0</a></p>",
+      "fullHtml": "<p>http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;offerid=146261.373984189&amp;type=2&amp;subid=0</p>\n<p>Link: <a href=\"http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;amp;offerid=146261.373984189&amp;amp;type=2&amp;amp;subid=0\" target=\"_blank\" rel=\"noopener noreferrer\">http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;offerid=146261.373984189&amp;type=2&amp;subid=0</a></p>"
+    },
+    {
+      "slug": "2011-03-15-last-minutes-with-oden-from-phos-pictures-on-vimeo",
+      "file": "content/bookmarks/2011-03-15-last-minutes-with-oden-from-phos-pictures-on-vimeo.md",
+      "title": "Last Minutes with ODEN from phos pictures on Vimeo.",
+      "date": "2011-03-15",
+      "year": "2011",
+      "type": "video",
+      "source": "kayayalc.in",
+      "url": "https://vimeo.com/8191217",
+      "domain": "vimeo.com",
+      "tags": [
+        "video"
+      ],
+      "image": null,
+      "embedUrl": "https://player.vimeo.com/video/8191217",
+      "embedProvider": "vimeo",
+      "summary": "Last Minutes with ODEN from phos pictures on Vimeo. (via Vimeo Festival + Awards - Oct 8+9 New York City) Watch: https://vimeo.com/8191217",
+      "words": 22,
+      "readMinutes": 1,
+      "html": "<p><a href=\"http://vimeo.com/8191217\" target=\"_blank\" rel=\"noopener noreferrer\">Last Minutes with ODEN</a> from <a href=\"http://vimeo.com/user814889\" target=\"_blank\" rel=\"noopener noreferrer\">phos pictures</a> on <a href=\"http://vimeo.com\" target=\"_blank\" rel=\"noopener noreferrer\">Vimeo</a>.</p>\n<p>(via <a href=\"http://vimeo.com/awards/about\" target=\"_blank\" rel=\"noopener noreferrer\">Vimeo Festival + Awards - Oct 8+9 New York City</a>)</p>",
+      "fullHtml": "<p><a href=\"http://vimeo.com/8191217\" target=\"_blank\" rel=\"noopener noreferrer\">Last Minutes with ODEN</a> from <a href=\"http://vimeo.com/user814889\" target=\"_blank\" rel=\"noopener noreferrer\">phos pictures</a> on <a href=\"http://vimeo.com\" target=\"_blank\" rel=\"noopener noreferrer\">Vimeo</a>.</p>\n<p>(via <a href=\"http://vimeo.com/awards/about\" target=\"_blank\" rel=\"noopener noreferrer\">Vimeo Festival + Awards - Oct 8+9 New York City</a>)</p>\n<p>Watch: <a href=\"https://vimeo.com/8191217\" target=\"_blank\" rel=\"noopener noreferrer\">https://vimeo.com/8191217</a></p>"
+    },
+    {
+      "slug": "2011-03-07-saved-video-youtube-com",
+      "file": "content/bookmarks/2011-03-07-saved-video-youtube-com.md",
+      "title": "Saved video (youtube.com)",
+      "date": "2011-03-07",
+      "year": "2011",
+      "type": "video",
+      "source": "kayayalc.in",
+      "url": "https://www.youtube.com/watch?v=y_7howQzatw",
+      "domain": "youtube.com",
+      "tags": [
+        "video"
+      ],
+      "image": null,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/y_7howQzatw",
+      "embedProvider": "youtube",
+      "summary": "http:// Watch: https://www.youtube.com/watch?v=y_7howQzatw",
+      "words": 3,
+      "readMinutes": 1,
+      "html": "<p><a href=\"#http://\">http://</a></p>",
+      "fullHtml": "<p><a href=\"#http://\">http://</a></p>\n<p>Watch: <a href=\"https://www.youtube.com/watch?v=y_7howQzatw\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=y_7howQzatw</a></p>"
+    },
+    {
+      "slug": "2011-03-04-carl-sagan-s-baloney-detection-kit-part-2",
+      "file": "content/bookmarks/2011-03-04-carl-sagan-s-baloney-detection-kit-part-2.md",
+      "title": "Carl Sagan's Baloney Detection Kit Part.2",
+      "date": "2011-03-04",
+      "year": "2011",
+      "type": "note",
+      "source": "kayayalc.in",
+      "url": "https://kayayalc.in/post/3644982827/carl-sagans-baloney-detection-kit-part2",
+      "domain": "kayayalc.in",
+      "tags": [
+        "carl sagan",
+        "note"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Common fallacies of logic and rhetoric - Ad hominem - attacking the arguer and not the argument. - Argument from \"authority\". - Argument from adverse",
+      "words": 342,
+      "readMinutes": 2,
+      "html": "<p>Common fallacies of logic and rhetoric</p>\n<ul><li>Ad hominem - attacking the arguer and not the argument.</li></ul>\n<ul><li>Argument from &quot;authority&quot;.</li></ul>\n<ul><li>Argument from adverse consequences (putting pressure on the decision maker by pointing out dire consequences of an &quot;unfavorable&quot; decision).</li></ul>\n<ul><li>Appeal to ignorance (absence of evidence is not evidence of absence).</li></ul>\n<ul><li>Special pleading (typically referring to god&#39;s will).</li></ul>\n<ul><li>Begging the question (assuming an answer in the way the question is phrased).</li></ul>\n<ul><li>Observational selection (counting the hits and forgetting the misses).</li></ul>\n<ul><li>Statistics of small numbers (such as drawing conclusions from inadequate sample sizes).</li></ul>\n<ul><li>Misunderstanding the nature of statistics (President Eisenhower expressing astonishment and alarm on discovering that fully half of all Americans have below average intelligence!)</li></ul>\n<ul><li>Inconsistency (e.g. military expenditures based on worst case scenarios but scientific projections on environmental dangers thriftily ignored because they are not &quot;proved&quot;).</li></ul>\n<ul><li>Non sequitur - &quot;it does not follow&quot; - the logic falls down.</li></ul>\n<ul><li>Post hoc, ergo propter hoc - &quot;it happened after so it was caused by&quot; - confusion of cause and effect.</li></ul>\n<ul><li>Meaningless question (&quot;what happens when an irresistible force meets an immovable object?).</li></ul>\n<ul><li>Excluded middle - considering only the two extremes in a range of possibilities (making the &quot;other side&quot; look worse than it really is).</li></ul>\n<ul><li>Short-term v. long-term - a subset of excluded middle (&quot;why pursue fundamental science when we have so huge a budget deficit?&quot;).</li></ul>\n<ul><li>Slippery slope - a subset of excluded middle - unwarranted extrapolation of the effects (give an inch and they will take a mile).</li></ul>\n<ul><li>Confusion of correlation and causation.</li></ul>\n<ul><li>Caricaturing (or stereotyping) a position to make it easier to attack.</li></ul>\n<ul><li>Suppressed evidence or half-truths.</li></ul>\n<ul><li>Weasel words - for example, use of euphemisms for war such as &quot;police action&quot; to get around limitations on Presidential powers. &quot;An important art of politicians is to find new names for institutions which under old names have become odious to the public&quot;</li></ul>\n<p>(excerpted from The Planetary Society Australian Volunteer Coordinators Prepared by Michael Paine )</p>",
+      "fullHtml": "<p>Common fallacies of logic and rhetoric</p>\n<ul><li>Ad hominem - attacking the arguer and not the argument.</li></ul>\n<ul><li>Argument from &quot;authority&quot;.</li></ul>\n<ul><li>Argument from adverse consequences (putting pressure on the decision maker by pointing out dire consequences of an &quot;unfavorable&quot; decision).</li></ul>\n<ul><li>Appeal to ignorance (absence of evidence is not evidence of absence).</li></ul>\n<ul><li>Special pleading (typically referring to god&#39;s will).</li></ul>\n<ul><li>Begging the question (assuming an answer in the way the question is phrased).</li></ul>\n<ul><li>Observational selection (counting the hits and forgetting the misses).</li></ul>\n<ul><li>Statistics of small numbers (such as drawing conclusions from inadequate sample sizes).</li></ul>\n<ul><li>Misunderstanding the nature of statistics (President Eisenhower expressing astonishment and alarm on discovering that fully half of all Americans have below average intelligence!)</li></ul>\n<ul><li>Inconsistency (e.g. military expenditures based on worst case scenarios but scientific projections on environmental dangers thriftily ignored because they are not &quot;proved&quot;).</li></ul>\n<ul><li>Non sequitur - &quot;it does not follow&quot; - the logic falls down.</li></ul>\n<ul><li>Post hoc, ergo propter hoc - &quot;it happened after so it was caused by&quot; - confusion of cause and effect.</li></ul>\n<ul><li>Meaningless question (&quot;what happens when an irresistible force meets an immovable object?).</li></ul>\n<ul><li>Excluded middle - considering only the two extremes in a range of possibilities (making the &quot;other side&quot; look worse than it really is).</li></ul>\n<ul><li>Short-term v. long-term - a subset of excluded middle (&quot;why pursue fundamental science when we have so huge a budget deficit?&quot;).</li></ul>\n<ul><li>Slippery slope - a subset of excluded middle - unwarranted extrapolation of the effects (give an inch and they will take a mile).</li></ul>\n<ul><li>Confusion of correlation and causation.</li></ul>\n<ul><li>Caricaturing (or stereotyping) a position to make it easier to attack.</li></ul>\n<ul><li>Suppressed evidence or half-truths.</li></ul>\n<ul><li>Weasel words - for example, use of euphemisms for war such as &quot;police action&quot; to get around limitations on Presidential powers. &quot;An important art of politicians is to find new names for institutions which under old names have become odious to the public&quot;</li></ul>\n<p>(excerpted from The Planetary Society Australian Volunteer Coordinators Prepared by Michael Paine )</p>"
+    },
+    {
+      "slug": "2011-03-04-carl-sagan-s-baloney-detection-kit-part-1",
+      "file": "content/bookmarks/2011-03-04-carl-sagan-s-baloney-detection-kit-part-1.md",
+      "title": "Carl Sagan's Baloney Detection Kit Part.1",
+      "date": "2011-03-04",
+      "year": "2011",
+      "type": "note",
+      "source": "kayayalc.in",
+      "url": "https://kayayalc.in/post/3634601840/carl-sagans-baloney-detection-kit-part1",
+      "domain": "kayayalc.in",
+      "tags": [
+        "carl sagan",
+        "note"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Baloney Detection Kit Warning signs that suggest deception. Based on the book by Carl Sagan, The Demon Haunted World. The following are suggested as t",
+      "words": 176,
+      "readMinutes": 1,
+      "html": "<p>Baloney Detection Kit</p>\n<p>Warning signs that suggest deception. Based on the book by Carl Sagan, The Demon Haunted World.</p>\n<p>The following are suggested as tools for testing arguments and detecting fallacious or fraudulent arguments:</p>\n<ul><li>Wherever possible there must be independent confirmation of the facts.</li></ul>\n<ul><li>Encourage substantive debate on the evidence by knowledgeable proponents of all points of view.</li></ul>\n<ul><li>Arguments from authority carry little weight (in science there are no &quot;authorities&quot;).</li></ul>\n<ul><li>Spin more than one hypothesis - don&#39;t simply run with the first idea that caught your fancy.</li></ul>\n<ul><li>Try not to get overly attached to a hypothesis just because it&#39;s yours.</li></ul>\n<ul><li>Quantify, wherever possible.If there is a chain of argument every link in the chain must work.</li></ul>\n<ul><li>Occam&#39;s razor - if there are two hypotheses that explain the data equally well choose the simpler.</li></ul>\n<ul><li>Ask whether the hypothesis can, at least in principle, be falsified (shown to be false by some unambiguous test). In other words, it is testable? Can others duplicate the experiment and get the same result?</li></ul>",
+      "fullHtml": "<p>Baloney Detection Kit</p>\n<p>Warning signs that suggest deception. Based on the book by Carl Sagan, The Demon Haunted World.</p>\n<p>The following are suggested as tools for testing arguments and detecting fallacious or fraudulent arguments:</p>\n<ul><li>Wherever possible there must be independent confirmation of the facts.</li></ul>\n<ul><li>Encourage substantive debate on the evidence by knowledgeable proponents of all points of view.</li></ul>\n<ul><li>Arguments from authority carry little weight (in science there are no &quot;authorities&quot;).</li></ul>\n<ul><li>Spin more than one hypothesis - don&#39;t simply run with the first idea that caught your fancy.</li></ul>\n<ul><li>Try not to get overly attached to a hypothesis just because it&#39;s yours.</li></ul>\n<ul><li>Quantify, wherever possible.If there is a chain of argument every link in the chain must work.</li></ul>\n<ul><li>Occam&#39;s razor - if there are two hypotheses that explain the data equally well choose the simpler.</li></ul>\n<ul><li>Ask whether the hypothesis can, at least in principle, be falsified (shown to be false by some unambiguous test). In other words, it is testable? Can others duplicate the experiment and get the same result?</li></ul>"
+    },
+    {
+      "slug": "2011-03-03-great-minds-discuss-ideas-average-minds-discuss-events-s",
+      "file": "content/bookmarks/2011-03-03-great-minds-discuss-ideas-average-minds-discuss-events-s.md",
+      "title": "Great minds discuss ideas; Average minds discuss events; Small minds discuss people.",
+      "date": "2011-03-03",
+      "year": "2011",
+      "type": "quote",
+      "source": "kayayalc.in",
+      "url": "http://www.davidslog.com/",
+      "domain": "davidslog.com",
+      "tags": [
+        "quote"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Great minds discuss ideas; Average minds discuss events; Small minds discuss people. — Eleanor Roosevelt (via david)",
+      "words": 18,
+      "readMinutes": 1,
+      "html": "<blockquote><p>Great minds discuss ideas; Average minds discuss events; Small minds discuss people.</p></blockquote>\n<p>— Eleanor Roosevelt (via <a href=\"http://www.davidslog.com/\" target=\"_blank\" rel=\"noopener noreferrer\">david</a>)</p>",
+      "fullHtml": "<blockquote><p>Great minds discuss ideas; Average minds discuss events; Small minds discuss people.</p></blockquote>\n<p>— Eleanor Roosevelt (via <a href=\"http://www.davidslog.com/\" target=\"_blank\" rel=\"noopener noreferrer\">david</a>)</p>"
+    },
+    {
+      "slug": "2011-02-20-if-you-cannot-measure-it-you-cannot-improve-it",
+      "file": "content/bookmarks/2011-02-20-if-you-cannot-measure-it-you-cannot-improve-it.md",
+      "title": "If you cannot measure it, you cannot improve it.",
+      "date": "2011-02-20",
+      "year": "2011",
+      "type": "quote",
+      "source": "kayayalc.in",
+      "url": "https://kayayalc.in/post/3401130382/if-you-cannot-measure-it-you-cannot-improve-it",
+      "domain": "kayayalc.in",
+      "tags": [
+        "quote"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "If you cannot measure it, you cannot improve it.",
+      "words": 10,
+      "readMinutes": 1,
+      "html": "<blockquote><p>If you cannot measure it, you cannot improve it.</p></blockquote>",
+      "fullHtml": "<blockquote><p>If you cannot measure it, you cannot improve it.</p></blockquote>"
+    },
+    {
+      "slug": "2011-02-14-nigel-marsh-how-to-make-work-life-balance-work-tedxsydne",
+      "file": "content/bookmarks/2011-02-14-nigel-marsh-how-to-make-work-life-balance-work-tedxsydne.md",
+      "title": "Nigel Marsh: How to make work-life balance work (TEDxSydney)",
+      "date": "2011-02-14",
+      "year": "2011",
+      "type": "video",
+      "source": "kayayalc.in",
+      "url": "https://www.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work",
+      "domain": "ted.com",
+      "tags": [
+        "video"
+      ],
+      "image": null,
+      "embedUrl": "https://embed.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work",
+      "embedProvider": "ted",
+      "summary": "Watch: https://www.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work",
+      "words": 2,
+      "readMinutes": 1,
+      "html": "<p>Watch: <a href=\"https://www.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work</a></p>",
+      "fullHtml": "<p>Watch: <a href=\"https://www.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work</a></p>"
+    },
+    {
+      "slug": "2011-02-10-saved-video-youtube-com",
+      "file": "content/bookmarks/2011-02-10-saved-video-youtube-com.md",
+      "title": "Saved video (youtube.com)",
+      "date": "2011-02-10",
+      "year": "2011",
+      "type": "video",
+      "source": "kayayalc.in",
+      "url": "https://www.youtube.com/watch?v=DJfP-ru9nsU",
+      "domain": "youtube.com",
+      "tags": [
+        "video"
+      ],
+      "image": null,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/DJfP-ru9nsU",
+      "embedProvider": "youtube",
+      "summary": "Watch: https://www.youtube.com/watch?v=DJfP-ru9nsU",
+      "words": 2,
+      "readMinutes": 1,
+      "html": "<p>Watch: <a href=\"https://www.youtube.com/watch?v=DJfP-ru9nsU\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=DJfP-ru9nsU</a></p>",
+      "fullHtml": "<p>Watch: <a href=\"https://www.youtube.com/watch?v=DJfP-ru9nsU\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=DJfP-ru9nsU</a></p>"
+    },
+    {
+      "slug": "2011-02-09-success-is-all-about-safety-and-a-sincere-wish-in-improv",
+      "file": "content/bookmarks/2011-02-09-success-is-all-about-safety-and-a-sincere-wish-in-improv.md",
+      "title": "Success is all about safety and a sincere wish in improving outcomes and how we w…",
+      "date": "2011-02-09",
+      "year": "2011",
+      "type": "quote",
+      "source": "kayayalc.in",
+      "url": "https://kayayalc.in/post/3191433115/success-is-all-about-safety-and-a-sincere-wish-in",
+      "domain": "kayayalc.in",
+      "tags": [
+        "quote"
+      ],
+      "image": null,
+      "embedUrl": null,
+      "embedProvider": null,
+      "summary": "Success is all about safety and a sincere wish in improving outcomes and how we work together",
+      "words": 18,
+      "readMinutes": 1,
+      "html": "<blockquote><p>Success is all about safety and a sincere wish in improving outcomes and how we work together</p></blockquote>",
+      "fullHtml": "<blockquote><p>Success is all about safety and a sincere wish in improving outcomes and how we work together</p></blockquote>"
+    },
+    {
+      "slug": "2011-02-03-do-not-read-before-you-watch",
+      "file": "content/bookmarks/2011-02-03-do-not-read-before-you-watch.md",
+      "title": "-DO NOT READ BEFORE YOU WATCH-",
+      "date": "2011-02-03",
+      "year": "2011",
+      "type": "video",
+      "source": "kayayalc.in",
+      "url": "https://www.youtube.com/watch?v=R55e-uHQna0",
+      "domain": "youtube.com",
+      "tags": [
+        "video"
+      ],
+      "image": null,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/R55e-uHQna0",
+      "embedProvider": "youtube",
+      "summary": "-DO NOT READ BEFORE YOU WATCH- Fact #1: I bet a 100 of your preferred currency that, that kid hasn't seen the episodes. Fact #2: You can either watch",
+      "words": 81,
+      "readMinutes": 1,
+      "html": "<p>-DO NOT READ BEFORE YOU WATCH-</p>\n<p>Fact #1: I bet a 100 of your preferred currency that, that kid hasn&#39;t seen the episodes.</p>\n<p>Fact #2: You can either watch the story as seeing a cute kid doing funny things, or, you can let the story take you back to a time when you tried to move the furniture around with your jedi powers.</p>\n<p>Fact #3: Women are likely to be the first the first one and men the second.</p>",
+      "fullHtml": "<p>-DO NOT READ BEFORE YOU WATCH-</p>\n<p>Fact #1: I bet a 100 of your preferred currency that, that kid hasn&#39;t seen the episodes.</p>\n<p>Fact #2: You can either watch the story as seeing a cute kid doing funny things, or, you can let the story take you back to a time when you tried to move the furniture around with your jedi powers.</p>\n<p>Fact #3: Women are likely to be the first the first one and men the second.</p>\n<p>Watch: <a href=\"https://www.youtube.com/watch?v=R55e-uHQna0\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=R55e-uHQna0</a></p>"
+    },
+    {
+      "slug": "2011-02-03-a-must-watch",
+      "file": "content/bookmarks/2011-02-03-a-must-watch.md",
+      "title": "A must watch.",
+      "date": "2011-02-03",
+      "year": "2011",
+      "type": "video",
+      "source": "kayayalc.in",
+      "url": "https://www.youtube.com/watch?v=Ej_bT4PJFrg",
+      "domain": "youtube.com",
+      "tags": [
+        "video"
+      ],
+      "image": null,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Ej_bT4PJFrg",
+      "embedProvider": "youtube",
+      "summary": "A must watch. Watch: https://www.youtube.com/watch?v=Ej_bT4PJFrg",
+      "words": 5,
+      "readMinutes": 1,
+      "html": "<p>A must watch.</p>",
+      "fullHtml": "<p>A must watch.</p>\n<p>Watch: <a href=\"https://www.youtube.com/watch?v=Ej_bT4PJFrg\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=Ej_bT4PJFrg</a></p>"
+    },
+    {
+      "slug": "2011-02-01-dan-ariely-see-behavioural-economics-negotiating-at-kapa",
+      "file": "content/bookmarks/2011-02-01-dan-ariely-see-behavioural-economics-negotiating-at-kapa.md",
+      "title": "Dan Ariely (SEE: behavioural economics) negotiating at Kapali Carsi!",
+      "date": "2011-02-01",
+      "year": "2011",
+      "type": "video",
+      "source": "kayayalc.in",
+      "url": "https://vimeo.com/19131740",
+      "domain": "vimeo.com",
+      "tags": [
+        "video"
+      ],
+      "image": null,
+      "embedUrl": "https://player.vimeo.com/video/19131740",
+      "embedProvider": "vimeo",
+      "summary": "Dan Ariely (SEE: behavioural economics) negotiating at Kapali Carsi! Watch: https://vimeo.com/19131740",
+      "words": 11,
+      "readMinutes": 1,
+      "html": "<p>Dan Ariely (SEE: <a href=\"http://www.google.com.au/search?client=safari&amp;amp;rls=en&amp;amp;q=behavioural+economics&amp;amp;ie=UTF-8&amp;amp;oe=UTF-8&amp;amp;redir_esc=&amp;amp;ei=exlJTf7qD4qWvAPO6dnVDw\" target=\"_blank\" rel=\"noopener noreferrer\">behavioural economics</a>) negotiating at Kapali Carsi!</p>",
+      "fullHtml": "<p>Dan Ariely (SEE: <a href=\"http://www.google.com.au/search?client=safari&amp;amp;rls=en&amp;amp;q=behavioural+economics&amp;amp;ie=UTF-8&amp;amp;oe=UTF-8&amp;amp;redir_esc=&amp;amp;ei=exlJTf7qD4qWvAPO6dnVDw\" target=\"_blank\" rel=\"noopener noreferrer\">behavioural economics</a>) negotiating at Kapali Carsi!</p>\n<p>Watch: <a href=\"https://vimeo.com/19131740\" target=\"_blank\" rel=\"noopener noreferrer\">https://vimeo.com/19131740</a></p>"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824">
+  <defs>
+    <filter id="auroraBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="56"/>
+    </filter>
+    <filter id="lensShadow" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#040718" flood-opacity="0.52"/>
+    </filter>
+    <filter id="prismGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#062942" flood-opacity="0.48"/>
+    </filter>
+    <!-- macOS 26 Tahoe Obsidian-Indigo Glass Base -->
+    <linearGradient id="obsidianGlass" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#1E2749"/>
+      <stop offset="48%" stop-color="#121833"/>
+      <stop offset="100%" stop-color="#090D1F"/>
+    </linearGradient>
+    <radialGradient id="topGlassSheen" cx="0.28" cy="0.14" r="0.72">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.30"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#090D1F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="30%" stop-color="#A5B4FC" stop-opacity="0.25"/>
+      <stop offset="70%" stop-color="#1E293B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="frostedGlassRing" x1="0.1" y1="0.05" x2="0.9" y2="0.95">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="48%" stop-color="#C7D2FE" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0.26"/>
+    </linearGradient>
+    <linearGradient id="prismUpper" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#A5F3FC"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="prismLower" x1="0" y1="0.2" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <clipPath id="tileClip">
+      <rect x="100" y="100" width="824" height="824" rx="185" ry="185"/>
+    </clipPath>
+  </defs>
+
+  <!-- Deep Obsidian Liquid Glass squircle on the standard macOS 824x824 grid (no baked outer shadow; macOS Dock/Finder provides elevation) -->
+  <rect x="100" y="100" width="824" height="824" rx="185" ry="185" fill="url(#obsidianGlass)"/>
+
+  <g clip-path="url(#tileClip)">
+    <rect x="100" y="100" width="824" height="824" fill="url(#topGlassSheen)"/>
+    <ellipse cx="640" cy="360" rx="230" ry="200" fill="#2DD4BF" fill-opacity="0.26" filter="url(#auroraBlur)"/>
+    <ellipse cx="350" cy="650" rx="240" ry="190" fill="#6366F1" fill-opacity="0.30" filter="url(#auroraBlur)"/>
+    <circle cx="512" cy="512" r="308" fill="#FFFFFF" fill-opacity="0.065" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="3"/>
+    <rect x="100" y="100" width="824" height="824" rx="185" ry="185" fill="none" stroke="url(#glassRim)" stroke-width="8"/>
+  </g>
+
+  <!-- Sculpted frosted crystal outer focus ring -->
+  <g filter="url(#lensShadow)">
+    <circle cx="512" cy="512" r="246" fill="none" stroke="url(#frostedGlassRing)" stroke-width="46"/>
+    <path d="M 304 382 A 246 246 0 0 1 638 302"
+          fill="none" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- Sculpted 4-point Liquid Glass Clarity Star / Prism Lens -->
+  <g filter="url(#prismGlow)">
+    <path d="M 512 296 C 534 440 584 490 728 512 C 584 534 534 584 512 728 C 490 584 440 534 296 512 C 440 490 490 440 512 296 Z"
+          fill="url(#prismLower)"/>
+    <path d="M 512 296 C 534 440 584 490 728 512 L 512 512 L 296 512 C 440 490 490 440 512 296 Z"
+          fill="url(#prismUpper)" fill-opacity="0.92"/>
+    <path d="M 512 318 L 512 706 M 318 512 L 706 512"
+          stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="512" cy="512" r="28" fill="#FFFFFF" fill-opacity="0.94"/>
+  </g>
+</svg>

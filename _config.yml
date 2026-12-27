@@ -1,6 +1,10 @@
 exclude:
   - .data
   - node_modules
+  - scripts
+  - content
   - server.js
   - package.json
   - package-lock.json
+  - SYNDICATION.md
+  - knee-wrap-lifestyle.png

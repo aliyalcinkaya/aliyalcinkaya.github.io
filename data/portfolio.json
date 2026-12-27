@@ -1,0 +1,136 @@
+{
+  "identity": {
+    "name": "Ali Yalcin Kaya",
+    "location": "Sydney",
+    "headline": "Founder building marketing data infrastructure, local-first macOS apps, e-commerce brands, and electronic music.",
+    "bullets": [
+      "building data tools",
+      "figuring out marketing",
+      "making and listening to music",
+      "practicing vipassana",
+      "researching health products"
+    ]
+  },
+  "ventures": [
+    {
+      "name": "Vendo Data",
+      "url": "https://vendodata.com",
+      "icon": "assets/vendo-logo.png",
+      "fullBleed": false,
+      "status": "Active",
+      "statusTone": "green",
+      "description": "Marketing data platform uniting marketing, sales, and customer data for reporting, attribution, activation, and AI agents."
+    },
+    {
+      "name": "Growth Analytics Marketing",
+      "url": "https://www.growthanalyticsmarketing.com/",
+      "icon": "assets/gam-logo.png",
+      "fullBleed": false,
+      "status": "Active",
+      "statusTone": "green",
+      "description": "Consultancy helping teams implement AI and automate the analytics and marketing workflows they run every day."
+    },
+    {
+      "name": "GAM.so",
+      "url": "https://www.gam.so/",
+      "icon": "assets/icons/gam-so.svg",
+      "fullBleed": true,
+      "status": "macOS",
+      "statusTone": "vermilion",
+      "description": "Local-first marketing data warehouse for macOS built on DuckDB with SQL Studio and native MCP/AI connectors."
+    },
+    {
+      "name": "Piri Red",
+      "url": "https://pirired.com",
+      "icon": "assets/icons/piri-red.svg",
+      "fullBleed": false,
+      "status": "E-commerce",
+      "statusTone": "red",
+      "description": "Direct-to-consumer e-commerce brand designing and selling red light therapy devices."
+    },
+    {
+      "name": "Coach",
+      "url": null,
+      "icon": "assets/icons/coach.svg",
+      "fullBleed": true,
+      "status": "Beta",
+      "statusTone": "teal",
+      "description": "Native macOS menu bar app for weekly and daily sprint planning paired with read-only AI coding agent tracking."
+    },
+    {
+      "name": "Attriva.com",
+      "url": null,
+      "icon": "assets/icons/attriva.svg",
+      "fullBleed": true,
+      "status": "Dead",
+      "statusTone": "dead",
+      "description": "Former SaaS product that automated importing advertising spend and cost data directly into Google Analytics."
+    }
+  ],
+  "openSource": [
+    {
+      "name": "vendo-cli",
+      "url": "https://github.com/vendo-analytics/vendo-cli",
+      "icon": "assets/icons/oss-cli.svg",
+      "tag": "CLI",
+      "description": "Terminal CLI for inspecting, running, and managing Vendo data pipelines from the command line."
+    },
+    {
+      "name": "mac-app-boilerplate",
+      "url": "https://github.com/aliyalcinkaya/mac-app-boilerplate",
+      "icon": "assets/icons/oss-mac.svg",
+      "tag": "Swift",
+      "description": "Open-source starting template for building polished, native macOS apps quickly."
+    },
+    {
+      "name": "studio-local",
+      "url": "https://github.com/aliyalcinkaya/studio-local",
+      "icon": "assets/icons/oss-studio.svg",
+      "tag": "Video",
+      "description": "Local music video editor with waveform timeline, storyboard, beat markers, subtitles, and MP4/Blender export."
+    },
+    {
+      "name": "data-rack",
+      "url": "https://github.com/aliyalcinkaya/data-rack",
+      "icon": "assets/icons/oss-rack.svg",
+      "tag": "React",
+      "description": "Standalone React Flow rack view of a data pipeline, extracted directly from Vendo."
+    },
+    {
+      "name": "growth-marketing-skills",
+      "url": "https://github.com/vendo-analytics/growth-marketing-skills",
+      "icon": "assets/icons/oss-skills.svg",
+      "tag": "AI Skills",
+      "description": "Portable marketing strategy, analytics measurement, and search ads skills for AI coding agents."
+    },
+    {
+      "name": "AI-GTM-QA",
+      "url": "https://github.com/Growth-Analytics-Marketing/AI-GTM-QA",
+      "icon": "assets/icons/oss-gtm.svg",
+      "tag": "Analytics",
+      "description": "AI-powered Google Tag Manager QA and analytics audit tool by Growth Analytics Marketing and Vendo."
+    },
+    {
+      "name": "obsidian-slash-menu",
+      "url": "https://github.com/aliyalcinkaya/obsidian-slash-menu",
+      "icon": "assets/icons/oss-slash.svg",
+      "tag": "Obsidian",
+      "description": "Notion-style slash command menu plugin for faster formatting and styling in Obsidian."
+    },
+    {
+      "name": "mixpanel-lexicon-manager",
+      "url": "https://github.com/aliyalcinkaya/mixpanel-lexicon-manager",
+      "icon": "assets/icons/oss-lexicon.svg",
+      "tag": "Data",
+      "description": "Utility for auditing and managing Mixpanel Lexicon schemas and event definitions at scale."
+    }
+  ],
+  "social": [
+    { "label": "GitHub", "icon": "github", "handle": "@aliyalcinkaya", "url": "https://github.com/aliyalcinkaya" },
+    { "label": "X", "icon": "x", "handle": "@AliYalcinKaya", "url": "https://x.com/AliYalcinKaya" },
+    { "label": "LinkedIn", "icon": "linkedin", "handle": "/in/aliyalcinkaya", "url": "https://www.linkedin.com/in/aliyalcinkaya/" },
+    { "label": "Facebook", "icon": "facebook", "handle": "/yalciiiiiiin", "url": "https://www.facebook.com/yalciiiiiiin" },
+    { "label": "Spotify", "icon": "spotify", "handle": "Playlist", "url": "https://open.spotify.com/playlist/2HgaO04SS7xqRaGXuTA6nP?si=13642996e6884d44" },
+    { "label": "Suno", "icon": "suno", "handle": "@yalcinkaya", "url": "https://suno.com/@yalcinkaya" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "localSources": {
+    "gamWebsiteRepo": "/Users/ayk/Dev/gam/gam-website",
+    "vendoWebsiteRepo": "/Users/ayk/Dev/vendo/vendo-website-v2"
+  },
+  "rssFeeds": [
+    {
+      "source": "vendodata.com",
+      "type": "article",
+      "url": "https://vendodata.com/blog/feed.xml"
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+import { tracks as publishedTracks } from "../tracks.js";
+import { createListeningStats } from "../listening-stats.js";
+
+const spore = {
+  title: "Spore",
+  path: "16/?quality=low&seed=spore&palette=pollen&auto=false",
+};
+
+const sketches = new Map([
+  [
+    "assets/music/maze-vocoder.mp3",
+    {
+      title: "Tesseract",
+      path: "8/?quality=low&seed=maze&auto=false&animation=chase&pattern=gradient&lights=ocean",
+    },
+  ],
+  ["assets/music/music-to-soul.mp3", spore],
+  [
+    "assets/music/music-to.mp3",
+    {
+      title: "Feather",
+      path: "12/?quality=low&seed=feather&auto=false&look=dark&palette=snowy&feathers=4500",
+    },
+  ],
+]);
+
+const PLAY_SVG = `<polygon points="6,4 20,12 6,20"/>`;
+const PAUSE_SVG = `<rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/>`;
+const VOL_ON_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`;
+const VOL_MUTE_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>`;
+
+function formatTime(seconds) {
+  const total = Number.isFinite(seconds) ? Math.floor(seconds) : 0;
+  return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}`;
+}
+
+export function initPlayerWidget({ openModal }) {
+  const audio = document.querySelector("#site-audio");
+  const stage = document.querySelector("#stage");
+  const stageLabel = document.querySelector("#stage-sketch-label");
+  const stagePlayOverlay = document.querySelector("#stage-play-overlay");
+  const toggleVisualBtn = document.querySelector("#toggle-visual");
+  const expandBtn = document.querySelector("#expand-stage");
+  const titleEl = document.querySelector("#title");
+  const subEl = document.querySelector("#track-sub");
+  const statePill = document.querySelector("#player-state-pill");
+  const prevBtn = document.querySelector("#prev");
+  const playBtn = document.querySelector("#play");
+  const playSvg = document.querySelector("#play-svg");
+  const nextBtn = document.querySelector("#next");
+  const muteBtn = document.querySelector("#mute");
+  const volumeSlider = document.querySelector("#volume");
+  const seek = document.querySelector("#seek");
+  const elapsed = document.querySelector("#elapsed");
+  const duration = document.querySelector("#duration");
+  const queueEl = document.querySelector("#queue");
+  const fileInput = document.querySelector("#file");
+  const statusEl = document.querySelector("#playback-status");
+  const miniPill = document.querySelector("#mini-audio-pill");
+  const miniIcon = document.querySelector("#mini-audio-icon");
+  const miniLabel = document.querySelector("#mini-audio-label");
+
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  const selectForStats = createListeningStats(audio);
+  const tracks = [...publishedTracks];
+
+  let current = 0;
+  let localUrl;
+  let visualEnabled = false;
+  let activeSketch;
+  let hasInteracted = false;
+
+  audio.volume = 1;
+  audio.muted = false;
+
+  function currentSketch() {
+    const src = audio.getAttribute("src");
+    return sketches.get(src) ?? spore;
+  }
+
+  function buildSketchUrl(sketch, targetEl) {
+    const url = new URL("assets/spore/" + sketch.path, document.baseURI);
+    const w = Math.max(320, targetEl?.clientWidth || 480);
+    const h = Math.max(200, targetEl?.clientHeight || 260);
+    const dpr = Math.min(1, 1400 / w, 900 / h);
+    url.searchParams.set("dpr", dpr.toFixed(3));
+    return url.href;
+  }
+
+  function syncVisualStage() {
+    const src = audio.getAttribute("src");
+    const sketch = currentSketch();
+    const poster = tracks.find(t => t.src === src)?.poster ?? "assets/spore/poster.jpg";
+    stage.style.setProperty("--visual-poster", `url("${poster}")`);
+
+    const canAnimate = visualEnabled && !reducedMotion.matches;
+    toggleVisualBtn.setAttribute("aria-pressed", String(canAnimate));
+    toggleVisualBtn.textContent = canAnimate ? "Visual On" : "Visual";
+    stageLabel.textContent = canAnimate ? `${sketch.title} · Live` : sketch.title;
+
+    const existingFrame = stage.querySelector("iframe");
+    if (!canAnimate) {
+      if (existingFrame) existingFrame.remove();
+      activeSketch = null;
+      return;
+    }
+
+    if (sketch !== activeSketch || !existingFrame) {
+      activeSketch = sketch;
+      const frame = existingFrame ?? document.createElement("iframe");
+      frame.classList.remove("ready");
+      frame.title = `${sketch.title}, a Three.js animation by Jaume Sanchez Elias`;
+      frame.src = buildSketchUrl(sketch, stage);
+      if (!existingFrame) stage.prepend(frame);
+    }
+  }
+
+  function updateTimeline() {
+    const len = Number.isFinite(audio.duration) ? audio.duration : 0;
+    seek.disabled = len === 0;
+    seek.max = len;
+    seek.value = audio.currentTime;
+    elapsed.textContent = formatTime(audio.currentTime);
+    duration.textContent = formatTime(len);
+    seek.setAttribute("aria-valuetext", `${elapsed.textContent} of ${duration.textContent}`);
+  }
+
+  function updateVolumeUi() {
+    const isMuted = audio.muted || audio.volume === 0;
+    muteBtn.innerHTML = isMuted ? VOL_MUTE_SVG : VOL_ON_SVG;
+    muteBtn.setAttribute("aria-label", isMuted ? "Unmute" : "Mute");
+    volumeSlider.value = String(audio.muted ? 0 : audio.volume);
+  }
+
+  function updateUI() {
+    const playing = !audio.paused && !audio.ended;
+    playSvg.innerHTML = playing ? PAUSE_SVG : PLAY_SVG;
+    playBtn.setAttribute("aria-label", playing ? "Pause" : "Play");
+    stagePlayOverlay.classList.toggle("is-playing", playing);
+    prevBtn.disabled = current === 0;
+    nextBtn.disabled = current === tracks.length - 1;
+
+    if (playing) {
+      statePill.className = "deck-status-badge is-playing";
+      statePill.innerHTML = `<span class="led-dot" aria-hidden="true"></span>Playing`;
+    } else {
+      statePill.className = "deck-status-badge";
+      statePill.innerHTML = `<span class="led-dot" aria-hidden="true"></span>Idle`;
+    }
+
+    if (hasInteracted) {
+      miniPill.hidden = false;
+      miniPill.classList.toggle("paused", !playing);
+      miniIcon.textContent = playing ? "❚❚" : "▶";
+      miniLabel.textContent = tracks[current]?.title ?? "";
+    }
+
+    const rows = queueEl.querySelectorAll(".queue-row");
+    rows.forEach((row, idx) => {
+      const isCurrent = idx === current;
+      row.setAttribute("aria-current", isCurrent ? "true" : "false");
+      const meta = row.querySelector(".queue-row-state");
+      if (meta) {
+        meta.textContent = isCurrent ? (playing ? "Playing" : "Paused") : tracks[idx]?.file ? "Local" : "";
+      }
+    });
+
+    updateTimeline();
+    updateVolumeUi();
+    window.dispatchEvent(
+      new CustomEvent("site-audio-state", {
+        detail: { trackId: tracks[current]?.id || null, playing },
+      })
+    );
+  }
+
+  async function startPlayback() {
+    hasInteracted = true;
+    statusEl.textContent = "";
+    try {
+      // Recover cleanly if initial preload errored or source was reset
+      if (audio.error || audio.readyState === 0) {
+        const track = tracks[current];
+        if (track) {
+          audio.src = localUrl || track.src;
+          audio.load();
+        }
+      }
+      if (audio.muted) audio.muted = false;
+      if (audio.volume === 0) audio.volume = 0.85;
+      await audio.play();
+      if (!visualEnabled && !reducedMotion.matches) {
+        visualEnabled = true;
+        syncVisualStage();
+      }
+    } catch (err) {
+      if (err?.name !== "AbortError") {
+        statusEl.textContent = `Audio could not start (${err?.name || "error"}). Try clicking Play again or open in Chrome/Safari.`;
+      }
+    }
+    updateUI();
+  }
+
+  function togglePlayback() {
+    hasInteracted = true;
+    if (audio.paused || audio.ended) startPlayback();
+    else {
+      audio.pause();
+      updateUI();
+    }
+  }
+
+  function renderQueueRow(track, idx) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "queue-row";
+    btn.setAttribute("role", "listitem");
+    const left = document.createElement("span");
+    const num = document.createElement("span");
+    num.className = "queue-idx";
+    num.textContent = String(idx + 1).padStart(2, "0");
+    left.append(num, document.createTextNode(track.title));
+
+    const state = document.createElement("span");
+    state.className = "queue-row-state mono";
+    state.style.fontSize = "10.5px";
+    btn.append(left, state);
+    btn.addEventListener("click", () => {
+      if (idx === current) togglePlayback();
+      else selectTrack(idx, true);
+    });
+    queueEl.append(btn);
+  }
+
+  function selectTrack(index, shouldPlay) {
+    const track = tracks[index];
+    if (!track) return;
+    if (index === current && audio.getAttribute("src") && !audio.error) {
+      if (shouldPlay) startPlayback();
+      return;
+    }
+    current = index;
+    const oldUrl = localUrl;
+    localUrl = track.file ? URL.createObjectURL(track.file) : undefined;
+    selectForStats(track.id);
+    audio.src = localUrl || track.src;
+    audio.load();
+    audio.dispatchEvent(new Event("trackchange"));
+    if (oldUrl) URL.revokeObjectURL(oldUrl);
+
+    titleEl.textContent = track.title;
+    subEl.textContent = track.file ? "Local audio file" : "Original track · Ali Yalcin Kaya";
+    statusEl.textContent = "";
+    syncVisualStage();
+    updateUI();
+    if (shouldPlay) startPlayback();
+  }
+
+  tracks.forEach(renderQueueRow);
+
+  fileInput.addEventListener("change", () => {
+    for (const file of fileInput.files) {
+      const track = { file, title: file.name.replace(/\.[^.]+$/, "") };
+      tracks.push(track);
+      renderQueueRow(track, tracks.length - 1);
+    }
+    fileInput.value = "";
+    updateUI();
+  });
+
+  playBtn.addEventListener("click", togglePlayback);
+  miniPill.addEventListener("click", togglePlayback);
+  stagePlayOverlay.addEventListener("click", togglePlayback);
+
+  prevBtn.addEventListener("click", () => selectTrack(current - 1, !audio.paused));
+  nextBtn.addEventListener("click", () => selectTrack(current + 1, !audio.paused));
+  audio.addEventListener("ended", () => {
+    if (current + 1 < tracks.length) selectTrack(current + 1, true);
+    else updateUI();
+  });
+
+  seek.addEventListener("input", () => {
+    audio.currentTime = Number(seek.value);
+    updateTimeline();
+  });
+
+  muteBtn.addEventListener("click", () => {
+    audio.muted = !audio.muted;
+    if (!audio.muted && audio.volume === 0) audio.volume = 0.85;
+    updateVolumeUi();
+  });
+
+  volumeSlider.addEventListener("input", () => {
+    const v = Number(volumeSlider.value);
+    audio.volume = v;
+    audio.muted = v === 0;
+    updateVolumeUi();
+  });
+
+  toggleVisualBtn.addEventListener("click", e => {
+    e.stopPropagation();
+    visualEnabled = !visualEnabled;
+    syncVisualStage();
+  });
+
+  expandBtn.addEventListener("click", e => {
+    e.stopPropagation();
+    const sketch = currentSketch();
+    const wasInline = visualEnabled;
+    if (wasInline) {
+      visualEnabled = false;
+      syncVisualStage();
+    }
+    const url = buildSketchUrl(sketch, { clientWidth: 1120, clientHeight: 700 });
+    openModal({
+      title: `${sketch.title} — ${tracks[current]?.title ?? ""}`,
+      url,
+      onClose: () => {
+        if (wasInline) {
+          visualEnabled = true;
+          syncVisualStage();
+        }
+      },
+    });
+  });
+
+  for (const ev of ["loadedmetadata", "canplay", "emptied", "durationchange", "play", "pause", "ended", "timeupdate", "volumechange"]) {
+    audio.addEventListener(ev, updateUI);
+  }
+  audio.addEventListener("error", () => {
+    statusEl.textContent = "This track could not load. Choose another song or try again.";
+  });
+  reducedMotion.addEventListener("change", syncVisualStage);
+
+  selectTrack(0, false);
+
+  return {
+    tracks,
+    getState() {
+      return {
+        trackId: tracks[current]?.id || null,
+        playing: !audio.paused && !audio.ended,
+      };
+    },
+    toggleTrackById(id) {
+      const idx = tracks.findIndex(t => t.id === id);
+      if (idx < 0) return;
+      if (idx === current) togglePlayback();
+      else selectTrack(idx, true);
+    },
+    openTrackVisualById(id) {
+      const idx = tracks.findIndex(t => t.id === id);
+      if (idx >= 0 && idx !== current) selectTrack(idx, true);
+      else if (audio.paused) startPlayback();
+      expandBtn.click();
+    },
+  };
+}

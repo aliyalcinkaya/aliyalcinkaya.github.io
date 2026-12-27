@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Audio-Reactive WebGL Stage · Ali Yalcin Kaya</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #141412;
+      color: #f5f3ec;
+      font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+      overflow: hidden;
+    }
+    .stage-wrap { position: relative; width: 100%; height: 100%; }
+    iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .hud {
+      position: absolute;
+      inset: 12px 12px auto;
+      display: flex;
+      gap: 6px;
+      pointer-events: auto;
+      background: rgba(18, 17, 15, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 4px;
+      width: fit-content;
+    }
+    button {
+      background: transparent;
+      color: #b5b0a4;
+      border: 1px solid transparent;
+      padding: 4px 10px;
+      font: inherit;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+    }
+    button:hover { color: #fff; border-color: rgba(255, 255, 255, 0.28); }
+    button.active {
+      color: #fff;
+      background: #df4a16;
+      border-color: #df4a16;
+    }
+    .credit {
+      position: absolute;
+      inset: auto 12px 12px;
+      display: flex;
+      justify-content: space-between;
+      color: rgba(245, 243, 236, 0.72);
+      font-size: 11px;
+      pointer-events: none;
+    }
+    .credit a { color: #f5f3ec; pointer-events: auto; }
+  </style>
+</head>
+<body>
+  <div class="stage-wrap">
+    <iframe id="sketch" title="Three.js interactive visual"></iframe>
+    <div class="hud" role="tablist" aria-label="Visual sketch">
+      <button data-sketch="tesseract" class="active">01 Tesseract</button>
+      <button data-sketch="spore">02 Spore</button>
+      <button data-sketch="feather">03 Feather</button>
+    </div>
+    <div class="credit">
+      <span>DRAG TO ORBIT · SCROLL TO ZOOM</span>
+      <span>Visuals by <a href="https://spite.github.io/codevember-2026/" target="_blank" rel="noopener noreferrer">Jaume Sanchez Elias</a></span>
+    </div>
+  </div>
+  <script>
+    const sketches = {
+      tesseract: "../../assets/spore/8/?quality=low&seed=maze&auto=false&animation=chase&pattern=gradient&lights=ocean&dpr=1",
+      spore: "../../assets/spore/16/?quality=low&seed=spore&palette=pollen&auto=false&dpr=1",
+      feather: "../../assets/spore/12/?quality=low&seed=feather&auto=false&look=dark&palette=snowy&feathers=4500&dpr=1"
+    };
+    const frame = document.getElementById("sketch");
+    const buttons = document.querySelectorAll("button[data-sketch]");
+    function select(key) {
+      frame.src = sketches[key] || sketches.tesseract;
+      buttons.forEach(btn => btn.classList.toggle("active", btn.dataset.sketch === key));
+    }
+    buttons.forEach(btn => btn.addEventListener("click", () => select(btn.dataset.sketch)));
+    select("tesseract");
+  </script>
+</body>
+</html>

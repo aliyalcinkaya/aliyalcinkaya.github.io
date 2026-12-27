@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824">
+  <!-- The gam.so Horizon mark, cropped tightly to the 824-point tile -->
+  <rect x="100" y="100" width="824" height="824" rx="165" fill="#fafaf8"/>
+  <g transform="translate(166 166) scale(10.8125)">
+    <path fill="#c45330" d="M9 30a23 23 0 0 1 46 0C36 36 31 19 9 30ZM4 36c9-5 18-7 29-2s18 5 27 1v8c-10 4-18 4-29-1S14 38 4 44Zm6 11c7-3 13-4 21 0s14 5 23 4c-10 8-20 6-28 2-6-3-10-3-16-1Z"/>
+  </g>
+</svg>
