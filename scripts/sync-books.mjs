@@ -6,6 +6,7 @@
  * /Users/ayk/Dev/experiments/choose-your-own-adventure/scripts/preview-reader.mjs,
  * adding only a native "Back to website" (← YK) icon link in the top bar.
  */
+import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -23,6 +24,9 @@ const { render } = await import(pathToFileURL(resolve(cyoaRepo, "scripts/preview
 
 const BACK_TO_SITE_STYLE = `
 <style id="site-back-style">
+html, body {
+  touch-action: pan-x pan-y;
+}
 .site-back-btn {
   display: inline-flex;
   align-items: center;
@@ -75,6 +79,17 @@ const BACK_TO_SITE_LINK = `<a class="site-back-btn" href="/feed" target="_top" t
 const BACK_TO_SITE_SCRIPT = `
 <script>
 (() => {
+  const preventGesture = (e) => e.preventDefault();
+  document.addEventListener('gesturestart', preventGesture, { passive: false });
+  document.addEventListener('gesturechange', preventGesture, { passive: false });
+  document.addEventListener('gestureend', preventGesture, { passive: false });
+  document.addEventListener('touchmove', (e) => {
+    if (e.touches.length > 1 || (typeof e.scale === 'number' && e.scale !== 1)) e.preventDefault();
+  }, { passive: false });
+  window.addEventListener('wheel', (e) => {
+    if (e.ctrlKey) e.preventDefault();
+  }, { passive: false });
+
   const btn = document.querySelector('.site-back-btn');
   if (!btn) return;
   btn.addEventListener('click', (e) => {
@@ -92,8 +107,11 @@ const BACK_TO_SITE_SCRIPT = `
 </script>`;
 
 function injectBackToSiteIcon(html) {
-  if (html.includes("site-back-btn")) return html;
-  let out = html;
+  let out = html.replace(
+    /<meta\s+name="viewport"\s+content="[^"]*"\s*\/?>/i,
+    '<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />'
+  );
+  if (out.includes("site-back-btn")) return out;
   if (out.includes("</head>")) {
     out = out.replace("</head>", `${BACK_TO_SITE_STYLE}\n</head>`);
   }
@@ -158,12 +176,53 @@ for (const book of FULL_BOOKS) {
   );
 }
 
-// Sync unmodified Codex builds for The Light Below + inject Back-to-site icon
-for (const file of ["the-light-below.html", "styles.html"]) {
+const MIME_EXT = {
+  "font/woff2": "woff2",
+  "image/webp": "webp",
+  "audio/mpeg": "mp3",
+};
+
+function extractEmbeddedAssets(html, assetFolderName) {
+  const destDir = resolve(outBase, assetFolderName);
+  rmSync(destDir, { recursive: true, force: true });
+  mkdirSync(destDir, { recursive: true });
+
+  const written = new Map();
+  let count = 0;
+  let totalBytes = 0;
+
+  const out = html.replace(
+    /data:(font\/woff2|image\/webp|audio\/mpeg);base64,([A-Za-z0-9+/=]+)/g,
+    (_, mime, b64) => {
+      const ext = MIME_EXT[mime];
+      const buf = Buffer.from(b64, "base64");
+      const hash = createHash("sha1").update(buf).digest("hex").slice(0, 12);
+      const filename = `${hash}.${ext}`;
+      if (!written.has(filename)) {
+        writeFileSync(resolve(destDir, filename), buf);
+        written.set(filename, buf.length);
+        totalBytes += buf.length;
+        count += 1;
+      }
+      return `/experiments/choose-your-own-adventure/${assetFolderName}/${filename}`;
+    }
+  );
+
+  return { html: out, count, totalBytes };
+}
+
+// Sync unmodified Codex builds for The Light Below + web-split embedded assets + Back-to-site icon
+for (const { file, assetFolder } of [
+  { file: "the-light-below.html", assetFolder: "the-light-below-assets" },
+  { file: "styles.html", assetFolder: "styles-assets" },
+]) {
   const src = resolve(cyoaLightDist, file);
   if (existsSync(src)) {
-    const html = injectBackToSiteIcon(readFileSync(src, "utf8"));
+    const raw = injectBackToSiteIcon(readFileSync(src, "utf8"));
+    const { html, count, totalBytes } = extractEmbeddedAssets(raw, assetFolder);
     writeFileSync(resolve(outBase, file), html, "utf8");
-    console.log(`Synced ${file} with Back-to-website icon`);
+    console.log(
+      `Synced ${file} (${Math.round(Buffer.byteLength(html) / 1024)} KB) + ${count} split assets (${(totalBytes / 1024 / 1024).toFixed(2)} MB) -> ${assetFolder}/`
+    );
   }
 }

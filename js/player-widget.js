@@ -75,6 +75,37 @@ export function initPlayerWidget({ openModal }) {
   let lastLoggedTrackKey = null;
   let lastPausedAt = 0;
   let lastBroadcastKey = "";
+  let lastMediaSessionKey = "";
+
+  function syncMediaSession() {
+    if (!("mediaSession" in navigator)) return;
+    const media = getCurrentMedia();
+    const playing = !audio.paused && !audio.ended;
+    try {
+      navigator.mediaSession.playbackState = playing ? "playing" : hasInteracted ? "paused" : "none";
+      const key = `${media?.id || ""}|${media?.title || ""}|${activeClip ? 1 : 0}`;
+      if (media && key !== lastMediaSessionKey && typeof MediaMetadata === "function") {
+        lastMediaSessionKey = key;
+        const posterPath = media.poster || media.image || "assets/og-card.png";
+        const artworkSrc = new URL(posterPath, location.origin).href;
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: media.title || "Ali Yalcin Kaya",
+          artist: "Ali Yalcin Kaya",
+          album: activeClip ? activeClip.subtitle || "Interactive Book" : "Original Tracks",
+          artwork: [{ src: artworkSrc }],
+        });
+      }
+      if (typeof navigator.mediaSession.setPositionState === "function" && Number.isFinite(audio.duration) && audio.duration > 0) {
+        navigator.mediaSession.setPositionState({
+          duration: audio.duration,
+          playbackRate: audio.playbackRate || 1,
+          position: Math.min(audio.currentTime, audio.duration),
+        });
+      }
+    } catch {
+      // Ignore unsupported Media Session properties on older browsers
+    }
+  }
 
   audio.volume = 1;
   audio.muted = false;
@@ -133,6 +164,17 @@ export function initPlayerWidget({ openModal }) {
     elapsed.textContent = formatTime(audio.currentTime);
     duration.textContent = formatTime(len);
     seek.setAttribute("aria-valuetext", `${elapsed.textContent} of ${duration.textContent}`);
+    if (!audio.paused && !audio.ended && "mediaSession" in navigator && typeof navigator.mediaSession.setPositionState === "function" && len > 0) {
+      try {
+        navigator.mediaSession.setPositionState({
+          duration: len,
+          playbackRate: audio.playbackRate || 1,
+          position: Math.min(audio.currentTime, len),
+        });
+      } catch {
+        // Ignore transient seek/duration mismatches
+      }
+    }
   }
 
   function updateVolumeUi() {
@@ -178,6 +220,7 @@ export function initPlayerWidget({ openModal }) {
 
     updateTimeline();
     updateVolumeUi();
+    syncMediaSession();
     const broadcastKey = `${media?.id || ""}|${playing ? 1 : 0}|${activeClip ? 1 : 0}`;
     if (broadcastKey !== lastBroadcastKey) {
       lastBroadcastKey = broadcastKey;
@@ -291,14 +334,14 @@ export function initPlayerWidget({ openModal }) {
     if (shouldPlay) startPlayback();
   }
 
-  function toggleAudioClip({ id, title, src, subtitle = "Audio Narration · Ali Yalcin Kaya", trigger = "feed" }) {
+  function toggleAudioClip({ id, title, src, image = null, subtitle = "Audio Narration · Ali Yalcin Kaya", trigger = "feed" }) {
     if (!id || !src) return;
     hasInteracted = true;
     if (activeClip && activeClip.id === id) {
       togglePlayback(trigger);
       return;
     }
-    activeClip = { id, title, src, subtitle };
+    activeClip = { id, title, src, image, subtitle };
     pendingPlayTrigger = trigger;
     if (visualEnabled) {
       visualEnabled = false;
@@ -409,13 +452,43 @@ export function initPlayerWidget({ openModal }) {
     });
   });
 
-  for (const ev of ["loadedmetadata", "canplay", "emptied", "durationchange", "play", "pause", "ended", "timeupdate", "volumechange"]) {
+  for (const ev of ["loadedmetadata", "canplay", "emptied", "durationchange", "play", "pause", "ended", "volumechange"]) {
     audio.addEventListener(ev, updateUI);
   }
+  audio.addEventListener("timeupdate", updateTimeline);
   audio.addEventListener("error", () => {
     statusEl.textContent = "This track could not load. Choose another song or try again.";
   });
   reducedMotion.addEventListener("change", syncVisualStage);
+
+  if ("mediaSession" in navigator) {
+    const bindAction = (action, handler) => {
+      try {
+        navigator.mediaSession.setActionHandler(action, handler);
+      } catch {
+        // Ignore unsupported Media Session action
+      }
+    };
+    bindAction("play", () => {
+      pendingPlayTrigger = "media_session";
+      startPlayback();
+    });
+    bindAction("pause", () => pause());
+    bindAction("previoustrack", () => {
+      if (activeClip) selectTrack(current, true);
+      else if (current > 0) selectTrack(current - 1, true);
+    });
+    bindAction("nexttrack", () => {
+      if (activeClip) selectTrack(current, true);
+      else if (current + 1 < tracks.length) selectTrack(current + 1, true);
+    });
+    bindAction("seekto", details => {
+      if (Number.isFinite(details?.seekTime) && Number.isFinite(audio.duration)) {
+        audio.currentTime = Math.max(0, Math.min(details.seekTime, audio.duration));
+        updateTimeline();
+      }
+    });
+  }
 
   selectTrack(0, false);
 
@@ -430,6 +503,7 @@ export function initPlayerWidget({ openModal }) {
       };
     },
     pause,
+    togglePlayback,
     toggleAudioClip,
     toggleTrackById(id, trigger = "feed") {
       const idx = tracks.findIndex(t => t.id === id);

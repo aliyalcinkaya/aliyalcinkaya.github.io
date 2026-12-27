@@ -3,13 +3,31 @@ import { renderVelocitySection } from "./velocity.js";
 import { initFeed } from "./feed.js";
 import { initOutboundTracking, trackExperimentOpen, trackPageView } from "./tracking.js";
 import { initChatWidget } from "./chat-widget.js";
+import { esc } from "./utils.js";
 
-function esc(str) {
-  return String(str ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
+function initDisablePinchZoom() {
+  const preventGesture = e => e.preventDefault();
+  document.addEventListener("gesturestart", preventGesture, { passive: false });
+  document.addEventListener("gesturechange", preventGesture, { passive: false });
+  document.addEventListener("gestureend", preventGesture, { passive: false });
+
+  document.addEventListener(
+    "touchmove",
+    e => {
+      if (e.touches.length > 1 || (typeof e.scale === "number" && e.scale !== 1)) {
+        e.preventDefault();
+      }
+    },
+    { passive: false }
+  );
+
+  window.addEventListener(
+    "wheel",
+    e => {
+      if (e.ctrlKey) e.preventDefault();
+    },
+    { passive: false }
+  );
 }
 
 function initTheme() {
@@ -355,11 +373,65 @@ async function loadJson(path) {
   }
 }
 
+function initKeyboardShortcuts({ player, router, isModalOpen }) {
+  const postDetailView = document.querySelector("#view-post-detail");
+  const searchInput = document.querySelector("#feed-search");
+
+  document.addEventListener("keydown", e => {
+    if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || isModalOpen()) return;
+    if (window.Libredesk?.isVisible?.()) return;
+
+    const tag = e.target?.tagName;
+    const isTyping =
+      tag === "INPUT" ||
+      tag === "TEXTAREA" ||
+      tag === "SELECT" ||
+      Boolean(e.target?.isContentEditable);
+    if (isTyping) return;
+
+    if (e.key === "/") {
+      e.preventDefault();
+      e.stopPropagation();
+      if (!location.pathname.startsWith("/feed")) {
+        router.navigate("feed");
+      }
+      window.setTimeout(() => {
+        searchInput?.focus();
+        searchInput?.select?.();
+      }, 25);
+      return;
+    }
+
+    if (e.key === " " && !e.target?.closest?.("button, a, video, audio, summary, [role='button'], [tabindex]")) {
+      e.preventDefault();
+      player?.togglePlayback?.("keyboard");
+      return;
+    }
+
+    if (postDetailView && !postDetailView.hidden) {
+      if (e.key === "ArrowLeft") {
+        const newer = document.querySelector("#post-detail-pager .pager-btn:not(.next)");
+        if (newer) {
+          e.preventDefault();
+          newer.click();
+        }
+      } else if (e.key === "ArrowRight") {
+        const older = document.querySelector("#post-detail-pager .pager-btn.next");
+        if (older) {
+          e.preventDefault();
+          older.click();
+        }
+      }
+    }
+  });
+}
+
 async function boot() {
+  initDisablePinchZoom();
   initTheme();
   initTooltips();
   initOutboundTracking();
-  const { openModal, closeModal } = initModal();
+  const { openModal, closeModal, isOpen } = initModal();
 
   const player = initPlayerWidget({ openModal });
 
@@ -393,7 +465,8 @@ async function boot() {
         closeModal({ silent: true });
         if (section === "post" && slug) {
           const item = feedApi.renderPostDetail(slug);
-          if (item?.title) pageTitle = `${item.title} · Ali Yalcin Kaya`;
+          if (item?.notFound) pageTitle = "Not Found · Ali Yalcin Kaya";
+          else if (item?.title) pageTitle = `${item.title} · Ali Yalcin Kaya`;
         } else if (section === "feed") {
           pageTitle = "Feed · Ali Yalcin Kaya";
           feedApi.applyQueryParams(params);
@@ -414,6 +487,7 @@ async function boot() {
     navigate: router.navigate,
   });
 
+  initKeyboardShortcuts({ player, router, isModalOpen: isOpen });
   router.applyRoute();
 }
 

@@ -1,10 +1,4 @@
-function esc(str) {
-  return String(str ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
-}
+import { esc } from "./utils.js";
 
 function sourceLabel(source) {
   switch ((source || "").toLowerCase()) {
@@ -67,7 +61,7 @@ function rowVisualThumb(item) {
     return `<img class="exp-row-icon" src="${esc(item.icon)}" alt="" width="40" height="40" loading="lazy">`;
   }
   if (item.image) {
-    return `<img class="exp-row-thumb" src="${esc(item.image)}" alt="" width="40" height="40" loading="lazy" onerror="this.outerHTML='<span class=\\'exp-row-glyph\\'>IMG</span>'">`;
+    return `<img class="exp-row-thumb" src="${esc(item.image)}" alt="" width="40" height="40" loading="lazy" data-img-fallback="glyph">`;
   }
   if (item.audioSrc) {
     return `<span class="exp-row-glyph is-video" aria-hidden="true">♪</span>`;
@@ -267,6 +261,7 @@ export function initFeed({ portfolioData, bookmarksData, experimentsData, player
         id: item.audioId,
         title: item.audioTitle || item.title,
         src: item.audioSrc,
+        image: item.image || item.poster || null,
         subtitle: item.source === "books" ? `Book Narration · ${item.title}` : "Audio · Ali Yalcin Kaya",
         trigger,
       });
@@ -496,7 +491,7 @@ export function initFeed({ portfolioData, bookmarksData, experimentsData, player
             src="${esc(item.image)}"
             alt="${esc(item.title)}"
             loading="lazy"
-            onerror="this.closest('.feed-card-media').hidden=true"
+            data-img-fallback="hide-media"
           >
           ${cornerLabel ? `<span class="feed-card-corner-chip">${esc(cornerLabel)}</span>` : ""}
         </div>
@@ -565,18 +560,19 @@ export function initFeed({ portfolioData, bookmarksData, experimentsData, player
       item.summary &&
       item.summary.trim().toLowerCase() !== item.title.trim().toLowerCase();
 
+    const cardUrl = itemHref(item);
     const bodyContent = isQuote
-      ? `<blockquote class="feed-card-quote">${esc(item.title)}</blockquote>${showSummary ? `<p class="feed-card-summary">${esc(item.summary)}</p>` : ""}`
+      ? `<blockquote class="feed-card-quote"><a class="feed-card-stretched-link" href="${esc(cardUrl)}" data-card-link="${esc(item.slug)}">${esc(item.title)}</a></blockquote>${showSummary ? `<p class="feed-card-summary">${esc(item.summary)}</p>` : ""}`
       : `
           <div class="feed-card-title-row">
             ${headIconHtml}
-            <h3 class="feed-card-title">${esc(item.title)}</h3>
+            <h3 class="feed-card-title"><a class="feed-card-stretched-link" href="${esc(cardUrl)}" data-card-link="${esc(item.slug)}">${esc(item.title)}</a></h3>
           </div>
           ${showSummary ? `<p class="feed-card-summary">${esc(item.summary)}</p>` : ""}
         `;
 
     return `
-      <article class="${cardClasses}" tabindex="0" role="button" data-card-slug="${esc(item.slug)}" data-audio-id="${esc(item.audioId || "")}">
+      <article class="${cardClasses}" data-card-slug="${esc(item.slug)}" data-audio-id="${esc(item.audioId || "")}">
         ${mediaHtml}
         <div class="feed-card-body">
           <div class="feed-card-meta">
@@ -751,8 +747,29 @@ export function initFeed({ portfolioData, bookmarksData, experimentsData, player
   function renderPostDetail(slug) {
     currentDetailSlug = slug;
     const idx = items.findIndex(i => i.slug === slug);
-    const item = idx >= 0 ? items[idx] : items[0];
-    if (!item) return;
+    const item = idx >= 0 ? items[idx] : null;
+    if (!item) {
+      detailSourceLink.hidden = true;
+      detailArticle.innerHTML = `
+        <header class="post-detail-head">
+          <h1 class="post-detail-title">Post not found</h1>
+          <div class="post-detail-meta">
+            <span class="badge">404</span>
+            <span class="mono">/post/${esc(slug || "")}</span>
+          </div>
+        </header>
+        <div class="post-detail-body">
+          <div class="bm-prose">
+            <p>This entry doesn&rsquo;t exist or may have moved. Browse all books, apps, music, and archive posts in the Feed.</p>
+          </div>
+          <div style="margin-top:16px;">
+            <a class="btn btn-primary" href="/feed" data-nav="feed">← Browse Feed</a>
+          </div>
+        </div>
+      `;
+      detailPager.innerHTML = "";
+      return { notFound: true };
+    }
 
     const audioState = player?.getState?.() || { trackId: null, playing: false };
     const isPlayingThis = isItemPlaying(item, audioState);
@@ -790,7 +807,7 @@ export function initFeed({ portfolioData, bookmarksData, experimentsData, player
     } else if (item.image) {
       mediaHtml = `
         <div class="post-detail-media">
-          <img src="${esc(item.image)}" alt="${esc(item.title)}" onerror="this.parentElement.hidden=true">
+          <img src="${esc(item.image)}" alt="${esc(item.title)}" data-img-fallback="hide-parent">
         </div>
       `;
     }
@@ -951,11 +968,39 @@ export function initFeed({ portfolioData, bookmarksData, experimentsData, player
     if (e.key === "Escape") closeDropdowns();
   });
 
+  let searchDebounceTimer;
   searchInput.addEventListener("input", () => {
     searchQuery = searchInput.value;
-    syncFeedUrl();
-    renderFeed();
+    clearTimeout(searchDebounceTimer);
+    searchDebounceTimer = setTimeout(() => {
+      syncFeedUrl();
+      renderFeed();
+    }, 150);
   });
+
+  // Delegated broken-image fallbacks (no inline onerror= handlers)
+  document.addEventListener(
+    "error",
+    e => {
+      const img = e.target;
+      if (!(img instanceof HTMLImageElement)) return;
+      const mode = img.dataset.imgFallback;
+      if (!mode) return;
+      if (mode === "glyph") {
+        const span = document.createElement("span");
+        span.className = "exp-row-glyph";
+        span.setAttribute("aria-hidden", "true");
+        span.textContent = "IMG";
+        img.replaceWith(span);
+      } else if (mode === "hide-media") {
+        const media = img.closest(".feed-card-media");
+        if (media) media.hidden = true;
+      } else if (mode === "hide-parent") {
+        if (img.parentElement) img.parentElement.hidden = true;
+      }
+    },
+    true
+  );
 
   cardsEl.addEventListener("click", e => {
     const mountEmbedBtn = e.target.closest("[data-mount-embed]");
@@ -1014,20 +1059,18 @@ export function initFeed({ portfolioData, bookmarksData, experimentsData, player
       openItem(items.find(i => i.slug === openLink.dataset.openItem));
       return;
     }
+    const cardLink = e.target.closest("[data-card-link]");
+    if (cardLink) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      e.preventDefault();
+      openItem(items.find(i => i.slug === cardLink.dataset.cardLink));
+      return;
+    }
     if (e.target.closest("[data-stop-card]") || e.target.closest("a")) return;
     const card = e.target.closest(".feed-card[data-card-slug]");
     if (card) {
       openItem(items.find(i => i.slug === card.dataset.cardSlug));
     }
-  });
-
-  cardsEl.addEventListener("keydown", e => {
-    if (e.key !== "Enter" && e.key !== " ") return;
-    if (e.target.closest("button, a, iframe")) return;
-    const card = e.target.closest(".feed-card[data-card-slug]");
-    if (!card) return;
-    e.preventDefault();
-    openItem(items.find(i => i.slug === card.dataset.cardSlug));
   });
 
   tbodyEl.addEventListener("click", e => {

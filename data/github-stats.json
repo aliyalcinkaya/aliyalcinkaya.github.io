@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:41:09.948Z",
+  "generatedAt": "2026-12-27T19:46:29.178Z",
   "username": "aliyalcinkaya",
   "profileUrl": "https://github.com/aliyalcinkaya",
   "window": {
@@ -9,16 +9,16 @@
     "priorTo": "2026-09-27"
   },
   "summary": {
-    "commits91d": 9991,
+    "commits91d": 10104,
     "priorCommits91d": 6788,
-    "contributions91d": 15805,
+    "contributions91d": 15905,
     "priorContributions91d": 10164,
-    "contributions365d": 31384,
-    "commits365d": 21364,
-    "pacePerDay": 261.4,
+    "contributions365d": 31484,
+    "commits365d": 21477,
+    "pacePerDay": 263.1,
     "prevPacePerDay": 99.4,
-    "vsLastWeekPct": 163,
-    "momentumPerWeek": 1132,
+    "vsLastWeekPct": 165,
+    "momentumPerWeek": 1135,
     "shipDays30": 30,
     "bestWeek": {
       "total": 2219,
@@ -31,8 +31,8 @@
       "label": "11/22"
     },
     "streakDays": 56,
-    "vsPrior91dPct": 55,
-    "aheadOfPrior91d": 5641,
+    "vsPrior91dPct": 56,
+    "aheadOfPrior91d": 5741,
     "activeRepoCount91d": 35
   },
   "heatmapWeeks": [
@@ -511,7 +511,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 374,
+          "count": 386,
           "weekday": 6
         }
       ]
@@ -521,7 +521,7 @@
       "days": [
         {
           "date": "2026-12-27",
-          "count": 97,
+          "count": 281,
           "weekday": 0
         }
       ]
@@ -693,9 +693,9 @@
     {
       "weekStart": "2026-11-08",
       "label": "11/08",
-      "total": 1152,
-      "rolling4w": 1003,
-      "wowPct": -11,
+      "total": 1090,
+      "rolling4w": 988,
+      "wowPct": -16,
       "isCurrentWeek": false,
       "projected": null
     },
@@ -703,8 +703,8 @@
       "weekStart": "2026-11-15",
       "label": "11/15",
       "total": 1817,
-      "rolling4w": 1265,
-      "wowPct": 58,
+      "rolling4w": 1250,
+      "wowPct": 67,
       "isCurrentWeek": false,
       "projected": null
     },
@@ -712,7 +712,7 @@
       "weekStart": "2026-11-22",
       "label": "11/22",
       "total": 1780,
-      "rolling4w": 1512,
+      "rolling4w": 1497,
       "wowPct": -2,
       "isCurrentWeek": false,
       "projected": null
@@ -721,7 +721,7 @@
       "weekStart": "2026-11-29",
       "label": "11/29",
       "total": 1080,
-      "rolling4w": 1457,
+      "rolling4w": 1442,
       "wowPct": -39,
       "isCurrentWeek": false,
       "projected": null
@@ -747,20 +747,20 @@
     {
       "weekStart": "2026-12-20",
       "label": "12/20",
-      "total": 1830,
-      "rolling4w": 1132,
-      "wowPct": 163,
+      "total": 1842,
+      "rolling4w": 1135,
+      "wowPct": 165,
       "isCurrentWeek": false,
       "projected": null
     },
     {
       "weekStart": "2026-12-27",
       "label": "12/27",
-      "total": 77,
-      "rolling4w": 882,
-      "wowPct": -71,
+      "total": 227,
+      "rolling4w": 922,
+      "wowPct": -14,
       "isCurrentWeek": true,
-      "projected": 539
+      "projected": 1589
     }
   ],
   "paceVsPrior": [
@@ -1069,336 +1069,336 @@
       "day": 44,
       "date": "2026-11-10",
       "label": "11/10",
-      "current": 6982,
+      "current": 6965,
       "prior": 3912
     },
     {
       "day": 45,
       "date": "2026-11-11",
       "label": "11/11",
-      "current": 7076,
+      "current": 7036,
       "prior": 3912
     },
     {
       "day": 46,
       "date": "2026-11-12",
       "label": "11/12",
-      "current": 7170,
+      "current": 7108,
       "prior": 3914
     },
     {
       "day": 47,
       "date": "2026-11-13",
       "label": "11/13",
-      "current": 7407,
+      "current": 7345,
       "prior": 3923
     },
     {
       "day": 48,
       "date": "2026-11-14",
       "label": "11/14",
-      "current": 7602,
+      "current": 7540,
       "prior": 4010
     },
     {
       "day": 49,
       "date": "2026-11-15",
       "label": "11/15",
-      "current": 7848,
+      "current": 7786,
       "prior": 4021
     },
     {
       "day": 50,
       "date": "2026-11-16",
       "label": "11/16",
-      "current": 8124,
+      "current": 8062,
       "prior": 4079
     },
     {
       "day": 51,
       "date": "2026-11-17",
       "label": "11/17",
-      "current": 8431,
+      "current": 8369,
       "prior": 4171
     },
     {
       "day": 52,
       "date": "2026-11-18",
       "label": "11/18",
-      "current": 8623,
+      "current": 8561,
       "prior": 4258
     },
     {
       "day": 53,
       "date": "2026-11-19",
       "label": "11/19",
-      "current": 8953,
+      "current": 8891,
       "prior": 4328
     },
     {
       "day": 54,
       "date": "2026-11-20",
       "label": "11/20",
-      "current": 9135,
+      "current": 9073,
       "prior": 4346
     },
     {
       "day": 55,
       "date": "2026-11-21",
       "label": "11/21",
-      "current": 9419,
+      "current": 9357,
       "prior": 4361
     },
     {
       "day": 56,
       "date": "2026-11-22",
       "label": "11/22",
-      "current": 9928,
+      "current": 9866,
       "prior": 4361
     },
     {
       "day": 57,
       "date": "2026-11-23",
       "label": "11/23",
-      "current": 10412,
+      "current": 10350,
       "prior": 4361
     },
     {
       "day": 58,
       "date": "2026-11-24",
       "label": "11/24",
-      "current": 10419,
+      "current": 10357,
       "prior": 4389
     },
     {
       "day": 59,
       "date": "2026-11-25",
       "label": "11/25",
-      "current": 10565,
+      "current": 10503,
       "prior": 4465
     },
     {
       "day": 60,
       "date": "2026-11-26",
       "label": "11/26",
-      "current": 11007,
+      "current": 10945,
       "prior": 4551
     },
     {
       "day": 61,
       "date": "2026-11-27",
       "label": "11/27",
-      "current": 11179,
+      "current": 11117,
       "prior": 4670
     },
     {
       "day": 62,
       "date": "2026-11-28",
       "label": "11/28",
-      "current": 11199,
+      "current": 11137,
       "prior": 4820
     },
     {
       "day": 63,
       "date": "2026-11-29",
       "label": "11/29",
-      "current": 11201,
+      "current": 11139,
       "prior": 4875
     },
     {
       "day": 64,
       "date": "2026-11-30",
       "label": "11/30",
-      "current": 11237,
+      "current": 11175,
       "prior": 4944
     },
     {
       "day": 65,
       "date": "2026-12-01",
       "label": "12/01",
-      "current": 11455,
+      "current": 11393,
       "prior": 5122
     },
     {
       "day": 66,
       "date": "2026-12-02",
       "label": "12/02",
-      "current": 11719,
+      "current": 11657,
       "prior": 5335
     },
     {
       "day": 67,
       "date": "2026-12-03",
       "label": "12/03",
-      "current": 11949,
+      "current": 11887,
       "prior": 5464
     },
     {
       "day": 68,
       "date": "2026-12-04",
       "label": "12/04",
-      "current": 12068,
+      "current": 12006,
       "prior": 5682
     },
     {
       "day": 69,
       "date": "2026-12-05",
       "label": "12/05",
-      "current": 12279,
+      "current": 12217,
       "prior": 5845
     },
     {
       "day": 70,
       "date": "2026-12-06",
       "label": "12/06",
-      "current": 12468,
+      "current": 12406,
       "prior": 5934
     },
     {
       "day": 71,
       "date": "2026-12-07",
       "label": "12/07",
-      "current": 12688,
+      "current": 12626,
       "prior": 6003
     },
     {
       "day": 72,
       "date": "2026-12-08",
       "label": "12/08",
-      "current": 12741,
+      "current": 12679,
       "prior": 6228
     },
     {
       "day": 73,
       "date": "2026-12-09",
       "label": "12/09",
-      "current": 12800,
+      "current": 12738,
       "prior": 6378
     },
     {
       "day": 74,
       "date": "2026-12-10",
       "label": "12/10",
-      "current": 12948,
+      "current": 12886,
       "prior": 6426
     },
     {
       "day": 75,
       "date": "2026-12-11",
       "label": "12/11",
-      "current": 13041,
+      "current": 12979,
       "prior": 6428
     },
     {
       "day": 76,
       "date": "2026-12-12",
       "label": "12/12",
-      "current": 13202,
+      "current": 13140,
       "prior": 6528
     },
     {
       "day": 77,
       "date": "2026-12-13",
       "label": "12/13",
-      "current": 13306,
+      "current": 13244,
       "prior": 6717
     },
     {
       "day": 78,
       "date": "2026-12-14",
       "label": "12/14",
-      "current": 13332,
+      "current": 13270,
       "prior": 6950
     },
     {
       "day": 79,
       "date": "2026-12-15",
       "label": "12/15",
-      "current": 13418,
+      "current": 13356,
       "prior": 7419
     },
     {
       "day": 80,
       "date": "2026-12-16",
       "label": "12/16",
-      "current": 13587,
+      "current": 13525,
       "prior": 7430
     },
     {
       "day": 81,
       "date": "2026-12-17",
       "label": "12/17",
-      "current": 13741,
+      "current": 13679,
       "prior": 7512
     },
     {
       "day": 82,
       "date": "2026-12-18",
       "label": "12/18",
-      "current": 13824,
+      "current": 13762,
       "prior": 7563
     },
     {
       "day": 83,
       "date": "2026-12-19",
       "label": "12/19",
-      "current": 13898,
+      "current": 13836,
       "prior": 7591
     },
     {
       "day": 84,
       "date": "2026-12-20",
       "label": "12/20",
-      "current": 14197,
+      "current": 14135,
       "prior": 7781
     },
     {
       "day": 85,
       "date": "2026-12-21",
       "label": "12/21",
-      "current": 14468,
+      "current": 14406,
       "prior": 8041
     },
     {
       "day": 86,
       "date": "2026-12-22",
       "label": "12/22",
-      "current": 14629,
+      "current": 14567,
       "prior": 8288
     },
     {
       "day": 87,
       "date": "2026-12-23",
       "label": "12/23",
-      "current": 14901,
+      "current": 14839,
       "prior": 8745
     },
     {
       "day": 88,
       "date": "2026-12-24",
       "label": "12/24",
-      "current": 15172,
+      "current": 15110,
       "prior": 9169
     },
     {
       "day": 89,
       "date": "2026-12-25",
       "label": "12/25",
-      "current": 15410,
+      "current": 15348,
       "prior": 9424
     },
     {
       "day": 90,
       "date": "2026-12-26",
       "label": "12/26",
-      "current": 15728,
+      "current": 15678,
       "prior": 9810
     },
     {
       "day": 91,
       "date": "2026-12-27",
       "label": "12/27",
-      "current": 15805,
+      "current": 15905,
       "prior": 10164
     }
   ],
@@ -1408,21 +1408,21 @@
       "shortName": "vendo-web-app-v2",
       "url": null,
       "isPrivate": true,
-      "commits": 4097
+      "commits": 4129
     },
     {
       "name": "vendo-analytics/obsidian-knowledgebase",
       "shortName": "obsidian-knowledgebase",
       "url": null,
       "isPrivate": true,
-      "commits": 2750
+      "commits": 2768
     },
     {
       "name": "vendo-analytics/vendo-macos",
       "shortName": "vendo-macos",
       "url": null,
       "isPrivate": true,
-      "commits": 1590
+      "commits": 1621
     },
     {
       "name": "vendo-analytics/vendo-shopify-mixpanel-integration",
@@ -1443,7 +1443,7 @@
       "shortName": "productivity-coach",
       "url": null,
       "isPrivate": true,
-      "commits": 225
+      "commits": 249
     },
     {
       "name": "vendo-analytics/vendo-cli",

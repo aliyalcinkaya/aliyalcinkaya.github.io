@@ -2,12 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
   <base href="/">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='5' fill='%23171614'/><text x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f5ef' font-family='sans-serif' font-weight='700' font-size='14'>YK</text></svg>">
   <title>Why client-owned data systems win · Ali Yalcin Kaya</title>
   <meta name="description" content="Most analytics engagements leave the client locked into a black box. Here is why we build the opposite — and how it changes the economics of data work.">
   <link rel="canonical" href="https://kayayalc.in/post/2026-03-12-gam-why-client-owned-data-systems-win">
+  <link rel="alternate" type="application/rss+xml" title="Ali Yalcin Kaya · Feed" href="https://kayayalc.in/feed.xml">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Why client-owned data systems win · Ali Yalcin Kaya">
   <meta property="og:description" content="Most analytics engagements leave the client locked into a black box. Here is why we build the opposite — and how it changes the economics of data work.">
@@ -20,6 +21,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function(){try{var p=localStorage.getItem("ayk_theme")||"system";if(p==="dark"||(p!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches)){document.documentElement.dataset.theme="dark";}}catch(e){}})();
+  </script>
   <link rel="stylesheet" href="/site.css">
   <!-- Vendo Web Tracking (Company HQ) -->
   <script>
@@ -81,15 +85,15 @@
 </head>
 <body>
   <!-- Persistent audio element so playback continues across tabs -->
-  <audio id="site-audio" preload="auto"></audio>
+  <audio id="site-audio" preload="metadata"></audio>
 
   <header class="site-header">
     <div class="header-inner">
       <div class="header-left">
         <a class="brand-wordmark" href="/" data-nav="overview" aria-label="Ali Yalcin Kaya home">YK</a>
         <nav class="segmented-nav" aria-label="Primary navigation">
-          <a class="nav-pill" href="/" data-nav="overview" aria-current="page">Overview</a>
-          <a class="nav-pill" href="/feed" data-nav="feed">Feed</a>
+          <a class="nav-pill" href="/" data-nav="overview">Overview</a>
+          <a class="nav-pill" href="/feed" data-nav="feed" aria-current="page">Feed</a>
         </nav>
       </div>
       <div class="header-right">
@@ -103,7 +107,7 @@
 
   <main class="page-main">
     <!-- ==================== OVERVIEW ==================== -->
-    <section id="view-overview" class="bento-grid" aria-label="Portfolio overview">
+    <section id="view-overview" class="bento-grid" aria-label="Portfolio overview" hidden>
       <!-- 01 / ABOUT -->
       <article class="card span-4" aria-labelledby="h-about">
         <header class="card-head">
@@ -315,7 +319,7 @@
     </section>
 
     <!-- ==================== DEDICATED POST / ITEM DETAIL PAGE ==================== -->
-    <section id="view-post-detail" class="post-detail-shell" aria-label="Item detail" hidden>
+    <section id="view-post-detail" class="post-detail-shell" aria-label="Item detail">
       <div class="post-detail-topbar">
         <a class="btn" href="/feed" data-nav="feed">← Back to Feed</a>
         <a id="post-detail-source-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer" hidden>Open original ↗</a>

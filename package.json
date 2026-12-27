@@ -18,9 +18,11 @@
     "build:routes": "node scripts/build-routes.mjs",
     "build:cf": "node scripts/build-bookmarks.mjs && node scripts/build-routes.mjs && node scripts/build-dist.mjs",
     "deploy:cf": "npm run build:cf && npx wrangler deploy",
-    "post": "node scripts/add-bookmark.mjs && node scripts/build-routes.mjs",
-    "bookmark": "node scripts/add-bookmark.mjs && node scripts/build-routes.mjs",
+    "post": "node scripts/add-bookmark.mjs",
+    "post:deploy": "node scripts/add-bookmark.mjs --deploy",
+    "bookmark": "node scripts/add-bookmark.mjs",
     "sync": "node scripts/sync-sites-content.mjs && node scripts/build-bookmarks.mjs && node scripts/sync-github-stats.mjs && node scripts/build-routes.mjs",
+    "sync:deploy": "bash scripts/daily-sync.sh",
     "build": "node scripts/sync-sites-content.mjs && node scripts/build-bookmarks.mjs && node scripts/sync-github-stats.mjs && node scripts/build-routes.mjs",
     "deploy": "npm run build:cf && npx wrangler deploy",
     "preview": "npx wrangler dev"

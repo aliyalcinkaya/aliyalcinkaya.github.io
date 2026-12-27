@@ -30,6 +30,7 @@ const ROOT_FILES = [
   "codevember-scene.js",
   "robots.txt",
   "sitemap.xml",
+  "feed.xml",
 ];
 
 const PUBLIC_DIRS = ["assets", "js", "data", "experiments"];
@@ -88,6 +89,12 @@ const headersTxt = `# Cloudflare Workers Static Assets edge caching & security h
 /experiments/choose-your-own-adventure/:book/narration/*
   Cache-Control: public, max-age=31536000, immutable
 
+/experiments/choose-your-own-adventure/styles-assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/experiments/choose-your-own-adventure/the-light-below-assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
 /assets/gallery/*
   Cache-Control: public, max-age=31536000, immutable
 
@@ -105,7 +112,10 @@ const headersTxt = `# Cloudflare Workers Static Assets edge caching & security h
 
 /*
   X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
 `;
 
 // Build _redirects including all 1-to-1 legacy Tumblr kayayalc.in/post/* 301s

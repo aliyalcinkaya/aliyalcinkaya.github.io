@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ali Yalcin Kaya</title>
+    <link>https://kayayalc.in/feed</link>
+    <description>Apps, interactive books, original music, experiments, articles, and bookmarks by Ali Yalcin Kaya.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 27 Dec 2026 19:56:52 GMT</lastBuildDate>
+    <atom:link href="https://kayayalc.in/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Light Below (Short Sample)</title>
+      <link>https://kayayalc.in/play/the-light-below</link>
+      <guid isPermaLink="true">https://kayayalc.in/play/the-light-below</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Books</category>
+      <description>Six hundred metres down, a lighthouse flickers on and your own voice warns you over the radio. Illustrated interactive branching story with voice narration, soundscape, and three illustration styles.</description>
+    </item>
+    <item>
+      <title>Star Wars: Tethan Battle Adventure</title>
+      <link>https://kayayalc.in/play/tethan-battle-adventure</link>
+      <guid isPermaLink="true">https://kayayalc.in/play/tethan-battle-adventure</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Books</category>
+      <description>Full 137-scene Clone Wars interactive adventure by Sue Behrent — 44 endings, 295 illustrated plates, and 137 narrated passages.</description>
+    </item>
+    <item>
+      <title>Journey Under the Sea</title>
+      <link>https://kayayalc.in/play/journey-under-the-sea</link>
+      <guid isPermaLink="true">https://kayayalc.in/play/journey-under-the-sea</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Books</category>
+      <description>Full 100-page illustrated interactive edition of R. A. Montgomery&apos;s Journey Under the Sea with 101 narrated passages, soundscape, and original book facsimile.</description>
+    </item>
+    <item>
+      <title>Star Wars: A New Hope</title>
+      <link>https://kayayalc.in/play/a-new-hope</link>
+      <guid isPermaLink="true">https://kayayalc.in/play/a-new-hope</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Books</category>
+      <description>Full 106-scene Choose Your Own Star Wars Adventure by Christopher Golden — 14 endings, 178 illustrated plates, and 106 narrated passages.</description>
+    </item>
+    <item>
+      <title>studio-local</title>
+      <link>https://kayayalc.in/post/exp-studio-local</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/exp-studio-local</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Experiments</category>
+      <description>Local music video editor with waveform timeline, storyboard, beat markers, subtitles, and MP4 or Blender export.</description>
+    </item>
+    <item>
+      <title>obsidian-slash-menu</title>
+      <link>https://kayayalc.in/post/exp-obsidian-slash-menu</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/exp-obsidian-slash-menu</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Experiments</category>
+      <description>Notion-style slash command menu plugin bringing quick block formatting and commands to Obsidian.</description>
+    </item>
+    <item>
+      <title>data-rack</title>
+      <link>https://kayayalc.in/post/exp-data-rack</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/exp-data-rack</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Experiments</category>
+      <description>Modular hardware-rack visualization for marketing data pipelines built with React Flow and Tailwind.</description>
+    </item>
+    <item>
+      <title>AI-GTM-QA</title>
+      <link>https://kayayalc.in/post/exp-ai-gtm-qa</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/exp-ai-gtm-qa</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Experiments</category>
+      <description>Automated Google Tag Manager QA and analytics audit workflow powered by LLMs.</description>
+    </item>
+    <item>
+      <title>Vendo Data</title>
+      <link>https://kayayalc.in/post/app-vendo-data</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/app-vendo-data</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Apps</category>
+      <description>Marketing data platform uniting marketing, sales, and customer data for reporting, attribution, activation, and AI agents.</description>
+    </item>
+    <item>
+      <title>Piri Red</title>
+      <link>https://kayayalc.in/post/app-piri-red</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/app-piri-red</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Apps</category>
+      <description>Direct-to-consumer e-commerce brand designing and selling red light therapy devices.</description>
+    </item>
+    <item>
+      <title>Growth Analytics Marketing</title>
+      <link>https://kayayalc.in/post/app-growth-analytics-marketing</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/app-growth-analytics-marketing</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Apps</category>
+      <description>Consultancy helping teams implement AI and automate the analytics and marketing workflows they run every day.</description>
+    </item>
+    <item>
+      <title>GAM.so</title>
+      <link>https://kayayalc.in/post/app-gam-so</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/app-gam-so</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Apps</category>
+      <description>Local-first marketing data warehouse for macOS built on DuckDB with SQL Studio and native MCP/AI connectors.</description>
+    </item>
+    <item>
+      <title>Coach</title>
+      <link>https://kayayalc.in/post/app-coach</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/app-coach</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Apps</category>
+      <description>Native macOS menu bar app for weekly and daily sprint planning paired with read-only AI coding agent tracking.</description>
+    </item>
+    <item>
+      <title>music to (soul)</title>
+      <link>https://kayayalc.in/post/music-music-to-soul</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/music-music-to-soul</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Music</category>
+      <description>Atmospheric electronic cut paired with the generative Spore WebGL stage.</description>
+    </item>
+    <item>
+      <title>music to</title>
+      <link>https://kayayalc.in/post/music-music-to</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/music-music-to</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Music</category>
+      <description>Original instrumental track synchronized to the Feather particle field.</description>
+    </item>
+    <item>
+      <title>Maze - Vocoder Vocals</title>
+      <link>https://kayayalc.in/post/music-maze-vocoder</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/music-maze-vocoder</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Music</category>
+      <description>Original electronic track with vocoder vocals and audio-reactive Three.js Tesseract visuals.</description>
+    </item>
+    <item>
+      <title>Audio-Reactive WebGL Stage</title>
+      <link>https://kayayalc.in/play/audio-reactive-stage</link>
+      <guid isPermaLink="true">https://kayayalc.in/play/audio-reactive-stage</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Experiments</category>
+      <description>Interactive Three.js generative sketches (Tesseract, Spore, Feather) synchronized to original track BPM and cue transitions.</description>
+    </item>
+    <item>
+      <title>Signal Recovery in Practice: Measuring and Fixing Conversion Loss</title>
+      <link>https://kayayalc.in/post/2026-07-17-vendodata-com-signal-recovery-in-practice</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-07-17-vendodata-com-signal-recovery-in-practice</guid>
+      <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
+      <category>vendodata.com</category>
+      <description>A step-by-step playbook: quantify how many conversions platforms miss, fix identity capture, ship deduplicated server-side events, and prove the lift honestly.</description>
+    </item>
+    <item>
+      <title>Server-Side Tracking and Conversion APIs: A Practical Guide</title>
+      <link>https://kayayalc.in/post/2026-07-17-vendodata-com-server-side-tracking-conversion-apis-guide</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-07-17-vendodata-com-server-side-tracking-conversion-apis-guide</guid>
+      <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
+      <category>vendodata.com</category>
+      <description>Why browser tracking lost signal, how conversion APIs work, and how to plan a server-side setup across Meta, Google, and the rest of your stack.</description>
+    </item>
+    <item>
+      <title>Meta Conversions API: Setup Guide for Marketing Teams</title>
+      <link>https://kayayalc.in/post/2026-07-17-vendodata-com-meta-conversions-api-guide</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-07-17-vendodata-com-meta-conversions-api-guide</guid>
+      <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
+      <category>vendodata.com</category>
+      <description>What the Meta Conversions API does, how deduplication and match keys work, the setup options compared, and the mistakes that quietly break measurement.</description>
+    </item>
+    <item>
+      <title>Google Enhanced Conversions: Setup Guide for Marketing Teams</title>
+      <link>https://kayayalc.in/post/2026-07-17-vendodata-com-google-enhanced-conversions-guide</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-07-17-vendodata-com-google-enhanced-conversions-guide</guid>
+      <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
+      <category>vendodata.com</category>
+      <description>How enhanced conversions for web and for leads work, what consent mode changes, the setup options, and how to verify Google is receiving your data.</description>
+    </item>
+    <item>
+      <title>Why businesses learn too slowly</title>
+      <link>https://kayayalc.in/post/2026-07-17-gam-why-businesses-learn-too-slowly</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-07-17-gam-why-businesses-learn-too-slowly</guid>
+      <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
+      <category>gam</category>
+      <description>The best teams we have worked with share one trait: everyone can do their own analysis. The rest lose to the friction between tools, teams, and timing.</description>
+    </item>
+    <item>
+      <title>Why a best-in-class analytics stack still can&apos;t answer basic questions</title>
+      <link>https://kayayalc.in/post/2026-07-17-gam-why-a-best-in-class-stack-cant-answer-basic-questions</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-07-17-gam-why-a-best-in-class-stack-cant-answer-basic-questions</guid>
+      <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
+      <category>gam</category>
+      <description>A seven-figure ecommerce brand had GA4, a BI platform, an attribution tool, and an event tracker — and still could not tell us their new-customer conversion rate. What fixed it was not another tool.</description>
+    </item>
+    <item>
+      <title>Why marketing ROI is still an unsolved problem</title>
+      <link>https://kayayalc.in/post/2026-07-17-gam-the-unsolved-problem-of-marketing-roi</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-07-17-gam-the-unsolved-problem-of-marketing-roi</guid>
+      <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
+      <category>gam</category>
+      <description>Ad costs keep rising, platform data cannot be trusted for spend decisions, and nobody in the value chain is incentivised to fix it. Here is why owning your own measurement is the only way out.</description>
+    </item>
+    <item>
+      <title>Text-to-SQL is solved. Self-serve analytics isn&apos;t.</title>
+      <link>https://kayayalc.in/post/2026-07-17-gam-text-to-sql-is-solved-self-serve-isnt</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-07-17-gam-text-to-sql-is-solved-self-serve-isnt</guid>
+      <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
+      <category>gam</category>
+      <description>Language models now write correct SQL almost every time — yet AI data analysts are still rare. The bottleneck moved somewhere less glamorous: context and documentation.</description>
+    </item>
+    <item>
+      <title>Server-Side Conversion Signals: Validation Checklist</title>
+      <link>https://kayayalc.in/post/2026-07-10-vendodata-com-server-side-conversion-signals-playbook</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-07-10-vendodata-com-server-side-conversion-signals-playbook</guid>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
+      <category>vendodata.com</category>
+      <description>How to plan, deliver, and validate server-observed conversion events without overstating coverage or performance impact.</description>
+    </item>
+    <item>
+      <title>Marketing CDP Checklist for Growth Teams</title>
+      <link>https://kayayalc.in/post/2026-07-10-vendodata-com-marketing-cdp-playbook-growth-teams</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-07-10-vendodata-com-marketing-cdp-playbook-growth-teams</guid>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
+      <category>vendodata.com</category>
+      <description>A practical checklist for deciding whether a customer data platform will fix your reporting, identity, and data-delivery problems.</description>
+    </item>
+    <item>
+      <title>Marketing Data Audit Checklist</title>
+      <link>https://kayayalc.in/post/2026-07-10-vendodata-com-growth-marketing-data-audit-checklist</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-07-10-vendodata-com-growth-marketing-data-audit-checklist</guid>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
+      <category>vendodata.com</category>
+      <description>A repeatable review of source freshness, identity, attribution, conversion definitions, reporting, and destination jobs.</description>
+    </item>
+    <item>
+      <title>Liquid CSS Gradient</title>
+      <link>https://kayayalc.in/play/liquid-gradient-css</link>
+      <guid isPermaLink="true">https://kayayalc.in/play/liquid-gradient-css</guid>
+      <pubDate>Sun, 24 May 2026 00:00:00 GMT</pubDate>
+      <category>Experiments</category>
+      <description>Fluid organic color-field animation crafted purely in CSS gradients and blend layers.</description>
+    </item>
+    <item>
+      <title>Interactive Light Canvas</title>
+      <link>https://kayayalc.in/play/interactive-light-canvas</link>
+      <guid isPermaLink="true">https://kayayalc.in/play/interactive-light-canvas</guid>
+      <pubDate>Sat, 23 May 2026 00:00:00 GMT</pubDate>
+      <category>Experiments</category>
+      <description>Real-time HTML5 Canvas dynamic light field responding to pointer movement and ambient motion.</description>
+    </item>
+    <item>
+      <title>Growth Analytics Marketing launches Performance Marketing framework and appoints Chris Conway as Director</title>
+      <link>https://kayayalc.in/post/2026-04-12-gam-vendo-appoints-chris-conway-performance-marketing</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-04-12-gam-vendo-appoints-chris-conway-performance-marketing</guid>
+      <pubDate>Sun, 12 Apr 2026 00:00:00 GMT</pubDate>
+      <category>gam</category>
+      <description>Growth Analytics Marketing has launched a Performance Marketing framework built for measurable, incremental growth — and appointed Chris Conway, who has managed $300M+ in paid media spend, to lead it.</description>
+    </item>
+    <item>
+      <title>Why client-owned data systems win</title>
+      <link>https://kayayalc.in/post/2026-03-12-gam-why-client-owned-data-systems-win</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-03-12-gam-why-client-owned-data-systems-win</guid>
+      <pubDate>Thu, 12 Mar 2026 00:00:00 GMT</pubDate>
+      <category>gam</category>
+      <description>Most analytics engagements leave the client locked into a black box. Here is why we build the opposite — and how it changes the economics of data work.</description>
+    </item>
+    <item>
+      <title>The operational layer most data stacks are missing</title>
+      <link>https://kayayalc.in/post/2026-02-04-gam-the-operational-layer-most-stacks-are-missing</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-02-04-gam-the-operational-layer-most-stacks-are-missing</guid>
+      <pubDate>Wed, 04 Feb 2026 00:00:00 GMT</pubDate>
+      <category>gam</category>
+      <description>You can have a warehouse, a BI tool, and a CDP, and still have a team running the business out of spreadsheets. Here is the layer that closes the gap.</description>
+    </item>
+    <item>
+      <title>Practical AI for revenue teams (without the buzzwords)</title>
+      <link>https://kayayalc.in/post/2026-01-08-gam-practical-ai-for-revenue-teams</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2026-01-08-gam-practical-ai-for-revenue-teams</guid>
+      <pubDate>Thu, 08 Jan 2026 00:00:00 GMT</pubDate>
+      <category>gam</category>
+      <description>Where AI actually saves time for customer success, marketing, and revenue ops — and where it just hides weak data.</description>
+    </item>
+    <item>
+      <title>macOS Liquid Glass Effect</title>
+      <link>https://kayayalc.in/play/apple-glass-css</link>
+      <guid isPermaLink="true">https://kayayalc.in/play/apple-glass-css</guid>
+      <pubDate>Wed, 11 Jun 2025 00:00:00 GMT</pubDate>
+      <category>Experiments</category>
+      <description>Optical glass distortion and specular lighting experiment using SVG feTurbulence and backdrop filters.</description>
+    </item>
+    <item>
+      <title>Photo · 2014-08-18</title>
+      <link>https://kayayalc.in/post/2014-08-18-photo-2014-08-18</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2014-08-18-photo-2014-08-18</guid>
+      <pubDate>Mon, 18 Aug 2014 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Photo · 2014-08-18</description>
+    </item>
+    <item>
+      <title>Conway’s Law: “Any organisation that designs a system … will produce a design who…</title>
+      <link>https://kayayalc.in/post/2014-08-14-conway-s-law-any-organisation-that-designs-a-system-will</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2014-08-14-conway-s-law-any-organisation-that-designs-a-system-will</guid>
+      <pubDate>Thu, 14 Aug 2014 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Conway’s Law: “Any organisation that designs a system … will produce a design whose structure is a copy of the organisation’s communication structure.</description>
+    </item>
+    <item>
+      <title>Richard Branson on taking care of people</title>
+      <link>https://kayayalc.in/post/2014-07-30-richard-branson-on-taking-care-of-people</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2014-07-30-richard-branson-on-taking-care-of-people</guid>
+      <pubDate>Wed, 30 Jul 2014 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Richard Branson on taking care of people via https://dayone.me/Kouzkw</description>
+    </item>
+    <item>
+      <title>Zappos and Downtown Project — Tony Hsieh</title>
+      <link>https://kayayalc.in/post/2014-06-29-zappos-and-downtown-project-tony-hsieh</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2014-06-29-zappos-and-downtown-project-tony-hsieh</guid>
+      <pubDate>Sun, 29 Jun 2014 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Zappos and Downtown Project — Tony Hsieh</description>
+    </item>
+    <item>
+      <title>Photo · 2014-06-15</title>
+      <link>https://kayayalc.in/post/2014-06-15-photo-2014-06-15</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2014-06-15-photo-2014-06-15</guid>
+      <pubDate>Sun, 15 Jun 2014 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Photo · 2014-06-15</description>
+    </item>
+    <item>
+      <title>First second hand book purchase from #Gumtree . Saved $10 :)</title>
+      <link>https://kayayalc.in/post/2014-05-27-first-second-hand-book-purchase-from-gumtree-saved-10</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2014-05-27-first-second-hand-book-purchase-from-gumtree-saved-10</guid>
+      <pubDate>Tue, 27 May 2014 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>First second hand book purchase from #Gumtree . Saved $10 :)</description>
+    </item>
+    <item>
+      <title>Photo · 2013-04-01</title>
+      <link>https://kayayalc.in/post/2013-04-01-photo-2013-04-01</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2013-04-01-photo-2013-04-01</guid>
+      <pubDate>Mon, 01 Apr 2013 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Photo · 2013-04-01</description>
+    </item>
+    <item>
+      <title>I am learning to understand rather than immediately judge or to be judged. I cann…</title>
+      <link>https://kayayalc.in/post/2012-08-06-i-am-learning-to-understand-rather-than-immediately-judg</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2012-08-06-i-am-learning-to-understand-rather-than-immediately-judg</guid>
+      <pubDate>Mon, 06 Aug 2012 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>I am learning to understand rather than immediately judge or to be judged. I cannot blindly follow the crowd and accept their approach. I will not all</description>
+    </item>
+    <item>
+      <title>mrdiv: rough_seas</title>
+      <link>https://kayayalc.in/post/2012-05-15-mrdiv-rough-seas</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2012-05-15-mrdiv-rough-seas</guid>
+      <pubDate>Tue, 15 May 2012 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>mrdiv: rough_seas</description>
+    </item>
+    <item>
+      <title>mrdiv: expand</title>
+      <link>https://kayayalc.in/post/2012-05-15-mrdiv-expand</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2012-05-15-mrdiv-expand</guid>
+      <pubDate>Tue, 15 May 2012 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>mrdiv: expand</description>
+    </item>
+    <item>
+      <title>mrdiv: cage</title>
+      <link>https://kayayalc.in/post/2012-05-15-mrdiv-cage</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2012-05-15-mrdiv-cage</guid>
+      <pubDate>Tue, 15 May 2012 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>mrdiv: cage</description>
+    </item>
+    <item>
+      <title>Ira Glass on Storytelling (by David Shiyang Liu)</title>
+      <link>https://kayayalc.in/post/2012-02-26-ira-glass-on-storytelling-by-david-shiyang-liu</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2012-02-26-ira-glass-on-storytelling-by-david-shiyang-liu</guid>
+      <pubDate>Sun, 26 Feb 2012 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Ira Glass on Storytelling (by David Shiyang Liu)</description>
+    </item>
+    <item>
+      <title>The secret of getting ahead is getting started. The secret to getting started is…</title>
+      <link>https://kayayalc.in/post/2012-02-19-the-secret-of-getting-ahead-is-getting-started-the-secre</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2012-02-19-the-secret-of-getting-ahead-is-getting-started-the-secre</guid>
+      <pubDate>Sun, 19 Feb 2012 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>The secret of getting ahead is getting started. The secret to getting started is breaking your complex overwhelming tasks into manageable tasks, and s</description>
+    </item>
+    <item>
+      <title>Demings 14 Points for managing the improvement of quality, productivity and competitive position.</title>
+      <link>https://kayayalc.in/post/2012-01-11-demings-14-points-for-managing-the-improvement-of-qualit</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2012-01-11-demings-14-points-for-managing-the-improvement-of-qualit</guid>
+      <pubDate>Wed, 11 Jan 2012 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>- Create constancy of purpose for improving products and services. - Adopt the new philosophy. - Cease dependence on inspection to achieve quality. -</description>
+    </item>
+    <item>
+      <title>If you truly want a better life than you have now, do what it takes. Otherwise, g…</title>
+      <link>https://kayayalc.in/post/2011-11-02-if-you-truly-want-a-better-life-than-you-have-now-do-wha</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-11-02-if-you-truly-want-a-better-life-than-you-have-now-do-wha</guid>
+      <pubDate>Wed, 02 Nov 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>If you truly want a better life than you have now, do what it takes. Otherwise, give yourself and those around you a break and just admit that you don</description>
+    </item>
+    <item>
+      <title>What if everyone got paid the same?</title>
+      <link>https://kayayalc.in/post/2011-10-26-what-if-everyone-got-paid-the-same</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-10-26-what-if-everyone-got-paid-the-same</guid>
+      <pubDate>Wed, 26 Oct 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>What if everyone got paid the same?</description>
+    </item>
+    <item>
+      <title>Photo · 2011-09-16</title>
+      <link>https://kayayalc.in/post/2011-09-16-photo-2011-09-16</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-09-16-photo-2011-09-16</guid>
+      <pubDate>Fri, 16 Sep 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Photo · 2011-09-16</description>
+    </item>
+    <item>
+      <title>Saved video (youtube.com)</title>
+      <link>https://kayayalc.in/post/2011-09-13-saved-video-youtube-com</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-09-13-saved-video-youtube-com</guid>
+      <pubDate>Tue, 13 Sep 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Saved video (youtube.com)</description>
+    </item>
+    <item>
+      <title>Party</title>
+      <link>https://kayayalc.in/post/2011-09-05-party</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-09-05-party</guid>
+      <pubDate>Mon, 05 Sep 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Party</description>
+    </item>
+    <item>
+      <title>Ayasofya</title>
+      <link>https://kayayalc.in/post/2011-09-05-ayasofya</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-09-05-ayasofya</guid>
+      <pubDate>Mon, 05 Sep 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Ayasofya</description>
+    </item>
+    <item>
+      <title>The best launch is if you have a product that other people like using so much tha…</title>
+      <link>https://kayayalc.in/post/2011-09-04-the-best-launch-is-if-you-have-a-product-that-other-peop</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-09-04-the-best-launch-is-if-you-have-a-product-that-other-peop</guid>
+      <pubDate>Sun, 04 Sep 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>The best launch is if you have a product that other people like using so much that they tell other people about it. — http://www.quora.com/Whats-the-b</description>
+    </item>
+    <item>
+      <title>Innovators are the first individuals to adopt an innovation. Innovators are willi…</title>
+      <link>https://kayayalc.in/post/2011-09-04-innovators-are-the-first-individuals-to-adopt-an-innovat</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-09-04-innovators-are-the-first-individuals-to-adopt-an-innovat</guid>
+      <pubDate>Sun, 04 Sep 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Innovators are the first individuals to adopt an innovation. Innovators are willing to take risks, youngest in age, have the highest social class, hav</description>
+    </item>
+    <item>
+      <title>It’s only when our lifestyle is in alignment with our values that we’re truly hap…</title>
+      <link>https://kayayalc.in/post/2011-09-03-it-s-only-when-our-lifestyle-is-in-alignment-with-our-va</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-09-03-it-s-only-when-our-lifestyle-is-in-alignment-with-our-va</guid>
+      <pubDate>Sat, 03 Sep 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>It’s only when our lifestyle is in alignment with our values that we’re truly happy. When we don’t live by our values, the stresses we run into become</description>
+    </item>
+    <item>
+      <title>Saved video (vimeo.com)</title>
+      <link>https://kayayalc.in/post/2011-09-02-saved-video-vimeo-com</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-09-02-saved-video-vimeo-com</guid>
+      <pubDate>Fri, 02 Sep 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Saved video (vimeo.com)</description>
+    </item>
+    <item>
+      <title>Photo · 2011-04-18</title>
+      <link>https://kayayalc.in/post/2011-04-18-photo-2011-04-18</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-04-18-photo-2011-04-18</guid>
+      <pubDate>Mon, 18 Apr 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Photo · 2011-04-18</description>
+    </item>
+    <item>
+      <title>Prince of Persia on Ipad and Iphone! This game never gets old!</title>
+      <link>https://kayayalc.in/post/2011-03-22-prince-of-persia-on-ipad-and-iphone-this-game-never-gets</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-03-22-prince-of-persia-on-ipad-and-iphone-this-game-never-gets</guid>
+      <pubDate>Tue, 22 Mar 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;offerid=146261.373984189&amp;type=2&amp;subid=0 http://click.linksynergy.com/fs-bin/click?id=IymC98Wr</description>
+    </item>
+    <item>
+      <title>Last Minutes with ODEN from phos pictures on Vimeo.</title>
+      <link>https://kayayalc.in/post/2011-03-15-last-minutes-with-oden-from-phos-pictures-on-vimeo</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-03-15-last-minutes-with-oden-from-phos-pictures-on-vimeo</guid>
+      <pubDate>Tue, 15 Mar 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Last Minutes with ODEN from phos pictures on Vimeo. (via Vimeo Festival + Awards - Oct 8+9 New York City)</description>
+    </item>
+    <item>
+      <title>Saved video (youtube.com)</title>
+      <link>https://kayayalc.in/post/2011-03-07-saved-video-youtube-com</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-03-07-saved-video-youtube-com</guid>
+      <pubDate>Mon, 07 Mar 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>http://</description>
+    </item>
+    <item>
+      <title>Carl Sagan&apos;s Baloney Detection Kit Part.2</title>
+      <link>https://kayayalc.in/post/2011-03-04-carl-sagan-s-baloney-detection-kit-part-2</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-03-04-carl-sagan-s-baloney-detection-kit-part-2</guid>
+      <pubDate>Fri, 04 Mar 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Common fallacies of logic and rhetoric - Ad hominem - attacking the arguer and not the argument. - Argument from &quot;authority&quot;. - Argument from adverse</description>
+    </item>
+    <item>
+      <title>Carl Sagan&apos;s Baloney Detection Kit Part.1</title>
+      <link>https://kayayalc.in/post/2011-03-04-carl-sagan-s-baloney-detection-kit-part-1</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-03-04-carl-sagan-s-baloney-detection-kit-part-1</guid>
+      <pubDate>Fri, 04 Mar 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Baloney Detection Kit Warning signs that suggest deception. Based on the book by Carl Sagan, The Demon Haunted World. The following are suggested as t</description>
+    </item>
+    <item>
+      <title>Great minds discuss ideas; Average minds discuss events; Small minds discuss people.</title>
+      <link>https://kayayalc.in/post/2011-03-03-great-minds-discuss-ideas-average-minds-discuss-events-s</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-03-03-great-minds-discuss-ideas-average-minds-discuss-events-s</guid>
+      <pubDate>Thu, 03 Mar 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Great minds discuss ideas; Average minds discuss events; Small minds discuss people. — Eleanor Roosevelt (via david)</description>
+    </item>
+    <item>
+      <title>If you cannot measure it, you cannot improve it.</title>
+      <link>https://kayayalc.in/post/2011-02-20-if-you-cannot-measure-it-you-cannot-improve-it</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-02-20-if-you-cannot-measure-it-you-cannot-improve-it</guid>
+      <pubDate>Sun, 20 Feb 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>If you cannot measure it, you cannot improve it.</description>
+    </item>
+    <item>
+      <title>Nigel Marsh: How to make work-life balance work (TEDxSydney)</title>
+      <link>https://kayayalc.in/post/2011-02-14-nigel-marsh-how-to-make-work-life-balance-work-tedxsydne</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-02-14-nigel-marsh-how-to-make-work-life-balance-work-tedxsydne</guid>
+      <pubDate>Mon, 14 Feb 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Nigel Marsh: How to make work-life balance work (TEDxSydney)</description>
+    </item>
+    <item>
+      <title>Saved video (youtube.com)</title>
+      <link>https://kayayalc.in/post/2011-02-10-saved-video-youtube-com</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-02-10-saved-video-youtube-com</guid>
+      <pubDate>Thu, 10 Feb 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Saved video (youtube.com)</description>
+    </item>
+    <item>
+      <title>Success is all about safety and a sincere wish in improving outcomes and how we w…</title>
+      <link>https://kayayalc.in/post/2011-02-09-success-is-all-about-safety-and-a-sincere-wish-in-improv</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-02-09-success-is-all-about-safety-and-a-sincere-wish-in-improv</guid>
+      <pubDate>Wed, 09 Feb 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Success is all about safety and a sincere wish in improving outcomes and how we work together</description>
+    </item>
+    <item>
+      <title>-DO NOT READ BEFORE YOU WATCH-</title>
+      <link>https://kayayalc.in/post/2011-02-03-do-not-read-before-you-watch</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-02-03-do-not-read-before-you-watch</guid>
+      <pubDate>Thu, 03 Feb 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>-DO NOT READ BEFORE YOU WATCH- Fact #1: I bet a 100 of your preferred currency that, that kid hasn&apos;t seen the episodes. Fact #2: You can either watch</description>
+    </item>
+    <item>
+      <title>A must watch.</title>
+      <link>https://kayayalc.in/post/2011-02-03-a-must-watch</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-02-03-a-must-watch</guid>
+      <pubDate>Thu, 03 Feb 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>A must watch.</description>
+    </item>
+    <item>
+      <title>Dan Ariely (SEE: behavioural economics) negotiating at Kapali Carsi!</title>
+      <link>https://kayayalc.in/post/2011-02-01-dan-ariely-see-behavioural-economics-negotiating-at-kapa</link>
+      <guid isPermaLink="true">https://kayayalc.in/post/2011-02-01-dan-ariely-see-behavioural-economics-negotiating-at-kapa</guid>
+      <pubDate>Tue, 01 Feb 2011 00:00:00 GMT</pubDate>
+      <category>kayayalc.in</category>
+      <description>Dan Ariely (SEE: behavioural economics) negotiating at Kapali Carsi!</description>
+    </item>
+  </channel>
+</rss>

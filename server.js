@@ -133,6 +133,7 @@ const files = new Set([
   "/codevember-scene.js",
   "/robots.txt",
   "/sitemap.xml",
+  "/feed.xml",
 ]);
 const allowedPrefixes = ["/assets/", "/js/", "/data/", "/experiments/", "/feed", "/post/", "/play/"];
 const staticFiles = sirv(root, { dev: true, dotfiles: false });

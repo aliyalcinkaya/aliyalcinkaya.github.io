@@ -32,13 +32,19 @@ export function createListeningStats(audio) {
     like.title = label;
   }
 
-  const ready = request("likes").then(response => response.json()).then(({ likedTrackIds }) => {
-    if (!Array.isArray(likedTrackIds)) return false;
-    for (const trackId of likedTrackIds) likedTracks.add(trackId);
-    likesAvailable = true;
-    render();
-    return true;
-  }).catch(() => false);
+  const isLocalServer =
+    typeof location !== "undefined" &&
+    (location.hostname === "localhost" || location.hostname === "127.0.0.1");
+
+  const ready = isLocalServer
+    ? request("likes").then(response => response.json()).then(({ likedTrackIds }) => {
+        if (!Array.isArray(likedTrackIds)) return false;
+        for (const trackId of likedTrackIds) likedTracks.add(trackId);
+        likesAvailable = true;
+        render();
+        return true;
+      }).catch(() => false)
+    : Promise.resolve(false);
 
   async function record(event, session) {
     if (!await ready) return;

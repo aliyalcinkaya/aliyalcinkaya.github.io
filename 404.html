@@ -2,12 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
   <base href="/">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='5' fill='%23171614'/><text x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f5ef' font-family='sans-serif' font-weight='700' font-size='14'>YK</text></svg>">
   <title>Ali Yalcin Kaya</title>
   <meta name="description" content="Personal site of Ali Yalcin Kaya — founder of Vendo Data, Growth Analytics Marketing, GAM.so, and Piri Red. Open source, shipping velocity, interactive books, bookmarks, and original music.">
   <link rel="canonical" href="https://kayayalc.in/">
+  <link rel="alternate" type="application/rss+xml" title="Ali Yalcin Kaya · Feed" href="https://kayayalc.in/feed.xml">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ali Yalcin Kaya">
   <meta property="og:description" content="Founder of Vendo Data, Growth Analytics Marketing, GAM.so, and Piri Red. Open source, shipping velocity, interactive books, bookmarks, and original music.">
@@ -20,6 +21,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function(){try{var p=localStorage.getItem("ayk_theme")||"system";if(p==="dark"||(p!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches)){document.documentElement.dataset.theme="dark";}}catch(e){}})();
+  </script>
   <link rel="stylesheet" href="/site.css">
   <!-- Vendo Web Tracking (Company HQ) -->
   <script>
@@ -81,7 +85,7 @@
 </head>
 <body>
   <!-- Persistent audio element so playback continues across tabs -->
-  <audio id="site-audio" preload="auto"></audio>
+  <audio id="site-audio" preload="metadata"></audio>
 
   <header class="site-header">
     <div class="header-inner">
