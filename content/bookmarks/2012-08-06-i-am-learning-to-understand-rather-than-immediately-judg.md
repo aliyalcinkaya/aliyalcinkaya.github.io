@@ -4,6 +4,7 @@ date: 2012-08-06
 type: quote
 source: kayayalc.in
 url: http://books.google.com.au/books?id=2NAuMRjSUSIC
+legacyPaths: ["/post/28812033693", "/post/28812033693/i-am-learning-to-understand-rather-than"]
 tags: ["quote"]
 summary: "I am learning to understand rather than immediately judge or to be judged. I cannot blindly follow the crowd and accept their approach. I will not all"
 ---

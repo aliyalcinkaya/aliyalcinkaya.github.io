@@ -2319,7 +2319,55 @@ footer,
   }
 }
 </style>
-  </head>
+  
+<style id="site-back-style">
+.site-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 11px 0 9px;
+  margin-right: 4px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(10, 14, 20, 0.72);
+  color: #f5f3ec;
+  text-decoration: none;
+  font: 700 12px/1 system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.04em;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  pointer-events: auto;
+  cursor: pointer;
+  flex: none;
+  transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+.site-back-btn:hover,
+.site-back-btn:focus-visible {
+  background: #df4a16;
+  border-color: #df4a16;
+  color: #ffffff;
+  outline: none;
+}
+.site-back-btn svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 2.2 !important;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+@media (max-width: 520px) {
+  .site-back-btn {
+    height: 32px;
+    padding: 0 9px 0 7px;
+    font-size: 11px;
+  }
+}
+</style>
+</head>
   <body>
         <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
       <symbol id="book" viewBox="0 0 40 32">
@@ -2425,6 +2473,7 @@ footer,
       </div>
       <header>
         <div class="chapter">
+          <a class="site-back-btn" href="/feed" target="_top" title="Back to website" aria-label="Back to website"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg><span>YK</span></a>
           <svg aria-hidden="true"><use href="#book" /></svg>
           <span id="chapter-name">The Light Below</span>
         </div>
@@ -5718,5 +5767,23 @@ display('still', 0, false);
 requestAnimationFrame(frame);
 
 </script>
-  </body>
+  
+<script>
+(() => {
+  const btn = document.querySelector('.site-back-btn');
+  if (!btn) return;
+  btn.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    if (window.parent && window.parent !== window) {
+      e.preventDefault();
+      try {
+        window.parent.postMessage({ type: 'close-book-modal' }, location.origin);
+      } catch {
+        window.top.location.href = '/feed';
+      }
+    }
+  });
+})();
+</script>
+</body>
 </html>

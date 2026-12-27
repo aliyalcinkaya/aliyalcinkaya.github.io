@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aliyalcinkaya.com/sitemap.xml
+Sitemap: https://kayayalc.in/sitemap.xml

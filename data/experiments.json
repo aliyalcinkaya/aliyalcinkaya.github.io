@@ -1,30 +1,101 @@
 {
   "items": [
     {
-      "slug": "the-light-below",
-      "title": "The Light Below (Choose Your Own Adventure)",
+      "slug": "journey-under-the-sea",
+      "title": "Journey Under the Sea",
       "date": "2026-12-27",
       "category": "interactive",
-      "status": "Playable",
+      "status": "Full Book",
       "statusTone": "green",
-      "icon": "experiments/choose-your-own-adventure/cover.jpg",
-      "summary": "Six hundred metres down, a lighthouse flickers on and your own voice warns you over the radio. Illustrated interactive branching story with keyboard controls and optional narration.",
-      "demoPath": "experiments/choose-your-own-adventure/the-light-below.html",
-      "sourceUrl": "https://github.com/aliyalcinkaya/choose-your-own-adventure-books",
-      "stack": ["Interactive Fiction", "HTML", "Audio Narration"]
+      "icon": "experiments/choose-your-own-adventure/journey-under-the-sea/assets/cover.webp",
+      "image": "experiments/choose-your-own-adventure/journey-under-the-sea/assets/cover.webp",
+      "audioSrc": "experiments/choose-your-own-adventure/journey-under-the-sea/narration/p-1.mp3",
+      "audioTitle": "Journey Under the Sea — Opening",
+      "gallery": [
+        { "src": "experiments/choose-your-own-adventure/journey-under-the-sea/assets/cover.webp", "label": "Cover" },
+        { "src": "experiments/choose-your-own-adventure/journey-under-the-sea/assets/city.webp", "label": "Atlantis" },
+        { "src": "experiments/choose-your-own-adventure/journey-under-the-sea/assets/grotto.webp", "label": "Grotto" },
+        { "src": "experiments/choose-your-own-adventure/journey-under-the-sea/assets/dolphin.webp", "label": "Deep Sea" }
+      ],
+      "summary": "Full 100-page illustrated interactive edition of R. A. Montgomery's Journey Under the Sea with 101 narrated passages, soundscape, and original book facsimile.",
+      "demoPath": "experiments/choose-your-own-adventure/journey-under-the-sea/index.html",
+      "sourceUrl": null,
+      "stack": ["100 Pages", "Full Audio", "Illustrated"]
     },
     {
-      "slug": "the-light-below-styles",
-      "title": "The Light Below — Three Illustration Styles",
+      "slug": "a-new-hope",
+      "title": "Star Wars: A New Hope",
+      "date": "2026-12-27",
+      "category": "interactive",
+      "status": "Full Book",
+      "statusTone": "green",
+      "icon": "experiments/choose-your-own-adventure/a-new-hope/assets/cover.webp",
+      "image": "experiments/choose-your-own-adventure/a-new-hope/assets/cover.webp",
+      "audioSrc": "experiments/choose-your-own-adventure/a-new-hope/narration/p-1.mp3",
+      "audioTitle": "A New Hope — Opening",
+      "gallery": [
+        { "src": "experiments/choose-your-own-adventure/a-new-hope/assets/cover.webp", "label": "Cover" },
+        { "src": "experiments/choose-your-own-adventure/a-new-hope/assets/dunes.webp", "label": "Tatooine" },
+        { "src": "experiments/choose-your-own-adventure/a-new-hope/assets/hangar.webp", "label": "Hangar" },
+        { "src": "experiments/choose-your-own-adventure/a-new-hope/assets/orbit.webp", "label": "Orbit" }
+      ],
+      "summary": "Full 106-scene Choose Your Own Star Wars Adventure by Christopher Golden — 14 endings, 178 illustrated plates, and 106 narrated passages.",
+      "demoPath": "experiments/choose-your-own-adventure/a-new-hope/index.html",
+      "sourceUrl": null,
+      "stack": ["106 Scenes", "14 Endings", "Full Audio"]
+    },
+    {
+      "slug": "tethan-battle-adventure",
+      "title": "Star Wars: Tethan Battle Adventure",
+      "date": "2026-12-27",
+      "category": "interactive",
+      "status": "Full Book",
+      "statusTone": "green",
+      "icon": "experiments/choose-your-own-adventure/tethan-battle-adventure/assets/cover.webp",
+      "image": "experiments/choose-your-own-adventure/tethan-battle-adventure/assets/cover.webp",
+      "audioSrc": "experiments/choose-your-own-adventure/tethan-battle-adventure/narration/p-4.mp3",
+      "audioTitle": "Tethan Battle Adventure — Opening",
+      "gallery": [
+        { "src": "experiments/choose-your-own-adventure/tethan-battle-adventure/assets/cover.webp", "label": "Cover" },
+        { "src": "experiments/choose-your-own-adventure/tethan-battle-adventure/assets/canopy.webp", "label": "Teth Jungle" },
+        { "src": "experiments/choose-your-own-adventure/tethan-battle-adventure/assets/ambush.webp", "label": "Ambush" },
+        { "src": "experiments/choose-your-own-adventure/tethan-battle-adventure/assets/carrier.webp", "label": "Gunship" }
+      ],
+      "summary": "Full 137-scene Clone Wars interactive adventure by Sue Behrent — 44 endings, 295 illustrated plates, and 137 narrated passages.",
+      "demoPath": "experiments/choose-your-own-adventure/tethan-battle-adventure/index.html",
+      "sourceUrl": null,
+      "stack": ["137 Scenes", "44 Endings", "Full Audio"]
+    },
+    {
+      "slug": "the-light-below",
+      "title": "The Light Below (Short Sample)",
       "date": "2026-12-27",
       "category": "interactive",
       "status": "Playable",
-      "statusTone": "green",
-      "icon": "assets/icons/oss-cyoa.svg",
-      "summary": "Interactive style study playing the same branching deep-sea story across Pulp Comic, Painted Film, and Noir Manga with sound effects.",
-      "demoPath": "experiments/choose-your-own-adventure/styles.html",
+      "statusTone": "teal",
+      "icon": "experiments/choose-your-own-adventure/cover.jpg",
+      "image": "assets/gallery/the-light-below-pulp-cover.jpg",
+      "audioSrc": "assets/music/the-light-below-narration.mp3",
+      "audioTitle": "The Light Below — Narration",
+      "gallery": [
+        { "src": "assets/gallery/the-light-below-pulp-cover.jpg", "label": "Pulp Comic" },
+        { "src": "assets/gallery/the-light-below-style-board.jpg", "label": "3 Styles" },
+        { "src": "assets/gallery/the-light-below-painted-lighthouse.jpg", "label": "Painted Film" },
+        { "src": "assets/gallery/the-light-below-painted-leviathan.jpg", "label": "Radio Ending" },
+        { "src": "assets/gallery/the-light-below-pulp-porthole.jpg", "label": "Porthole" },
+        { "src": "assets/gallery/the-light-below-noir-beacon.jpg", "label": "Noir Manga" },
+        { "src": "assets/gallery/the-light-below-noir-visor.jpg", "label": "Visor Strip" }
+      ],
+      "altDemo": {
+        "slug": "the-light-below-styles",
+        "label": "3 Styles ⤢",
+        "title": "The Light Below — Three Illustration Styles",
+        "demoPath": "experiments/choose-your-own-adventure/styles.html"
+      },
+      "summary": "Six hundred metres down, a lighthouse flickers on and your own voice warns you over the radio. Illustrated interactive branching story with voice narration, soundscape, and three illustration styles.",
+      "demoPath": "experiments/choose-your-own-adventure/the-light-below.html",
       "sourceUrl": "https://github.com/aliyalcinkaya/choose-your-own-adventure-books",
-      "stack": ["Interactive Fiction", "Style Study", "Sound FX"]
+      "stack": ["Interactive Fiction", "Audio Narration", "3 Art Styles"]
     },
     {
       "slug": "audio-reactive-stage",
@@ -99,23 +170,11 @@
       "status": "Component",
       "statusTone": "teal",
       "icon": "assets/icons/oss-rack.svg",
+      "image": "assets/gallery/vendo-data-graph.webp",
       "summary": "Modular hardware-rack visualization for marketing data pipelines built with React Flow and Tailwind.",
       "demoPath": null,
       "sourceUrl": "https://github.com/aliyalcinkaya/data-rack",
       "stack": ["React", "React Flow", "Tailwind"]
-    },
-    {
-      "slug": "coach-macos",
-      "title": "Coach for macOS",
-      "date": "2026-12-26",
-      "category": "mac",
-      "status": "Beta",
-      "statusTone": "teal",
-      "icon": "assets/icons/coach.svg",
-      "summary": "Menu bar sprint planner unifying human priorities with read-only tracking of Claude Code, Codex, and Antigravity sessions.",
-      "demoPath": null,
-      "sourceUrl": null,
-      "stack": ["Swift", "Rust", "MCP"]
     },
     {
       "slug": "ai-gtm-qa",

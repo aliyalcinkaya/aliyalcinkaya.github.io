@@ -235,7 +235,7 @@ function emitVendo(cmd, ...args) {
 function baseProps() {
   const geo = detectVisitorGeo();
   return {
-    site: location.hostname || "aliyalcinkaya.com",
+    site: location.hostname || "kayayalc.in",
     country: geo.country,
     country_code: geo.country_code,
     timezone: geo.timezone,
@@ -246,7 +246,7 @@ function baseProps() {
 let lastTrackedRoute = null;
 
 export function trackPageView({ section, slug = null, title = document.title }) {
-  const routePath = location.pathname || "/";
+  const routePath = (location.pathname || "/").replace(/\/+$/, "") || "/";
   const routeKey = `${routePath}${location.search || ""}`;
   if (routeKey === lastTrackedRoute) return;
   lastTrackedRoute = routeKey;

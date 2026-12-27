@@ -4,8 +4,9 @@ date: 2014-06-29
 type: video
 source: kayayalc.in
 url: https://www.youtube.com/watch?v=1kaAVbf-I7w
+legacyPaths: ["/post/90249336253"]
 tags: ["video"]
-summary: "Watch: https://www.youtube.com/watch?v=1kaAVbf-I7w"
+summary: "Zappos and Downtown Project — Tony Hsieh"
 ---
 
-Watch: [https://www.youtube.com/watch?v=1kaAVbf-I7w](https://www.youtube.com/watch?v=1kaAVbf-I7w)
+Zappos and Downtown Project — Tony Hsieh

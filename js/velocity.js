@@ -201,8 +201,6 @@ export function renderVelocitySection(gh) {
   const streakPill = document.querySelector("#gh-streak-pill");
   const velocityBody = document.querySelector("#velocity-body");
   const velocitySub = document.querySelector("#velocity-sub");
-  const wowPill = document.querySelector("#velocity-wow-pill");
-  const footerSync = document.querySelector("#footer-sync");
 
   if (!gh || !gh.summary) {
     commitsBody.innerHTML = `<p class="card-sub">GitHub snapshot not found. Run <code>npm run sync:github</code>.</p>`;
@@ -213,9 +211,6 @@ export function renderVelocitySection(gh) {
   const s = gh.summary;
   commitsSub.textContent = `${fmtNum(s.commits91d)} commits · ${fmtNum(s.contributions91d)} contributions in the last 91 days across ${s.activeRepoCount91d || (gh.topRepos || []).length} repositories`;
   streakPill.textContent = `${s.streakDays}d streak`;
-  if (footerSync && gh.generatedAt) {
-    footerSync.textContent = `GitHub synced ${gh.generatedAt.slice(0, 10)}`;
-  }
 
   // 13-week heatmap with clean month header spacing
   const heatWeeks = gh.heatmapWeeks || [];
@@ -343,25 +338,17 @@ export function renderVelocitySection(gh) {
   `;
 
   // Shipping Velocity card
-  const wowUp = s.vsLastWeekPct >= 0;
-  wowPill.textContent = `${wowUp ? "+" : ""}${s.vsLastWeekPct}% WoW`;
-  wowPill.className = wowUp ? "badge badge-green" : "badge badge-amber";
   velocitySub.textContent = `${fmtNum(s.contributions91d)} contributions / last 91 days · 26-week cadence (${gh.window.recentFrom} → ${gh.window.recentTo})`;
 
   const priorUp = s.vsPrior91dPct >= 0;
   const aheadDelta = s.aheadOfPrior91d;
 
   velocityBody.innerHTML = `
-    <div class="kpi-strip-6">
+    <div class="kpi-strip-5">
       <div class="kpi-tile">
         <div class="kpi-label">Pace</div>
         <div class="kpi-num accent">${s.pacePerDay}/d</div>
-        <div class="kpi-foot">Trailing 7d</div>
-      </div>
-      <div class="kpi-tile">
-        <div class="kpi-label">vs Last Week</div>
-        <div class="kpi-num ${wowUp ? "green" : "amber"}">${wowUp ? "+" : ""}${s.vsLastWeekPct}%</div>
-        <div class="kpi-foot">Was ${s.prevPacePerDay}/day</div>
+        <div class="kpi-foot">7d avg · contrib/day</div>
       </div>
       <div class="kpi-tile">
         <div class="kpi-label">Momentum</div>

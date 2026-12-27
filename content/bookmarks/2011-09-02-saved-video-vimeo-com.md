@@ -4,8 +4,9 @@ date: 2011-09-02
 type: video
 source: kayayalc.in
 url: https://vimeo.com/26774102
+legacyPaths: ["/post/9695986397"]
 tags: ["video"]
-summary: "Watch: https://vimeo.com/26774102"
+summary: "Saved video (vimeo.com)"
 ---
 
-Watch: [https://vimeo.com/26774102](https://vimeo.com/26774102)
+Saved video (vimeo.com)

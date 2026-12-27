@@ -3,13 +3,12 @@ title: "mrdiv: cage"
 date: 2012-05-15
 type: photo
 source: kayayalc.in
-url: http://mrdiv.tumblr.com/
+image: "assets/archive/2012-05-15-mrdiv-cage.gif"
+legacyPaths: ["/post/23101700558", "/post/23101700558/mrdiv-cage"]
 tags: ["photo"]
 summary: "mrdiv: cage"
 ---
 
-[mrdiv](http://mrdiv.tumblr.com/post/22619927006/cage):
+mrdiv:
 
 cage
-
-![mrdiv: cage](https://64.media.tumblr.com/tumblr_m3ogs6FB0A1qzw1qyo1_r1_500.gif)

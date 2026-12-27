@@ -2,6 +2,7 @@ import { initPlayerWidget } from "./player-widget.js";
 import { renderVelocitySection } from "./velocity.js";
 import { initFeed } from "./feed.js";
 import { initOutboundTracking, trackExperimentOpen, trackPageView } from "./tracking.js";
+import { initChatWidget } from "./chat-widget.js";
 
 function esc(str) {
   return String(str ?? "")
@@ -48,12 +49,13 @@ function initModal() {
   const frame = document.querySelector("#modal-frame");
   const openTab = document.querySelector("#modal-open-tab");
   const closeBtn = document.querySelector("#modal-close");
+  const backHomeBtn = document.querySelector("#modal-back-home");
   let onCloseCallback = null;
 
   function closeModal({ silent = false } = {}) {
     if (modal.hidden) return;
     modal.hidden = true;
-    modal.classList.remove("is-fullscreen");
+    modal.classList.remove("is-fullscreen", "is-book-mode");
     document.body.style.overflow = "";
     frame.src = "about:blank";
     const cb = onCloseCallback;
@@ -72,11 +74,15 @@ function initModal() {
   });
 
   function openModal({ title, url, onClose, fullscreen = true, slug = null, kind = "experiment" }) {
+    if (window.Libredesk?.isVisible?.()) {
+      window.Libredesk.hide?.();
+    }
     titleEl.textContent = title || "Visual Stage";
     openTab.href = url;
     frame.src = url;
     onCloseCallback = onClose || null;
     modal.classList.toggle("is-fullscreen", Boolean(fullscreen));
+    modal.classList.toggle("is-book-mode", kind === "book");
     document.body.style.overflow = "hidden";
     modal.hidden = false;
     frame.focus();
@@ -89,8 +95,14 @@ function initModal() {
   }
 
   closeBtn.addEventListener("click", () => closeModal());
+  backHomeBtn?.addEventListener("click", () => closeModal());
   modal.addEventListener("click", e => {
     if (e.target === modal) closeModal();
+  });
+  window.addEventListener("message", e => {
+    if (e.origin === location.origin && e.data?.type === "close-book-modal" && !modal.hidden) {
+      closeModal();
+    }
   });
   document.addEventListener("keydown", e => {
     if (e.key === "Escape" && !modal.hidden) closeModal();
@@ -301,7 +313,7 @@ function createRouter({ onRoute }) {
 
     if (canonicalEl) {
       const cleanPath = (location.pathname || "/").replace(/\/+$/, "") || "/";
-      canonicalEl.setAttribute("href", `https://aliyalcinkaya.com${cleanPath}`);
+      canonicalEl.setAttribute("href", `https://kayayalc.in${cleanPath}`);
     }
 
     if (onRoute) onRoute(section, slug, params);
@@ -351,12 +363,15 @@ async function boot() {
 
   const player = initPlayerWidget({ openModal });
 
-  const [portfolio, experiments, bookmarks, gh] = await Promise.all([
+  const [portfolio, experiments, bookmarks, gh, siteConfig] = await Promise.all([
     loadJson("/data/portfolio.json"),
     loadJson("/data/experiments.json"),
     loadJson("/data/bookmarks.json"),
     loadJson("/data/github-stats.json"),
+    loadJson("/data/site-config.json"),
   ]);
+
+  initChatWidget(siteConfig);
 
   if (portfolio) renderPortfolio(portfolio);
   renderVelocitySection(gh);
@@ -391,6 +406,7 @@ async function boot() {
   });
 
   feedApi = initFeed({
+    portfolioData: portfolio,
     bookmarksData: bookmarks,
     experimentsData: experiments,
     player,

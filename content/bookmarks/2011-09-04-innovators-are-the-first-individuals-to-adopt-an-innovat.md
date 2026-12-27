@@ -3,7 +3,7 @@ title: "Innovators are the first individuals to adopt an innovation. Innovators 
 date: 2011-09-04
 type: quote
 source: kayayalc.in
-url: https://kayayalc.in/post/9766938428/innovators-are-the-first-individuals-to-adopt-an
+legacyPaths: ["/post/9766938428", "/post/9766938428/innovators-are-the-first-individuals-to-adopt-an"]
 tags: ["diffusion of innovations", "quote"]
 summary: "Innovators are the first individuals to adopt an innovation. Innovators are willing to take risks, youngest in age, have the highest social class, hav"
 ---

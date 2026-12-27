@@ -160,19 +160,40 @@ function renderMarkdown(md) {
   return blocks.join("\n");
 }
 
+const BROKEN_VIMEO_IDS = new Set(["19131740", "24715531", "26774102"]);
+const BROKEN_YOUTUBE_IDS = new Set(["JOl4vwhwkW8", "R55e-uHQna0"]);
+
 function detectVideoEmbed(url) {
   if (!url) return null;
   const yt =
     url.match(/(?:youtube\.com\/watch\?[^#\s]*v=|youtu\.be\/|youtube\.com\/embed\/|youtube\.com\/attribution_link[^#\s]*v(?:=|%3D))([a-zA-Z0-9_-]{11})/i);
   if (yt) {
+    if (BROKEN_YOUTUBE_IDS.has(yt[1])) {
+      return {
+        provider: "youtube",
+        youtubeId: null,
+        posterUrl: null,
+        embedUrl: null,
+        watchUrl: `https://www.youtube.com/watch?v=${yt[1]}`,
+      };
+    }
     return {
       provider: "youtube",
+      youtubeId: yt[1],
+      posterUrl: `https://i.ytimg.com/vi/${yt[1]}/hqdefault.jpg`,
       embedUrl: `https://www.youtube-nocookie.com/embed/${yt[1]}`,
       watchUrl: `https://www.youtube.com/watch?v=${yt[1]}`,
     };
   }
   const vimeo = url.match(/(?:player\.)?vimeo\.com\/(?:video\/)?(\d+)/i);
   if (vimeo) {
+    if (BROKEN_VIMEO_IDS.has(vimeo[1])) {
+      return {
+        provider: "vimeo",
+        embedUrl: null,
+        watchUrl: vimeo[1] === "19131740" ? null : `https://vimeo.com/${vimeo[1]}`,
+      };
+    }
     return {
       provider: "vimeo",
       embedUrl: `https://player.vimeo.com/video/${vimeo[1]}`,
@@ -229,10 +250,12 @@ function build() {
     const cleanBodyForCard = body
       .replace(/!\[[^\]]*\]\((https?:\/\/[^)]+)\)/g, "")
       .replace(/^Watch:\s*\[[^\]]+\]\([^)]+\)\s*$/gim, "")
+      .replace(/\bWatch:\s*https?:\/\/\S+/gi, "")
+      .replace(/^Link:\s*\[[^\]]+\]\([^)]+\)\s*$/gim, "")
       .replace(/\n{3,}/g, "\n\n")
       .trim();
 
-    const plainExcerpt =
+    const rawSummary =
       meta.summary ||
       cleanBodyForCard
         .replace(/```[\s\S]*?```/g, "")
@@ -242,6 +265,15 @@ function build() {
         .trim()
         .slice(0, 150);
 
+    const plainExcerpt = rawSummary
+      .replace(/\bWatch:\s*https?:\/\/\S+/gi, "")
+      .replace(/\bLink:\s*https?:\/\/\S+/gi, "")
+      .replace(/\s+/g, " ")
+      .trim();
+
+    const finalUrl = video ? video.watchUrl : meta.url || null;
+    if (!finalUrl) domain = "";
+
     return {
       slug,
       file: `content/bookmarks/${file}`,
@@ -250,10 +282,15 @@ function build() {
       year: String(meta.date || "2026").slice(0, 4),
       type,
       source,
-      url: video?.watchUrl || meta.url || null,
+      url: finalUrl,
       domain,
       tags,
       image,
+      videoSrc: meta.videoSrc || null,
+      audioSrc: meta.audioSrc || null,
+      playSlug: meta.playSlug || null,
+      youtubeId: video?.youtubeId || null,
+      posterUrl: video?.posterUrl || null,
       embedUrl: video?.embedUrl || null,
       embedProvider: video?.provider || null,
       summary: plainExcerpt,

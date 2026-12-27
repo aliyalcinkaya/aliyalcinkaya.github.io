@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-27T02:35:35.083Z",
+  "generatedAt": "2026-12-27T13:04:40.236Z",
   "stats": {
-    "total": 54,
+    "total": 53,
     "sources": 3,
     "years": 5,
     "tags": 27,
     "bySource": {
       "vendodata.com": 7,
       "gam": 8,
-      "kayayalc.in": 39
+      "kayayalc.in": 38
     }
   },
   "sources": [
     {
       "name": "kayayalc.in",
-      "count": 39
+      "count": 38
     },
     {
       "name": "gam",
@@ -32,7 +32,7 @@
     },
     {
       "name": "photo",
-      "count": 12
+      "count": 11
     },
     {
       "name": "quote",
@@ -150,6 +150,11 @@
         "vendodata"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "A step-by-step playbook: quantify how many conversions platforms miss, fix identity capture, ship deduplicated server-side events, and prove the lift honestly.",
@@ -172,6 +177,11 @@
         "vendodata"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Why browser tracking lost signal, how conversion APIs work, and how to plan a server-side setup across Meta, Google, and the rest of your stack.",
@@ -194,6 +204,11 @@
         "vendodata"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "What the Meta Conversions API does, how deduplication and match keys work, the setup options compared, and the mistakes that quietly break measurement.",
@@ -216,6 +231,11 @@
         "vendodata"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "How enhanced conversions for web and for leads work, what consent mode changes, the setup options, and how to verify Google is receiving your data.",
@@ -240,6 +260,11 @@
         "gam"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "The best teams we have worked with share one trait: everyone can do their own analysis. The rest lose to the friction between tools, teams, and timing.",
@@ -264,6 +289,11 @@
         "gam"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "A seven-figure ecommerce brand had GA4, a BI platform, an attribution tool, and an event tracker — and still could not tell us their new-customer conversion rate. What fixed it was not another tool.",
@@ -288,6 +318,11 @@
         "gam"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Ad costs keep rising, platform data cannot be trusted for spend decisions, and nobody in the value chain is incentivised to fix it. Here is why owning your own measurement is the only way out.",
@@ -312,6 +347,11 @@
         "gam"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Language models now write correct SQL almost every time — yet AI data analysts are still rare. The bottleneck moved somewhere less glamorous: context and documentation.",
@@ -334,6 +374,11 @@
         "vendodata"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "How to plan, deliver, and validate server-observed conversion events without overstating coverage or performance impact.",
@@ -356,6 +401,11 @@
         "vendodata"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "A practical checklist for deciding whether a customer data platform will fix your reporting, identity, and data-delivery problems.",
@@ -378,6 +428,11 @@
         "vendodata"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "A repeatable review of source freshness, identity, attribution, conversion definitions, reporting, and destination jobs.",
@@ -402,6 +457,11 @@
         "gam"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Growth Analytics Marketing has launched a Performance Marketing framework built for measurable, incremental growth — and appointed Chris Conway, who has managed $300M+ in paid media spend, to lead it.",
@@ -426,6 +486,11 @@
         "gam"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Most analytics engagements leave the client locked into a black box. Here is why we build the opposite — and how it changes the economics of data work.",
@@ -450,6 +515,11 @@
         "gam"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "You can have a warehouse, a BI tool, and a CDP, and still have a team running the business out of spreadsheets. Here is the layer that closes the gap.",
@@ -474,6 +544,11 @@
         "gam"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Where AI actually saves time for customer success, marketing, and revenue ops — and where it just hides weak data.",
@@ -495,14 +570,19 @@
       "tags": [
         "photo"
       ],
-      "image": "https://64.media.tumblr.com/625ba7528466db9e02188f7e1dbd3103/tumblr_nai2iyl1H71qgan2bo1_640.jpg",
+      "image": "assets/archive/2014-08-18-photo-2014-08-18.jpg",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
-      "summary": "",
+      "summary": "Photo · 2014-08-18",
       "words": 3,
       "readMinutes": 1,
-      "html": "<p><img src=\"https://64.media.tumblr.com/625ba7528466db9e02188f7e1dbd3103/tumblr_nai2iyl1H71qgan2bo1_640.jpg\" alt=\"Photo · 2014-08-18\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>",
-      "fullHtml": "<p><img src=\"https://64.media.tumblr.com/625ba7528466db9e02188f7e1dbd3103/tumblr_nai2iyl1H71qgan2bo1_640.jpg\" alt=\"Photo · 2014-08-18\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+      "html": "<p>Photo · 2014-08-18</p>",
+      "fullHtml": "<p>Photo · 2014-08-18</p>"
     },
     {
       "slug": "2014-08-14-conway-s-law-any-organisation-that-designs-a-system-will",
@@ -518,6 +598,11 @@
         "note"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Conway’s Law: “Any organisation that designs a system … will produce a design whose structure is a copy of the organisation’s communication structure.",
@@ -539,14 +624,19 @@
       "tags": [
         "photo"
       ],
-      "image": "https://64.media.tumblr.com/de08ed88486e54cb257084727294ddc1/tumblr_nb9o9im0l51qgan2bo1_640.jpg",
+      "image": "assets/archive/2014-07-30-richard-branson-on-taking-care-of-people.jpg",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Richard Branson on taking care of people via https://dayone.me/Kouzkw",
-      "words": 16,
+      "words": 9,
       "readMinutes": 1,
       "html": "<p>Richard Branson on taking care of people</p>\n<p>via <a href=\"https://dayone.me/Kouzkw\" target=\"_blank\" rel=\"noopener noreferrer\">https://dayone.me/Kouzkw</a></p>",
-      "fullHtml": "<p>Richard Branson on taking care of people</p>\n<p>via <a href=\"https://dayone.me/Kouzkw\" target=\"_blank\" rel=\"noopener noreferrer\">https://dayone.me/Kouzkw</a></p>\n<p><img src=\"https://64.media.tumblr.com/de08ed88486e54cb257084727294ddc1/tumblr_nb9o9im0l51qgan2bo1_640.jpg\" alt=\"Richard Branson on taking care of people\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+      "fullHtml": "<p>Richard Branson on taking care of people</p>\n<p>via <a href=\"https://dayone.me/Kouzkw\" target=\"_blank\" rel=\"noopener noreferrer\">https://dayone.me/Kouzkw</a></p>"
     },
     {
       "slug": "2014-06-29-zappos-and-downtown-project-tony-hsieh",
@@ -562,13 +652,18 @@
         "video"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": "1kaAVbf-I7w",
+      "posterUrl": "https://i.ytimg.com/vi/1kaAVbf-I7w/hqdefault.jpg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/1kaAVbf-I7w",
       "embedProvider": "youtube",
-      "summary": "Watch: https://www.youtube.com/watch?v=1kaAVbf-I7w",
-      "words": 2,
+      "summary": "Zappos and Downtown Project — Tony Hsieh",
+      "words": 7,
       "readMinutes": 1,
-      "html": "<p>Watch: <a href=\"https://www.youtube.com/watch?v=1kaAVbf-I7w\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=1kaAVbf-I7w</a></p>",
-      "fullHtml": "<p>Watch: <a href=\"https://www.youtube.com/watch?v=1kaAVbf-I7w\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=1kaAVbf-I7w</a></p>"
+      "html": "<p>Zappos and Downtown Project — Tony Hsieh</p>",
+      "fullHtml": "<p>Zappos and Downtown Project — Tony Hsieh</p>"
     },
     {
       "slug": "2014-06-15-photo-2014-06-15",
@@ -578,19 +673,24 @@
       "year": "2014",
       "type": "photo",
       "source": "kayayalc.in",
-      "url": "https://kayayalc.in/post/88842860163",
-      "domain": "kayayalc.in",
+      "url": null,
+      "domain": "",
       "tags": [
         "photo"
       ],
-      "image": "https://64.media.tumblr.com/193cdeff5b9d21954b757caf5179546f/tumblr_n72x8lMukx1qgpr9go1_640.jpg",
+      "image": "assets/archive/2014-06-15-photo-2014-06-15.jpg",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
-      "summary": "",
+      "summary": "Photo · 2014-06-15",
       "words": 3,
       "readMinutes": 1,
-      "html": "<p><img src=\"https://64.media.tumblr.com/193cdeff5b9d21954b757caf5179546f/tumblr_n72x8lMukx1qgpr9go1_640.jpg\" alt=\"Photo · 2014-06-15\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>",
-      "fullHtml": "<p><img src=\"https://64.media.tumblr.com/193cdeff5b9d21954b757caf5179546f/tumblr_n72x8lMukx1qgpr9go1_640.jpg\" alt=\"Photo · 2014-06-15\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+      "html": "<p>Photo · 2014-06-15</p>",
+      "fullHtml": "<p>Photo · 2014-06-15</p>"
     },
     {
       "slug": "2014-05-27-first-second-hand-book-purchase-from-gumtree-saved-10",
@@ -606,14 +706,19 @@
         "gumtree",
         "photo"
       ],
-      "image": "https://64.media.tumblr.com/d4f8d5f9e0df1f105c8926ec74a03a89/tumblr_n67oqaqTIc1qgan2bo1_640.jpg",
+      "image": "assets/archive/2014-05-27-first-second-hand-book-purchase-from-gumtree-saved-10.jpg",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "First second hand book purchase from #Gumtree . Saved $10 :)",
-      "words": 22,
+      "words": 11,
       "readMinutes": 1,
       "html": "<p>First second hand book purchase from #Gumtree . Saved $10 :)</p>",
-      "fullHtml": "<p>First second hand book purchase from #Gumtree . Saved $10 :)</p>\n<p><img src=\"https://64.media.tumblr.com/d4f8d5f9e0df1f105c8926ec74a03a89/tumblr_n67oqaqTIc1qgan2bo1_640.jpg\" alt=\"First second hand book purchase from #Gumtree . Saved $10 :)\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+      "fullHtml": "<p>First second hand book purchase from #Gumtree . Saved $10 :)</p>"
     },
     {
       "slug": "2013-04-01-photo-2013-04-01",
@@ -623,19 +728,24 @@
       "year": "2013",
       "type": "photo",
       "source": "kayayalc.in",
-      "url": "https://kayayalc.in/post/46834373252",
-      "domain": "kayayalc.in",
+      "url": null,
+      "domain": "",
       "tags": [
         "photo"
       ],
-      "image": "https://64.media.tumblr.com/80322f170fc77f9d5bc9dc9abc4a4a27/tumblr_mkkhu5j4IO1qgan2bo1_500.gif",
+      "image": "assets/archive/2013-04-01-photo-2013-04-01.gif",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
-      "summary": "",
+      "summary": "Photo · 2013-04-01",
       "words": 3,
       "readMinutes": 1,
-      "html": "<p><img src=\"https://64.media.tumblr.com/80322f170fc77f9d5bc9dc9abc4a4a27/tumblr_mkkhu5j4IO1qgan2bo1_500.gif\" alt=\"Photo · 2013-04-01\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>",
-      "fullHtml": "<p><img src=\"https://64.media.tumblr.com/80322f170fc77f9d5bc9dc9abc4a4a27/tumblr_mkkhu5j4IO1qgan2bo1_500.gif\" alt=\"Photo · 2013-04-01\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+      "html": "<p>Photo · 2013-04-01</p>",
+      "fullHtml": "<p>Photo · 2013-04-01</p>"
     },
     {
       "slug": "2012-08-06-i-am-learning-to-understand-rather-than-immediately-judg",
@@ -651,6 +761,11 @@
         "quote"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "I am learning to understand rather than immediately judge or to be judged. I cannot blindly follow the crowd and accept their approach. I will not all",
@@ -660,28 +775,6 @@
       "fullHtml": "<blockquote><p>I am learning to understand rather than immediately judge or to be judged. I cannot blindly follow the crowd and accept their approach. I will not allow myself to indulge in the usual manipulating game of role creation. Fortunately for me, my self-knowledge has transcended that and I have come to understand that life is best to be lived and not to be conceptualized. I am happy because I am growing daily and I am honestly not knowing where the limit lies. To be certain, every day there can be a revelation or a new discovery. I treasure the memory of the past misfortunes. It has added more to my bank of fortitude</p></blockquote>\n<p>— <a href=\"http://books.google.com.au/books?id=2NAuMRjSUSIC\" target=\"_blank\" rel=\"noopener noreferrer\">The Bruce Lee Story</a></p>"
     },
     {
-      "slug": "2012-05-15-mrdiv-worm",
-      "file": "content/bookmarks/2012-05-15-mrdiv-worm.md",
-      "title": "mrdiv: WORM",
-      "date": "2012-05-15",
-      "year": "2012",
-      "type": "photo",
-      "source": "kayayalc.in",
-      "url": "http://mrdiv.tumblr.com",
-      "domain": "mrdiv.tumblr.com",
-      "tags": [
-        "photo"
-      ],
-      "image": "https://64.media.tumblr.com/tumblr_m15ncrXjD31qzw1qyo1_500.gif",
-      "embedUrl": null,
-      "embedProvider": null,
-      "summary": "mrdiv: WORM",
-      "words": 4,
-      "readMinutes": 1,
-      "html": "<p><a href=\"http://mrdiv.tumblr.com/post/19596067056/worm\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>WORM</p>",
-      "fullHtml": "<p><a href=\"http://mrdiv.tumblr.com/post/19596067056/worm\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>WORM</p>\n<p><img src=\"https://64.media.tumblr.com/tumblr_m15ncrXjD31qzw1qyo1_500.gif\" alt=\"mrdiv: WORM\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
-    },
-    {
       "slug": "2012-05-15-mrdiv-rough-seas",
       "file": "content/bookmarks/2012-05-15-mrdiv-rough-seas.md",
       "title": "mrdiv: rough_seas",
@@ -689,19 +782,24 @@
       "year": "2012",
       "type": "photo",
       "source": "kayayalc.in",
-      "url": "http://mrdiv.tumblr.com",
-      "domain": "mrdiv.tumblr.com",
+      "url": null,
+      "domain": "",
       "tags": [
         "photo"
       ],
-      "image": "https://64.media.tumblr.com/tumblr_m3ar191WAk1qzw1qyo1_500.gif",
+      "image": "assets/archive/2012-05-15-mrdiv-rough-seas.gif",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "mrdiv: rough_seas",
-      "words": 4,
+      "words": 2,
       "readMinutes": 1,
-      "html": "<p><a href=\"http://mrdiv.tumblr.com/post/22122868403/rough-seas\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>rough_seas</p>",
-      "fullHtml": "<p><a href=\"http://mrdiv.tumblr.com/post/22122868403/rough-seas\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>rough_seas</p>\n<p><img src=\"https://64.media.tumblr.com/tumblr_m3ar191WAk1qzw1qyo1_500.gif\" alt=\"mrdiv: rough_seas\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+      "html": "<p>mrdiv:</p>\n<p>rough_seas</p>",
+      "fullHtml": "<p>mrdiv:</p>\n<p>rough_seas</p>"
     },
     {
       "slug": "2012-05-15-mrdiv-expand",
@@ -711,19 +809,24 @@
       "year": "2012",
       "type": "photo",
       "source": "kayayalc.in",
-      "url": "http://mrdiv.tumblr.com/",
-      "domain": "mrdiv.tumblr.com",
+      "url": null,
+      "domain": "",
       "tags": [
         "photo"
       ],
-      "image": "https://64.media.tumblr.com/tumblr_m3ggjmJbR31qzw1qyo1_500.gif",
+      "image": "assets/archive/2012-05-15-mrdiv-expand.gif",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "mrdiv: expand",
-      "words": 4,
+      "words": 2,
       "readMinutes": 1,
-      "html": "<p><a href=\"http://mrdiv.tumblr.com/post/22324898335/expand\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>expand</p>",
-      "fullHtml": "<p><a href=\"http://mrdiv.tumblr.com/post/22324898335/expand\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>expand</p>\n<p><img src=\"https://64.media.tumblr.com/tumblr_m3ggjmJbR31qzw1qyo1_500.gif\" alt=\"mrdiv: expand\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+      "html": "<p>mrdiv:</p>\n<p>expand</p>",
+      "fullHtml": "<p>mrdiv:</p>\n<p>expand</p>"
     },
     {
       "slug": "2012-05-15-mrdiv-cage",
@@ -733,19 +836,24 @@
       "year": "2012",
       "type": "photo",
       "source": "kayayalc.in",
-      "url": "http://mrdiv.tumblr.com/",
-      "domain": "mrdiv.tumblr.com",
+      "url": null,
+      "domain": "",
       "tags": [
         "photo"
       ],
-      "image": "https://64.media.tumblr.com/tumblr_m3ogs6FB0A1qzw1qyo1_r1_500.gif",
+      "image": "assets/archive/2012-05-15-mrdiv-cage.gif",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "mrdiv: cage",
-      "words": 4,
+      "words": 2,
       "readMinutes": 1,
-      "html": "<p><a href=\"http://mrdiv.tumblr.com/post/22619927006/cage\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>cage</p>",
-      "fullHtml": "<p><a href=\"http://mrdiv.tumblr.com/post/22619927006/cage\" target=\"_blank\" rel=\"noopener noreferrer\">mrdiv</a>:</p>\n<p>cage</p>\n<p><img src=\"https://64.media.tumblr.com/tumblr_m3ogs6FB0A1qzw1qyo1_r1_500.gif\" alt=\"mrdiv: cage\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+      "html": "<p>mrdiv:</p>\n<p>cage</p>",
+      "fullHtml": "<p>mrdiv:</p>\n<p>cage</p>"
     },
     {
       "slug": "2012-02-26-ira-glass-on-storytelling-by-david-shiyang-liu",
@@ -761,13 +869,18 @@
         "video"
       ],
       "image": null,
-      "embedUrl": "https://player.vimeo.com/video/24715531",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
+      "embedUrl": null,
       "embedProvider": "vimeo",
-      "summary": "Ira Glass on Storytelling (by David Shiyang Liu) Watch: https://vimeo.com/24715531",
-      "words": 10,
+      "summary": "Ira Glass on Storytelling (by David Shiyang Liu)",
+      "words": 8,
       "readMinutes": 1,
       "html": "<p>Ira Glass on Storytelling (by <a href=\"http://vimeo.com/24715531\" target=\"_blank\" rel=\"noopener noreferrer\">David Shiyang Liu</a>)</p>",
-      "fullHtml": "<p>Ira Glass on Storytelling (by <a href=\"http://vimeo.com/24715531\" target=\"_blank\" rel=\"noopener noreferrer\">David Shiyang Liu</a>)</p>\n<p>Watch: <a href=\"https://vimeo.com/24715531\" target=\"_blank\" rel=\"noopener noreferrer\">https://vimeo.com/24715531</a></p>"
+      "fullHtml": "<p>Ira Glass on Storytelling (by <a href=\"http://vimeo.com/24715531\" target=\"_blank\" rel=\"noopener noreferrer\">David Shiyang Liu</a>)</p>"
     },
     {
       "slug": "2012-02-19-the-secret-of-getting-ahead-is-getting-started-the-secre",
@@ -777,12 +890,17 @@
       "year": "2012",
       "type": "quote",
       "source": "kayayalc.in",
-      "url": "https://kayayalc.in/post/17876963652/the-secret-of-getting-ahead-is-getting-started",
-      "domain": "kayayalc.in",
+      "url": null,
+      "domain": "",
       "tags": [
         "quote"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "The secret of getting ahead is getting started. The secret to getting started is breaking your complex overwhelming tasks into manageable tasks, and s",
@@ -799,8 +917,8 @@
       "year": "2012",
       "type": "note",
       "source": "kayayalc.in",
-      "url": "https://kayayalc.in/post/15672295166/demings-14-points-for-managing-the-improvement-of",
-      "domain": "kayayalc.in",
+      "url": null,
+      "domain": "",
       "tags": [
         "deming",
         "tqm",
@@ -808,6 +926,11 @@
         "note"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "- Create constancy of purpose for improving products and services. - Adopt the new philosophy. - Cease dependence on inspection to achieve quality. -",
@@ -830,6 +953,11 @@
         "quote"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "If you truly want a better life than you have now, do what it takes. Otherwise, give yourself and those around you a break and just admit that you don",
@@ -852,13 +980,18 @@
         "video"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": "https://embed.ted.com/talks/richard_wilkinson",
       "embedProvider": "ted",
-      "summary": "What if everyone got paid the same? Watch: https://www.ted.com/talks/richard_wilkinson",
-      "words": 9,
+      "summary": "What if everyone got paid the same?",
+      "words": 7,
       "readMinutes": 1,
       "html": "<p>What if everyone got paid the same?</p>",
-      "fullHtml": "<p>What if everyone got paid the same?</p>\n<p>Watch: <a href=\"https://www.ted.com/talks/richard_wilkinson\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.ted.com/talks/richard_wilkinson</a></p>"
+      "fullHtml": "<p>What if everyone got paid the same?</p>"
     },
     {
       "slug": "2011-09-16-photo-2011-09-16",
@@ -868,19 +1001,24 @@
       "year": "2011",
       "type": "photo",
       "source": "kayayalc.in",
-      "url": "https://kayayalc.in/post/10258050609",
-      "domain": "kayayalc.in",
+      "url": null,
+      "domain": "",
       "tags": [
         "photo"
       ],
-      "image": "https://64.media.tumblr.com/tumblr_lrl9ttTBoD1qgan2bo1_1280.png",
+      "image": "assets/archive/2011-09-16-photo-2011-09-16.png",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
-      "summary": "",
+      "summary": "Photo · 2011-09-16",
       "words": 3,
       "readMinutes": 1,
-      "html": "<p><img src=\"https://64.media.tumblr.com/tumblr_lrl9ttTBoD1qgan2bo1_1280.png\" alt=\"Photo · 2011-09-16\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>",
-      "fullHtml": "<p><img src=\"https://64.media.tumblr.com/tumblr_lrl9ttTBoD1qgan2bo1_1280.png\" alt=\"Photo · 2011-09-16\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+      "html": "<p>Photo · 2011-09-16</p>",
+      "fullHtml": "<p>Photo · 2011-09-16</p>"
     },
     {
       "slug": "2011-09-13-saved-video-youtube-com",
@@ -896,13 +1034,18 @@
         "video"
       ],
       "image": null,
-      "embedUrl": "https://www.youtube-nocookie.com/embed/JOl4vwhwkW8",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
+      "embedUrl": null,
       "embedProvider": "youtube",
-      "summary": "Watch: https://www.youtube.com/watch?v=JOl4vwhwkW8",
-      "words": 2,
+      "summary": "Saved video (youtube.com)",
+      "words": 3,
       "readMinutes": 1,
-      "html": "<p>Watch: <a href=\"https://www.youtube.com/watch?v=JOl4vwhwkW8\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=JOl4vwhwkW8</a></p>",
-      "fullHtml": "<p>Watch: <a href=\"https://www.youtube.com/watch?v=JOl4vwhwkW8\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=JOl4vwhwkW8</a></p>"
+      "html": "<p>Saved video (youtube.com)</p>",
+      "fullHtml": "<p>Saved video (youtube.com)</p>"
     },
     {
       "slug": "2011-09-05-party",
@@ -912,19 +1055,24 @@
       "year": "2011",
       "type": "video",
       "source": "kayayalc.in",
-      "url": "https://64.media.tumblr.com/tumblr_lr1uuvPIMK1qgan2b_r1_frame1.jpg",
-      "domain": "64.media.tumblr.com",
+      "url": null,
+      "domain": "",
       "tags": [
         "video"
       ],
-      "image": "https://64.media.tumblr.com/tumblr_lr1uuvPIMK1qgan2b_r1_frame1.jpg",
+      "image": "assets/archive/2011-09-05-party-poster.jpg",
+      "videoSrc": "assets/archive/2011-09-05-party.mp4",
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
-      "summary": "Party Watch:",
-      "words": 3,
+      "summary": "Party",
+      "words": 1,
       "readMinutes": 1,
       "html": "<p>Party</p>",
-      "fullHtml": "<p>Party</p>\n<p>Watch: <a href=\"https://64.media.tumblr.com/tumblr_lr1uuvPIMK1qgan2b_r1_frame1.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">https://64.media.tumblr.com/tumblr_lr1uuvPIMK1qgan2b_r1_frame1.jpg</a></p>"
+      "fullHtml": "<p>Party</p>"
     },
     {
       "slug": "2011-09-05-ayasofya",
@@ -934,19 +1082,24 @@
       "year": "2011",
       "type": "photo",
       "source": "kayayalc.in",
-      "url": "https://kayayalc.in/post/9831389411/ayasofya",
-      "domain": "kayayalc.in",
+      "url": null,
+      "domain": "",
       "tags": [
         "photo"
       ],
-      "image": "https://64.media.tumblr.com/tumblr_lr1upiUvt71qgan2bo1_1280.png",
+      "image": "assets/archive/2011-09-05-ayasofya.png",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Ayasofya",
-      "words": 2,
+      "words": 1,
       "readMinutes": 1,
       "html": "<p>Ayasofya</p>",
-      "fullHtml": "<p>Ayasofya</p>\n<p><img src=\"https://64.media.tumblr.com/tumblr_lr1upiUvt71qgan2bo1_1280.png\" alt=\"Ayasofya\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+      "fullHtml": "<p>Ayasofya</p>"
     },
     {
       "slug": "2011-09-04-the-best-launch-is-if-you-have-a-product-that-other-peop",
@@ -962,6 +1115,11 @@
         "quote"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "The best launch is if you have a product that other people like using so much that they tell other people about it. — http://www.quora.com/Whats-the-b",
@@ -978,13 +1136,18 @@
       "year": "2011",
       "type": "quote",
       "source": "kayayalc.in",
-      "url": "https://kayayalc.in/post/9766938428/innovators-are-the-first-individuals-to-adopt-an",
-      "domain": "kayayalc.in",
+      "url": null,
+      "domain": "",
       "tags": [
         "diffusion of innovations",
         "quote"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Innovators are the first individuals to adopt an innovation. Innovators are willing to take risks, youngest in age, have the highest social class, hav",
@@ -1001,12 +1164,17 @@
       "year": "2011",
       "type": "quote",
       "source": "kayayalc.in",
-      "url": "https://kayayalc.in/post/9765912604/its-only-when-our-lifestyle-is-in-alignment-with",
-      "domain": "kayayalc.in",
+      "url": null,
+      "domain": "",
       "tags": [
         "quote"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "It’s only when our lifestyle is in alignment with our values that we’re truly happy. When we don’t live by our values, the stresses we run into become",
@@ -1029,13 +1197,18 @@
         "video"
       ],
       "image": null,
-      "embedUrl": "https://player.vimeo.com/video/26774102",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
+      "embedUrl": null,
       "embedProvider": "vimeo",
-      "summary": "Watch: https://vimeo.com/26774102",
-      "words": 2,
+      "summary": "Saved video (vimeo.com)",
+      "words": 3,
       "readMinutes": 1,
-      "html": "<p>Watch: <a href=\"https://vimeo.com/26774102\" target=\"_blank\" rel=\"noopener noreferrer\">https://vimeo.com/26774102</a></p>",
-      "fullHtml": "<p>Watch: <a href=\"https://vimeo.com/26774102\" target=\"_blank\" rel=\"noopener noreferrer\">https://vimeo.com/26774102</a></p>"
+      "html": "<p>Saved video (vimeo.com)</p>",
+      "fullHtml": "<p>Saved video (vimeo.com)</p>"
     },
     {
       "slug": "2011-04-18-photo-2011-04-18",
@@ -1050,14 +1223,19 @@
       "tags": [
         "photo"
       ],
-      "image": "https://64.media.tumblr.com/tumblr_ljli26qk571qzre7ko1_640.jpg",
+      "image": "assets/archive/2011-04-18-photo-2011-04-18.jpg",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
-      "summary": "",
+      "summary": "Photo · 2011-04-18",
       "words": 3,
       "readMinutes": 1,
-      "html": "<p><img src=\"https://64.media.tumblr.com/tumblr_ljli26qk571qzre7ko1_640.jpg\" alt=\"Photo · 2011-04-18\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>",
-      "fullHtml": "<p><img src=\"https://64.media.tumblr.com/tumblr_ljli26qk571qzre7ko1_640.jpg\" alt=\"Photo · 2011-04-18\" loading=\"lazy\" style=\"max-width:100%;border-radius:8px;margin-top:8px;\"></p>"
+      "html": "<p>Photo · 2011-04-18</p>",
+      "fullHtml": "<p>Photo · 2011-04-18</p>"
     },
     {
       "slug": "2011-03-22-prince-of-persia-on-ipad-and-iphone-this-game-never-gets",
@@ -1073,13 +1251,18 @@
         "archive"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
-      "summary": "http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&offerid=146261.373984189&type=2&subid=0 Link: http://click.linksynergy.com/fs-bin/click?id=Iy",
-      "words": 3,
+      "summary": "http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&offerid=146261.373984189&type=2&subid=0 http://click.linksynergy.com/fs-bin/click?id=IymC98Wr",
+      "words": 2,
       "readMinutes": 1,
-      "html": "<p>http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;offerid=146261.373984189&amp;type=2&amp;subid=0</p>\n<p>Link: <a href=\"http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;amp;offerid=146261.373984189&amp;amp;type=2&amp;amp;subid=0\" target=\"_blank\" rel=\"noopener noreferrer\">http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;offerid=146261.373984189&amp;type=2&amp;subid=0</a></p>",
-      "fullHtml": "<p>http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;offerid=146261.373984189&amp;type=2&amp;subid=0</p>\n<p>Link: <a href=\"http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;amp;offerid=146261.373984189&amp;amp;type=2&amp;amp;subid=0\" target=\"_blank\" rel=\"noopener noreferrer\">http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;offerid=146261.373984189&amp;type=2&amp;subid=0</a></p>"
+      "html": "<p>http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;offerid=146261.373984189&amp;type=2&amp;subid=0</p>\n<p><a href=\"http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;amp;offerid=146261.373984189&amp;amp;type=2&amp;amp;subid=0\" target=\"_blank\" rel=\"noopener noreferrer\">http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;offerid=146261.373984189&amp;type=2&amp;subid=0</a></p>",
+      "fullHtml": "<p>http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;offerid=146261.373984189&amp;type=2&amp;subid=0</p>\n<p><a href=\"http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;amp;offerid=146261.373984189&amp;amp;type=2&amp;amp;subid=0\" target=\"_blank\" rel=\"noopener noreferrer\">http://click.linksynergy.com/fs-bin/click?id=IymC98Wreeo&amp;offerid=146261.373984189&amp;type=2&amp;subid=0</a></p>"
     },
     {
       "slug": "2011-03-15-last-minutes-with-oden-from-phos-pictures-on-vimeo",
@@ -1095,13 +1278,18 @@
         "video"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": "https://player.vimeo.com/video/8191217",
       "embedProvider": "vimeo",
-      "summary": "Last Minutes with ODEN from phos pictures on Vimeo. (via Vimeo Festival + Awards - Oct 8+9 New York City) Watch: https://vimeo.com/8191217",
-      "words": 22,
+      "summary": "Last Minutes with ODEN from phos pictures on Vimeo. (via Vimeo Festival + Awards - Oct 8+9 New York City)",
+      "words": 20,
       "readMinutes": 1,
       "html": "<p><a href=\"http://vimeo.com/8191217\" target=\"_blank\" rel=\"noopener noreferrer\">Last Minutes with ODEN</a> from <a href=\"http://vimeo.com/user814889\" target=\"_blank\" rel=\"noopener noreferrer\">phos pictures</a> on <a href=\"http://vimeo.com\" target=\"_blank\" rel=\"noopener noreferrer\">Vimeo</a>.</p>\n<p>(via <a href=\"http://vimeo.com/awards/about\" target=\"_blank\" rel=\"noopener noreferrer\">Vimeo Festival + Awards - Oct 8+9 New York City</a>)</p>",
-      "fullHtml": "<p><a href=\"http://vimeo.com/8191217\" target=\"_blank\" rel=\"noopener noreferrer\">Last Minutes with ODEN</a> from <a href=\"http://vimeo.com/user814889\" target=\"_blank\" rel=\"noopener noreferrer\">phos pictures</a> on <a href=\"http://vimeo.com\" target=\"_blank\" rel=\"noopener noreferrer\">Vimeo</a>.</p>\n<p>(via <a href=\"http://vimeo.com/awards/about\" target=\"_blank\" rel=\"noopener noreferrer\">Vimeo Festival + Awards - Oct 8+9 New York City</a>)</p>\n<p>Watch: <a href=\"https://vimeo.com/8191217\" target=\"_blank\" rel=\"noopener noreferrer\">https://vimeo.com/8191217</a></p>"
+      "fullHtml": "<p><a href=\"http://vimeo.com/8191217\" target=\"_blank\" rel=\"noopener noreferrer\">Last Minutes with ODEN</a> from <a href=\"http://vimeo.com/user814889\" target=\"_blank\" rel=\"noopener noreferrer\">phos pictures</a> on <a href=\"http://vimeo.com\" target=\"_blank\" rel=\"noopener noreferrer\">Vimeo</a>.</p>\n<p>(via <a href=\"http://vimeo.com/awards/about\" target=\"_blank\" rel=\"noopener noreferrer\">Vimeo Festival + Awards - Oct 8+9 New York City</a>)</p>"
     },
     {
       "slug": "2011-03-07-saved-video-youtube-com",
@@ -1117,13 +1305,18 @@
         "video"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": "y_7howQzatw",
+      "posterUrl": "https://i.ytimg.com/vi/y_7howQzatw/hqdefault.jpg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/y_7howQzatw",
       "embedProvider": "youtube",
-      "summary": "http:// Watch: https://www.youtube.com/watch?v=y_7howQzatw",
-      "words": 3,
+      "summary": "http://",
+      "words": 1,
       "readMinutes": 1,
       "html": "<p><a href=\"#http://\">http://</a></p>",
-      "fullHtml": "<p><a href=\"#http://\">http://</a></p>\n<p>Watch: <a href=\"https://www.youtube.com/watch?v=y_7howQzatw\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=y_7howQzatw</a></p>"
+      "fullHtml": "<p><a href=\"#http://\">http://</a></p>"
     },
     {
       "slug": "2011-03-04-carl-sagan-s-baloney-detection-kit-part-2",
@@ -1133,13 +1326,18 @@
       "year": "2011",
       "type": "note",
       "source": "kayayalc.in",
-      "url": "https://kayayalc.in/post/3644982827/carl-sagans-baloney-detection-kit-part2",
-      "domain": "kayayalc.in",
+      "url": null,
+      "domain": "",
       "tags": [
         "carl sagan",
         "note"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Common fallacies of logic and rhetoric - Ad hominem - attacking the arguer and not the argument. - Argument from \"authority\". - Argument from adverse",
@@ -1156,13 +1354,18 @@
       "year": "2011",
       "type": "note",
       "source": "kayayalc.in",
-      "url": "https://kayayalc.in/post/3634601840/carl-sagans-baloney-detection-kit-part1",
-      "domain": "kayayalc.in",
+      "url": null,
+      "domain": "",
       "tags": [
         "carl sagan",
         "note"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Baloney Detection Kit Warning signs that suggest deception. Based on the book by Carl Sagan, The Demon Haunted World. The following are suggested as t",
@@ -1185,6 +1388,11 @@
         "quote"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Great minds discuss ideas; Average minds discuss events; Small minds discuss people. — Eleanor Roosevelt (via david)",
@@ -1201,12 +1409,17 @@
       "year": "2011",
       "type": "quote",
       "source": "kayayalc.in",
-      "url": "https://kayayalc.in/post/3401130382/if-you-cannot-measure-it-you-cannot-improve-it",
-      "domain": "kayayalc.in",
+      "url": null,
+      "domain": "",
       "tags": [
         "quote"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "If you cannot measure it, you cannot improve it.",
@@ -1229,13 +1442,18 @@
         "video"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": "https://embed.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work",
       "embedProvider": "ted",
-      "summary": "Watch: https://www.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work",
-      "words": 2,
+      "summary": "Nigel Marsh: How to make work-life balance work (TEDxSydney)",
+      "words": 9,
       "readMinutes": 1,
-      "html": "<p>Watch: <a href=\"https://www.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work</a></p>",
-      "fullHtml": "<p>Watch: <a href=\"https://www.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work</a></p>"
+      "html": "<p>Nigel Marsh: How to make work-life balance work (TEDxSydney)</p>",
+      "fullHtml": "<p>Nigel Marsh: How to make work-life balance work (TEDxSydney)</p>"
     },
     {
       "slug": "2011-02-10-saved-video-youtube-com",
@@ -1251,13 +1469,18 @@
         "video"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": "DJfP-ru9nsU",
+      "posterUrl": "https://i.ytimg.com/vi/DJfP-ru9nsU/hqdefault.jpg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/DJfP-ru9nsU",
       "embedProvider": "youtube",
-      "summary": "Watch: https://www.youtube.com/watch?v=DJfP-ru9nsU",
-      "words": 2,
+      "summary": "Saved video (youtube.com)",
+      "words": 3,
       "readMinutes": 1,
-      "html": "<p>Watch: <a href=\"https://www.youtube.com/watch?v=DJfP-ru9nsU\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=DJfP-ru9nsU</a></p>",
-      "fullHtml": "<p>Watch: <a href=\"https://www.youtube.com/watch?v=DJfP-ru9nsU\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=DJfP-ru9nsU</a></p>"
+      "html": "<p>Saved video (youtube.com)</p>",
+      "fullHtml": "<p>Saved video (youtube.com)</p>"
     },
     {
       "slug": "2011-02-09-success-is-all-about-safety-and-a-sincere-wish-in-improv",
@@ -1267,12 +1490,17 @@
       "year": "2011",
       "type": "quote",
       "source": "kayayalc.in",
-      "url": "https://kayayalc.in/post/3191433115/success-is-all-about-safety-and-a-sincere-wish-in",
-      "domain": "kayayalc.in",
+      "url": null,
+      "domain": "",
       "tags": [
         "quote"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
       "embedUrl": null,
       "embedProvider": null,
       "summary": "Success is all about safety and a sincere wish in improving outcomes and how we work together",
@@ -1295,13 +1523,18 @@
         "video"
       ],
       "image": null,
-      "embedUrl": "https://www.youtube-nocookie.com/embed/R55e-uHQna0",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
+      "embedUrl": null,
       "embedProvider": "youtube",
       "summary": "-DO NOT READ BEFORE YOU WATCH- Fact #1: I bet a 100 of your preferred currency that, that kid hasn't seen the episodes. Fact #2: You can either watch",
-      "words": 81,
+      "words": 79,
       "readMinutes": 1,
       "html": "<p>-DO NOT READ BEFORE YOU WATCH-</p>\n<p>Fact #1: I bet a 100 of your preferred currency that, that kid hasn&#39;t seen the episodes.</p>\n<p>Fact #2: You can either watch the story as seeing a cute kid doing funny things, or, you can let the story take you back to a time when you tried to move the furniture around with your jedi powers.</p>\n<p>Fact #3: Women are likely to be the first the first one and men the second.</p>",
-      "fullHtml": "<p>-DO NOT READ BEFORE YOU WATCH-</p>\n<p>Fact #1: I bet a 100 of your preferred currency that, that kid hasn&#39;t seen the episodes.</p>\n<p>Fact #2: You can either watch the story as seeing a cute kid doing funny things, or, you can let the story take you back to a time when you tried to move the furniture around with your jedi powers.</p>\n<p>Fact #3: Women are likely to be the first the first one and men the second.</p>\n<p>Watch: <a href=\"https://www.youtube.com/watch?v=R55e-uHQna0\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=R55e-uHQna0</a></p>"
+      "fullHtml": "<p>-DO NOT READ BEFORE YOU WATCH-</p>\n<p>Fact #1: I bet a 100 of your preferred currency that, that kid hasn&#39;t seen the episodes.</p>\n<p>Fact #2: You can either watch the story as seeing a cute kid doing funny things, or, you can let the story take you back to a time when you tried to move the furniture around with your jedi powers.</p>\n<p>Fact #3: Women are likely to be the first the first one and men the second.</p>"
     },
     {
       "slug": "2011-02-03-a-must-watch",
@@ -1317,13 +1550,18 @@
         "video"
       ],
       "image": null,
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": "Ej_bT4PJFrg",
+      "posterUrl": "https://i.ytimg.com/vi/Ej_bT4PJFrg/hqdefault.jpg",
       "embedUrl": "https://www.youtube-nocookie.com/embed/Ej_bT4PJFrg",
       "embedProvider": "youtube",
-      "summary": "A must watch. Watch: https://www.youtube.com/watch?v=Ej_bT4PJFrg",
-      "words": 5,
+      "summary": "A must watch.",
+      "words": 3,
       "readMinutes": 1,
       "html": "<p>A must watch.</p>",
-      "fullHtml": "<p>A must watch.</p>\n<p>Watch: <a href=\"https://www.youtube.com/watch?v=Ej_bT4PJFrg\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=Ej_bT4PJFrg</a></p>"
+      "fullHtml": "<p>A must watch.</p>"
     },
     {
       "slug": "2011-02-01-dan-ariely-see-behavioural-economics-negotiating-at-kapa",
@@ -1333,19 +1571,24 @@
       "year": "2011",
       "type": "video",
       "source": "kayayalc.in",
-      "url": "https://vimeo.com/19131740",
-      "domain": "vimeo.com",
+      "url": null,
+      "domain": "",
       "tags": [
         "video"
       ],
       "image": null,
-      "embedUrl": "https://player.vimeo.com/video/19131740",
+      "videoSrc": null,
+      "audioSrc": null,
+      "playSlug": null,
+      "youtubeId": null,
+      "posterUrl": null,
+      "embedUrl": null,
       "embedProvider": "vimeo",
-      "summary": "Dan Ariely (SEE: behavioural economics) negotiating at Kapali Carsi! Watch: https://vimeo.com/19131740",
-      "words": 11,
+      "summary": "Dan Ariely (SEE: behavioural economics) negotiating at Kapali Carsi!",
+      "words": 9,
       "readMinutes": 1,
       "html": "<p>Dan Ariely (SEE: <a href=\"http://www.google.com.au/search?client=safari&amp;amp;rls=en&amp;amp;q=behavioural+economics&amp;amp;ie=UTF-8&amp;amp;oe=UTF-8&amp;amp;redir_esc=&amp;amp;ei=exlJTf7qD4qWvAPO6dnVDw\" target=\"_blank\" rel=\"noopener noreferrer\">behavioural economics</a>) negotiating at Kapali Carsi!</p>",
-      "fullHtml": "<p>Dan Ariely (SEE: <a href=\"http://www.google.com.au/search?client=safari&amp;amp;rls=en&amp;amp;q=behavioural+economics&amp;amp;ie=UTF-8&amp;amp;oe=UTF-8&amp;amp;redir_esc=&amp;amp;ei=exlJTf7qD4qWvAPO6dnVDw\" target=\"_blank\" rel=\"noopener noreferrer\">behavioural economics</a>) negotiating at Kapali Carsi!</p>\n<p>Watch: <a href=\"https://vimeo.com/19131740\" target=\"_blank\" rel=\"noopener noreferrer\">https://vimeo.com/19131740</a></p>"
+      "fullHtml": "<p>Dan Ariely (SEE: <a href=\"http://www.google.com.au/search?client=safari&amp;amp;rls=en&amp;amp;q=behavioural+economics&amp;amp;ie=UTF-8&amp;amp;oe=UTF-8&amp;amp;redir_esc=&amp;amp;ei=exlJTf7qD4qWvAPO6dnVDw\" target=\"_blank\" rel=\"noopener noreferrer\">behavioural economics</a>) negotiating at Kapali Carsi!</p>"
     }
   ]
 }

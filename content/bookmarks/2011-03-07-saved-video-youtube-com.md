@@ -4,10 +4,9 @@ date: 2011-03-07
 type: video
 source: kayayalc.in
 url: https://www.youtube.com/watch?v=y_7howQzatw
+legacyPaths: ["/post/3695304151", "/post/3695304151/http"]
 tags: ["video"]
-summary: "http:// Watch: https://www.youtube.com/watch?v=y_7howQzatw"
+summary: "http://"
 ---
 
 [http://](#http://)
-
-Watch: [https://www.youtube.com/watch?v=y_7howQzatw](https://www.youtube.com/watch?v=y_7howQzatw)

@@ -3,7 +3,7 @@ title: "Demings 14 Points for managing the improvement of quality, productivity 
 date: 2012-01-11
 type: note
 source: kayayalc.in
-url: https://kayayalc.in/post/15672295166/demings-14-points-for-managing-the-improvement-of
+legacyPaths: ["/post/15672295166", "/post/15672295166/demings-14-points-for-managing-the-improvement-of"]
 tags: ["deming", "tqm", "product management", "note"]
 summary: "- Create constancy of purpose for improving products and services. - Adopt the new philosophy. - Cease dependence on inspection to achieve quality. -"
 ---

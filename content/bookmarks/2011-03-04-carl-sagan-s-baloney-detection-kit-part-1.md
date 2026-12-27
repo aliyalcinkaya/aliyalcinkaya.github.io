@@ -3,7 +3,7 @@ title: "Carl Sagan's Baloney Detection Kit Part.1"
 date: 2011-03-04
 type: note
 source: kayayalc.in
-url: https://kayayalc.in/post/3634601840/carl-sagans-baloney-detection-kit-part1
+legacyPaths: ["/post/3634601840", "/post/3634601840/carl-sagans-baloney-detection-kit-part1"]
 tags: ["carl sagan", "note"]
 summary: "Baloney Detection Kit Warning signs that suggest deception. Based on the book by Carl Sagan, The Demon Haunted World. The following are suggested as t"
 ---

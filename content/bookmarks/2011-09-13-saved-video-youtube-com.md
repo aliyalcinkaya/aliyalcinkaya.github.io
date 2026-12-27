@@ -4,8 +4,9 @@ date: 2011-09-13
 type: video
 source: kayayalc.in
 url: https://www.youtube.com/watch?v=JOl4vwhwkW8
+legacyPaths: ["/post/10147223715"]
 tags: ["video"]
-summary: "Watch: https://www.youtube.com/watch?v=JOl4vwhwkW8"
+summary: "Saved video (youtube.com)"
 ---
 
-Watch: [https://www.youtube.com/watch?v=JOl4vwhwkW8](https://www.youtube.com/watch?v=JOl4vwhwkW8)
+Saved video (youtube.com)

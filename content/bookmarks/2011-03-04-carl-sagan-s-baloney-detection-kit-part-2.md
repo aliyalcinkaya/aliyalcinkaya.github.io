@@ -3,7 +3,7 @@ title: "Carl Sagan's Baloney Detection Kit Part.2"
 date: 2011-03-04
 type: note
 source: kayayalc.in
-url: https://kayayalc.in/post/3644982827/carl-sagans-baloney-detection-kit-part2
+legacyPaths: ["/post/3644982827", "/post/3644982827/carl-sagans-baloney-detection-kit-part2"]
 tags: ["carl sagan", "note"]
 summary: "Common fallacies of logic and rhetoric - Ad hominem - attacking the arguer and not the argument. - Argument from \"authority\". - Argument from adverse"
 ---

@@ -3,7 +3,7 @@ title: "It’s only when our lifestyle is in alignment with our values that we�
 date: 2011-09-03
 type: quote
 source: kayayalc.in
-url: https://kayayalc.in/post/9765912604/its-only-when-our-lifestyle-is-in-alignment-with
+legacyPaths: ["/post/9765912604", "/post/9765912604/its-only-when-our-lifestyle-is-in-alignment-with"]
 tags: ["quote"]
 summary: "It’s only when our lifestyle is in alignment with our values that we’re truly happy. When we don’t live by our values, the stresses we run into become"
 ---

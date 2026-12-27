@@ -6,13 +6,17 @@
   <base href="/">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='5' fill='%23171614'/><text x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f5ef' font-family='sans-serif' font-weight='700' font-size='14'>YK</text></svg>">
   <title>Saved video (vimeo.com) · Ali Yalcin Kaya</title>
-  <meta name="description" content="Watch: https://vimeo.com/26774102">
-  <link rel="canonical" href="https://aliyalcinkaya.com/post/2011-09-02-saved-video-vimeo-com">
+  <meta name="description" content="Saved video (vimeo.com)">
+  <link rel="canonical" href="https://kayayalc.in/post/2011-09-02-saved-video-vimeo-com">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Saved video (vimeo.com) · Ali Yalcin Kaya">
-  <meta property="og:description" content="Watch: https://vimeo.com/26774102">
-  <meta property="og:url" content="https://aliyalcinkaya.com/post/2011-09-02-saved-video-vimeo-com">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:description" content="Saved video (vimeo.com)">
+  <meta property="og:url" content="https://kayayalc.in/post/2011-09-02-saved-video-vimeo-com">
+  <meta property="og:image" content="https://kayayalc.in/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://kayayalc.in/assets/og-card.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -36,10 +40,10 @@
     "@graph": [
       {
         "@type": "Person",
-        "@id": "https://aliyalcinkaya.com/#person",
+        "@id": "https://kayayalc.in/#person",
         "name": "Ali Yalcin Kaya",
-        "alternateName": "Yalcin Kaya",
-        "url": "https://aliyalcinkaya.com/",
+        "alternateName": ["Yalcin Kaya", "Ali Yalcin Kaya"],
+        "url": "https://kayayalc.in/",
         "jobTitle": "Founder & CEO",
         "worksFor": [
           {
@@ -54,6 +58,7 @@
           }
         ],
         "sameAs": [
+          "https://aliyalcinkaya.com/",
           "https://www.linkedin.com/in/aliyalcinkaya/",
           "https://github.com/aliyalcinkaya",
           "https://x.com/AliYalcinKaya",
@@ -67,8 +72,8 @@
       {
         "@type": "WebSite",
         "name": "Ali Yalcin Kaya",
-        "url": "https://aliyalcinkaya.com/",
-        "author": { "@id": "https://aliyalcinkaya.com/#person" }
+        "url": "https://kayayalc.in/",
+        "author": { "@id": "https://kayayalc.in/#person" }
       }
     ]
   }
@@ -110,7 +115,9 @@
           </div>
           <span class="badge">Sydney</span>
         </header>
-        <div class="card-body" id="about-body"></div>
+        <div class="card-body" id="about-body">
+          <p class="about-headline">Founder building marketing data infrastructure, local-first macOS apps, e-commerce brands, and electronic music.</p>
+        </div>
       </article>
 
       <!-- 02 / HARDWARE MUSIC DECK -->
@@ -251,15 +258,24 @@
             </div>
             <p id="velocity-sub" class="card-sub">26-week cadence · trailing pace vs prior 91 days</p>
           </div>
-          <span id="velocity-wow-pill" class="badge">--% WoW</span>
         </header>
         <div class="card-body" id="velocity-body"></div>
       </article>
     </section>
 
-    <!-- ==================== UNIFIED FEED (TABLE VIEW) ==================== -->
+    <!-- ==================== UNIFIED FEED (CARDS MASONRY + TABLE VIEW) ==================== -->
     <section id="view-feed" class="stack-view" aria-label="Feed" hidden>
       <div class="feed-controls-line">
+        <div class="feed-view-toggle" role="group" aria-label="Feed layout">
+          <button id="feed-view-cards" class="feed-view-btn" type="button" data-feed-view="cards" aria-pressed="true" title="Cards view">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+            <span>Cards</span>
+          </button>
+          <button id="feed-view-table" class="feed-view-btn" type="button" data-feed-view="table" aria-pressed="false" title="Table view">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            <span>Table</span>
+          </button>
+        </div>
         <div class="feed-dropdown" id="feed-type-dropdown">
           <button id="feed-type-trigger" class="feed-select-btn" type="button" aria-haspopup="listbox" aria-expanded="false">
             <span class="feed-select-label">All Content Types</span>
@@ -274,11 +290,13 @@
           </button>
           <ul id="feed-source-menu" class="feed-dropdown-menu" role="listbox" aria-label="Filter by source" hidden></ul>
         </div>
-        <input id="feed-search" class="search-input feed-search" type="search" placeholder="Search feed, music, experiments, tags…" aria-label="Search feed">
+        <input id="feed-search" class="search-input feed-search" type="search" placeholder="Search feed…" aria-label="Search feed">
         <span id="feed-count-pill" class="feed-count mono">0 items</span>
       </div>
 
-      <article class="card">
+      <div id="feed-cards" class="feed-masonry" aria-label="Feed cards"></div>
+
+      <article id="feed-table-card" class="card" hidden>
         <div class="exp-table-wrap">
           <table class="exp-table" aria-label="Unified chronological feed">
             <thead>
@@ -302,7 +320,7 @@
         <a class="btn" href="/feed" data-nav="feed">← Back to Feed</a>
         <a id="post-detail-source-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer" hidden>Open original ↗</a>
       </div>
-      <article id="post-detail-article" class="card post-detail-card"></article>
+      <article id="post-detail-article" class="card post-detail-card"><header class="post-detail-head"><h1 class="post-detail-title">Saved video (vimeo.com)</h1></header><div class="post-detail-body"><div class="bm-prose"><p>Saved video (vimeo.com)</p></div></div></article>
       <nav id="post-detail-pager" class="post-detail-pager" aria-label="Adjacent items"></nav>
     </section>
   </main>
@@ -311,8 +329,6 @@
     <div class="footer-inner">
       <div class="footer-meta">
         <span>© 2026 ALI YALCIN KAYA</span>
-        <span id="footer-sync"></span>
-        <span>VISUALS BY <a href="https://spite.github.io/codevember-2026/" target="_blank" rel="noopener noreferrer">JAUME SANCHEZ ELIAS</a></span>
       </div>
       <div class="theme-switcher" role="group" aria-label="Color theme">
         <button class="theme-icon-btn" type="button" data-theme-val="system" aria-label="System theme" title="System theme">
@@ -332,8 +348,11 @@
   <div id="sandbox-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
     <div class="modal-window">
       <header class="modal-bar">
-        <span id="modal-title" class="card-title" style="font-size:14px;">Visual Stage</span>
-        <div style="display:flex;gap:8px;align-items:center;">
+        <div style="display:flex;gap:10px;align-items:center;min-width:0;">
+          <button id="modal-back-home" class="btn" type="button" title="Back to website">← YK</button>
+          <span id="modal-title" class="card-title" style="font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">Visual Stage</span>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex:none;">
           <a id="modal-open-tab" class="btn" href="#" target="_blank" rel="noopener noreferrer">Open tab ↗</a>
           <button id="modal-close" class="btn btn-primary" type="button">Close</button>
         </div>

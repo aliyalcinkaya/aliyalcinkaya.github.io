@@ -1,0 +1,7 @@
+{
+  "chat": {
+    "provider": "libredesk",
+    "baseUrl": "https://support.vendodata.com",
+    "inboxId": "d5fe97ed-c1f0-442c-887c-9a174aee078b"
+  }
+}

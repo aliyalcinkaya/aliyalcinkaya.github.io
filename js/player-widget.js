@@ -66,6 +66,7 @@ export function initPlayerWidget({ openModal }) {
   const tracks = [...publishedTracks];
 
   let current = 0;
+  let activeClip = null;
   let localUrl;
   let visualEnabled = false;
   let activeSketch;
@@ -73,9 +74,14 @@ export function initPlayerWidget({ openModal }) {
   let pendingPlayTrigger = "deck";
   let lastLoggedTrackKey = null;
   let lastPausedAt = 0;
+  let lastBroadcastKey = "";
 
   audio.volume = 1;
   audio.muted = false;
+
+  function getCurrentMedia() {
+    return activeClip || tracks[current] || null;
+  }
 
   function currentSketch() {
     const src = audio.getAttribute("src");
@@ -138,11 +144,12 @@ export function initPlayerWidget({ openModal }) {
 
   function updateUI() {
     const playing = !audio.paused && !audio.ended;
+    const media = getCurrentMedia();
     playSvg.innerHTML = playing ? PAUSE_SVG : PLAY_SVG;
     playBtn.setAttribute("aria-label", playing ? "Pause" : "Play");
-    stagePlayOverlay.classList.toggle("is-playing", playing);
-    prevBtn.disabled = current === 0;
-    nextBtn.disabled = current === tracks.length - 1;
+    stagePlayOverlay.classList.toggle("is-playing", playing && !activeClip);
+    prevBtn.disabled = !activeClip && current === 0;
+    nextBtn.disabled = !activeClip && current === tracks.length - 1;
 
     if (playing) {
       statePill.className = "deck-status-badge is-playing";
@@ -156,12 +163,12 @@ export function initPlayerWidget({ openModal }) {
       miniPill.hidden = false;
       miniPill.classList.toggle("paused", !playing);
       miniIcon.textContent = playing ? "❚❚" : "▶";
-      miniLabel.textContent = tracks[current]?.title ?? "";
+      miniLabel.textContent = media?.title ?? "";
     }
 
     const rows = queueEl.querySelectorAll(".queue-row");
     rows.forEach((row, idx) => {
-      const isCurrent = idx === current;
+      const isCurrent = !activeClip && idx === current;
       row.setAttribute("aria-current", isCurrent ? "true" : "false");
       const meta = row.querySelector(".queue-row-state");
       if (meta) {
@@ -171,44 +178,47 @@ export function initPlayerWidget({ openModal }) {
 
     updateTimeline();
     updateVolumeUi();
-    window.dispatchEvent(
-      new CustomEvent("site-audio-state", {
-        detail: { trackId: tracks[current]?.id || null, playing },
-      })
-    );
+    const broadcastKey = `${media?.id || ""}|${playing ? 1 : 0}|${activeClip ? 1 : 0}`;
+    if (broadcastKey !== lastBroadcastKey) {
+      lastBroadcastKey = broadcastKey;
+      window.dispatchEvent(
+        new CustomEvent("site-audio-state", {
+          detail: { trackId: media?.id || null, playing, isClip: Boolean(activeClip) },
+        })
+      );
+    }
   }
 
   async function startPlayback() {
     hasInteracted = true;
     statusEl.textContent = "";
     try {
+      const media = getCurrentMedia();
       // Recover cleanly if initial preload errored or source was reset
-      if (audio.error || audio.readyState === 0) {
-        const track = tracks[current];
-        if (track) {
-          audio.src = localUrl || track.src;
+      if (audio.error || audio.readyState === 0 || !audio.getAttribute("src")) {
+        if (media) {
+          audio.src = activeClip ? activeClip.src : localUrl || media.src;
           audio.load();
         }
       }
       if (audio.muted) audio.muted = false;
       if (audio.volume === 0) audio.volume = 0.85;
       await audio.play();
-      const activeTrack = tracks[current];
-      const trackKey = activeTrack?.id || activeTrack?.title || String(current);
+      const trackKey = media?.id || media?.title || String(current);
       const isFreshPlay =
         trackKey !== lastLoggedTrackKey ||
         audio.currentTime < 2 ||
         (lastPausedAt > 0 && Date.now() - lastPausedAt > 30000);
-      if (activeTrack && isFreshPlay) {
+      if (media && isFreshPlay) {
         lastLoggedTrackKey = trackKey;
         lastPausedAt = 0;
         trackAudioPlay({
-          trackId: activeTrack.id || "local",
-          trackTitle: activeTrack.title,
+          trackId: media.id || "local",
+          trackTitle: media.title,
           trigger: pendingPlayTrigger,
         });
       }
-      if (!visualEnabled && !reducedMotion.matches) {
+      if (!activeClip && !visualEnabled && !reducedMotion.matches) {
         visualEnabled = true;
         syncVisualStage();
       }
@@ -249,7 +259,7 @@ export function initPlayerWidget({ openModal }) {
     btn.append(left, state);
     btn.addEventListener("click", () => {
       pendingPlayTrigger = "deck_queue";
-      if (idx === current) togglePlayback("deck_queue");
+      if (!activeClip && idx === current) togglePlayback("deck_queue");
       else selectTrack(idx, true);
     });
     queueEl.append(btn);
@@ -258,7 +268,9 @@ export function initPlayerWidget({ openModal }) {
   function selectTrack(index, shouldPlay) {
     const track = tracks[index];
     if (!track) return;
-    if (index === current && audio.getAttribute("src") && !audio.error) {
+    const wasClip = Boolean(activeClip);
+    activeClip = null;
+    if (!wasClip && index === current && audio.getAttribute("src") && !audio.error) {
       if (shouldPlay) startPlayback();
       return;
     }
@@ -279,6 +291,36 @@ export function initPlayerWidget({ openModal }) {
     if (shouldPlay) startPlayback();
   }
 
+  function toggleAudioClip({ id, title, src, subtitle = "Audio Narration · Ali Yalcin Kaya", trigger = "feed" }) {
+    if (!id || !src) return;
+    hasInteracted = true;
+    if (activeClip && activeClip.id === id) {
+      togglePlayback(trigger);
+      return;
+    }
+    activeClip = { id, title, src, subtitle };
+    pendingPlayTrigger = trigger;
+    if (visualEnabled) {
+      visualEnabled = false;
+      syncVisualStage();
+    }
+    audio.src = src;
+    audio.load();
+    titleEl.textContent = title;
+    subEl.textContent = subtitle;
+    statusEl.textContent = "";
+    updateUI();
+    startPlayback();
+  }
+
+  function pause() {
+    if (!audio.paused) {
+      audio.pause();
+      lastPausedAt = Date.now();
+      updateUI();
+    }
+  }
+
   tracks.forEach(renderQueueRow);
 
   fileInput.addEventListener("change", () => {
@@ -293,19 +335,28 @@ export function initPlayerWidget({ openModal }) {
 
   playBtn.addEventListener("click", () => togglePlayback("deck"));
   miniPill.addEventListener("click", () => togglePlayback("mini_player"));
-  stagePlayOverlay.addEventListener("click", () => togglePlayback("stage"));
+  stagePlayOverlay.addEventListener("click", () => {
+    if (activeClip) {
+      pendingPlayTrigger = "stage";
+      selectTrack(current, true);
+    } else {
+      togglePlayback("stage");
+    }
+  });
 
   prevBtn.addEventListener("click", () => {
     pendingPlayTrigger = "deck_prev";
-    selectTrack(current - 1, !audio.paused);
+    if (activeClip) selectTrack(current, !audio.paused);
+    else selectTrack(current - 1, !audio.paused);
   });
   nextBtn.addEventListener("click", () => {
     pendingPlayTrigger = "deck_next";
-    selectTrack(current + 1, !audio.paused);
+    if (activeClip) selectTrack(current, !audio.paused);
+    else selectTrack(current + 1, !audio.paused);
   });
   audio.addEventListener("ended", () => {
     lastLoggedTrackKey = null;
-    if (current + 1 < tracks.length) {
+    if (!activeClip && current + 1 < tracks.length) {
       pendingPlayTrigger = "autoplay_next";
       selectTrack(current + 1, true);
     } else updateUI();
@@ -371,22 +422,26 @@ export function initPlayerWidget({ openModal }) {
   return {
     tracks,
     getState() {
+      const media = getCurrentMedia();
       return {
-        trackId: tracks[current]?.id || null,
+        trackId: media?.id || null,
         playing: !audio.paused && !audio.ended,
+        isClip: Boolean(activeClip),
       };
     },
+    pause,
+    toggleAudioClip,
     toggleTrackById(id, trigger = "feed") {
       const idx = tracks.findIndex(t => t.id === id);
       if (idx < 0) return;
       pendingPlayTrigger = trigger;
-      if (idx === current) togglePlayback(trigger);
+      if (!activeClip && idx === current) togglePlayback(trigger);
       else selectTrack(idx, true);
     },
     openTrackVisualById(id) {
       const idx = tracks.findIndex(t => t.id === id);
       pendingPlayTrigger = "post_detail";
-      if (idx >= 0 && idx !== current) selectTrack(idx, true);
+      if (idx >= 0 && (activeClip || idx !== current)) selectTrack(idx, true);
       else if (audio.paused) startPlayback();
       expandBtn.click();
     },

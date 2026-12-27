@@ -1,3 +1,14 @@
 /.data/
 /node_modules/
+/dist/
 /assets/music/music-to-video.mp4
+/experiments/choose-your-own-adventure/journey-under-the-sea/
+/experiments/choose-your-own-adventure/a-new-hope/
+/experiments/choose-your-own-adventure/tethan-battle-adventure/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
