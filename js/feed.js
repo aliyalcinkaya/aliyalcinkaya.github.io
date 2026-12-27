@@ -145,20 +145,58 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
   const presentTypes = new Set(items.map(i => i.type));
   const typeList = typeOrder.filter(t => t === "all" || presentTypes.has(t));
 
+  function itemHref(item) {
+    if (!item) return "/feed";
+    if (item.kind === "experiment" && item.demoPath) {
+      return `/play/${encodeURIComponent(item.rawSlug || item.slug)}`;
+    }
+    return `/post/${encodeURIComponent(item.slug)}`;
+  }
+
   function openItem(item) {
     if (!item) return;
     if (item.kind === "experiment" && item.demoPath) {
-      const isBook = String(item.demoPath).includes("choose-your-own-adventure");
-      openModal({
-        title: item.title,
-        url: item.demoPath,
-        slug: item.rawSlug || item.slug,
-        kind: isBook ? "book" : "experiment",
-        fullscreen: true,
-      });
+      navigate("play", item.rawSlug || item.slug);
       return;
     }
     navigate("post", item.slug);
+  }
+
+  function openPlayableBySlug(slug) {
+    const item = items.find(
+      i => i.kind === "experiment" && i.demoPath && (i.rawSlug === slug || i.slug === slug)
+    );
+    if (!item) {
+      navigate("feed", null, { replace: true });
+      return null;
+    }
+    const isBook = String(item.demoPath).includes("choose-your-own-adventure");
+    openModal({
+      title: item.title,
+      url: item.demoPath,
+      slug: item.rawSlug || item.slug,
+      kind: isBook ? "book" : "experiment",
+      fullscreen: true,
+      onClose: () => {
+        if (location.pathname.startsWith("/play/")) {
+          navigate("feed", null, { scrollTop: false });
+        }
+      },
+    });
+    return item;
+  }
+
+  function syncFeedUrl() {
+    if (!location.pathname.startsWith("/feed")) return;
+    const params = new URLSearchParams();
+    if (activeType !== "all") params.set("type", activeType);
+    if (activeSource !== "all") params.set("source", activeSource);
+    if (searchQuery.trim()) params.set("q", searchQuery.trim());
+    const qs = params.toString();
+    const target = qs ? `/feed?${qs}` : "/feed";
+    if (`${location.pathname}${location.search}` !== target) {
+      history.replaceState(null, "", target);
+    }
   }
 
   function closeDropdowns() {
@@ -240,11 +278,11 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
         const isExp = item.kind === "experiment";
         const isPlayingThis = isMusic && audioState.playing && audioState.trackId === item.trackId;
 
-        let primaryBtn = `<button class="btn" type="button" data-open-item="${esc(item.slug)}">Read</button>`;
+        let primaryBtn = `<a class="btn" href="${esc(itemHref(item))}" data-open-item="${esc(item.slug)}">Read</a>`;
         if (isMusic) {
           primaryBtn = `<button class="btn btn-primary" type="button" data-play-track="${esc(item.trackId)}" data-stop-row>${isPlayingThis ? "Pause ❚❚" : "Play ▶"}</button>`;
         } else if (isExp && item.demoPath) {
-          primaryBtn = `<button class="btn btn-primary" type="button" data-open-item="${esc(item.slug)}">Open ⤢</button>`;
+          primaryBtn = `<a class="btn btn-primary" href="${esc(itemHref(item))}" data-open-item="${esc(item.slug)}">Open ⤢</a>`;
         }
 
         const extBtn = item.url
@@ -359,14 +397,7 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
     const launchEl = detailArticle.querySelector("#detail-launch-exp");
     if (launchEl) {
       launchEl.addEventListener("click", () => {
-        const isBook = String(item.demoPath || "").includes("choose-your-own-adventure");
-        openModal({
-          title: item.title,
-          url: item.demoPath,
-          slug: item.rawSlug || item.slug,
-          kind: isBook ? "book" : "experiment",
-          fullscreen: true,
-        });
+        navigate("play", item.rawSlug || item.slug);
       });
     }
 
@@ -375,12 +406,12 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
     detailPager.innerHTML = `
       ${
         prev
-          ? `<button class="pager-btn" type="button" data-pager-slug="${esc(prev.slug)}"><span class="pager-dir">← Newer</span><span class="pager-title">${esc(prev.title)}</span></button>`
+          ? `<a class="pager-btn" href="${esc(itemHref(prev))}" data-pager-slug="${esc(prev.slug)}"><span class="pager-dir">← Newer</span><span class="pager-title">${esc(prev.title)}</span></a>`
           : `<div></div>`
       }
       ${
         next
-          ? `<button class="pager-btn next" type="button" data-pager-slug="${esc(next.slug)}"><span class="pager-dir">Older →</span><span class="pager-title">${esc(next.title)}</span></button>`
+          ? `<a class="pager-btn next" href="${esc(itemHref(next))}" data-pager-slug="${esc(next.slug)}"><span class="pager-dir">Older →</span><span class="pager-title">${esc(next.title)}</span></a>`
           : `<div></div>`
       }
     `;
@@ -412,6 +443,7 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
       if (opt.dataset.dropdown === "type") activeType = opt.dataset.value;
       else if (opt.dataset.dropdown === "source") activeSource = opt.dataset.value;
       closeDropdowns();
+      syncFeedUrl();
       renderControls();
       renderTable();
       return;
@@ -425,6 +457,7 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
 
   searchInput.addEventListener("input", () => {
     searchQuery = searchInput.value;
+    syncFeedUrl();
     renderTable();
   });
 
@@ -434,12 +467,15 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
       player?.toggleTrackById?.(playBtn.dataset.playTrack);
       return;
     }
-    if (e.target.closest("[data-stop-row]") || e.target.closest("a")) return;
-    const openBtn = e.target.closest("[data-open-item]");
-    if (openBtn) {
-      openItem(items.find(i => i.slug === openBtn.dataset.openItem));
+    if (e.target.closest("[data-stop-row]")) return;
+    const openLink = e.target.closest("[data-open-item]");
+    if (openLink) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      e.preventDefault();
+      openItem(items.find(i => i.slug === openLink.dataset.openItem));
       return;
     }
+    if (e.target.closest("a")) return;
     const row = e.target.closest("tr[data-row-slug]");
     if (row) {
       openItem(items.find(i => i.slug === row.dataset.rowSlug));
@@ -456,7 +492,11 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
 
   detailPager.addEventListener("click", e => {
     const btn = e.target.closest("[data-pager-slug]");
-    if (btn) navigate("post", btn.dataset.pagerSlug);
+    if (!btn) return;
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    e.preventDefault();
+    const target = items.find(i => i.slug === btn.dataset.pagerSlug);
+    openItem(target);
   });
 
   // Live-sync Play/Pause state in Feed table & detail page whenever audio changes
@@ -477,8 +517,21 @@ export function initFeed({ bookmarksData, experimentsData, player, openModal, na
 
   return {
     renderPostDetail,
+    openPlayableBySlug,
     filterBySource(src) {
       activeSource = src || "all";
+      renderControls();
+      renderTable();
+    },
+    applyQueryParams(params) {
+      if (!params) return;
+      const src = params.get("source");
+      const typ = params.get("type");
+      const q = params.get("q");
+      activeSource = src && sourceOrder.includes(src) ? src : "all";
+      activeType = typ && typeList.includes(typ) ? typ : "all";
+      searchQuery = q || "";
+      if (searchInput.value !== searchQuery) searchInput.value = searchQuery;
       renderControls();
       renderTable();
     },

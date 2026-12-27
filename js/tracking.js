@@ -246,16 +246,10 @@ function baseProps() {
 let lastTrackedRoute = null;
 
 export function trackPageView({ section, slug = null, title = document.title }) {
-  const routeKey = slug ? `${section}/${slug}` : section;
+  const routePath = location.pathname || "/";
+  const routeKey = `${routePath}${location.search || ""}`;
   if (routeKey === lastTrackedRoute) return;
   lastTrackedRoute = routeKey;
-
-  const routePath =
-    section === "overview"
-      ? "/"
-      : section === "feed"
-        ? "/#feed"
-        : `/#post/${slug || ""}`;
 
   emitVendo("page", "Page Viewed", {
     ...baseProps(),

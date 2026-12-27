@@ -50,7 +50,7 @@ function initModal() {
   const closeBtn = document.querySelector("#modal-close");
   let onCloseCallback = null;
 
-  function closeModal() {
+  function closeModal({ silent = false } = {}) {
     if (modal.hidden) return;
     modal.hidden = true;
     modal.classList.remove("is-fullscreen");
@@ -58,7 +58,7 @@ function initModal() {
     frame.src = "about:blank";
     const cb = onCloseCallback;
     onCloseCallback = null;
-    if (cb) cb();
+    if (!silent && cb) cb();
   }
 
   frame.addEventListener("load", () => {
@@ -88,7 +88,7 @@ function initModal() {
     });
   }
 
-  closeBtn.addEventListener("click", closeModal);
+  closeBtn.addEventListener("click", () => closeModal());
   modal.addEventListener("click", e => {
     if (e.target === modal) closeModal();
   });
@@ -96,7 +96,7 @@ function initModal() {
     if (e.key === "Escape" && !modal.hidden) closeModal();
   });
 
-  return { openModal, closeModal };
+  return { openModal, closeModal, isOpen: () => !modal.hidden };
 }
 
 function initTooltips() {
@@ -217,65 +217,120 @@ function renderPortfolio(portfolio) {
     .join("");
 }
 
+function buildRoutePath(section, slug, query = "") {
+  let path = "/";
+  if (section === "feed") path = "/feed";
+  else if (section === "post" && slug) path = `/post/${encodeURIComponent(slug)}`;
+  else if (section === "play" && slug) path = `/play/${encodeURIComponent(slug)}`;
+  return query ? `${path}?${query}` : path;
+}
+
 function createRouter({ onRoute }) {
   const views = {
     overview: document.querySelector("#view-overview"),
     feed: document.querySelector("#view-feed"),
     post: document.querySelector("#view-post-detail"),
   };
-  const navButtons = document.querySelectorAll(".nav-pill[data-nav]");
+  const navLinks = document.querySelectorAll(".nav-pill[data-nav]");
+  const canonicalEl = document.querySelector('link[rel="canonical"]');
 
-  function applyHash() {
-    const raw = (location.hash || "#overview").replace(/^#/, "");
-    const [sectionRaw, ...rest] = raw.split("/");
-    const slug = rest.join("/") || null;
-
-    let section = "overview";
-    let presetSource = null;
-    if ((sectionRaw === "post" || sectionRaw === "item") && slug) {
-      section = "post";
-    } else if (sectionRaw === "feed" || sectionRaw === "posts" || sectionRaw === "bookmarks") {
-      section = "feed";
-    } else if (sectionRaw === "experiments") {
-      section = "feed";
-      presetSource = "experiments";
-    } else if (sectionRaw === "music") {
-      section = "feed";
-      presetSource = "music";
+  function migrateLegacyHash() {
+    if (!location.hash || location.hash === "#") return;
+    const raw = location.hash.replace(/^#/, "");
+    const [head, ...rest] = raw.split("/");
+    const tail = rest.join("/") || null;
+    let target = null;
+    if (head === "overview") target = "/";
+    else if (head === "feed" || head === "posts" || head === "bookmarks") target = "/feed";
+    else if (head === "experiments") target = "/feed?source=experiments";
+    else if (head === "music") target = "/feed?source=music";
+    else if ((head === "post" || head === "item") && tail) target = `/post/${encodeURIComponent(tail)}`;
+    else if (head === "play" && tail) target = `/play/${encodeURIComponent(tail)}`;
+    if (target) {
+      history.replaceState(null, "", target);
     }
-
-    for (const [key, el] of Object.entries(views)) {
-      el.hidden = key !== section;
-    }
-
-    const activeNav = section === "post" ? "feed" : section;
-    navButtons.forEach(btn => {
-      if (btn.dataset.nav === activeNav) btn.setAttribute("aria-current", "page");
-      else btn.removeAttribute("aria-current");
-    });
-
-    if (onRoute) onRoute(section, slug, presetSource);
-    window.scrollTo({ top: 0, behavior: "instant" });
   }
 
-  function navigate(section, slug) {
-    const targetHash = slug ? `#${section}/${slug}` : `#${section}`;
-    if (location.hash !== targetHash) {
-      location.hash = targetHash;
-    } else {
-      applyHash();
+  function parseLocation() {
+    migrateLegacyHash();
+    const cleaned = (location.pathname || "/").replace(/\/+$/, "") || "/";
+    const parts = cleaned.split("/").filter(Boolean).map(p => {
+      try {
+        return decodeURIComponent(p);
+      } catch {
+        return p;
+      }
+    });
+    const head = (parts[0] || "").toLowerCase();
+    const slug = parts.slice(1).join("/") || null;
+    const params = new URLSearchParams(location.search);
+
+    if ((head === "post" || head === "item") && slug) {
+      return { section: "post", slug, params };
     }
+    if (head === "play" && slug) {
+      return { section: "play", slug, params };
+    }
+    if (head === "feed" || head === "posts" || head === "bookmarks") {
+      return { section: "feed", slug: null, params };
+    }
+    if (head === "experiments") {
+      params.set("source", "experiments");
+      return { section: "feed", slug: null, params };
+    }
+    if (head === "music") {
+      params.set("source", "music");
+      return { section: "feed", slug: null, params };
+    }
+    return { section: "overview", slug: null, params };
+  }
+
+  function applyRoute({ scrollTop = true } = {}) {
+    const { section, slug, params } = parseLocation();
+    const visibleView = section === "play" ? "feed" : section;
+
+    for (const [key, el] of Object.entries(views)) {
+      el.hidden = key !== visibleView;
+    }
+
+    const activeNav = visibleView === "post" ? "feed" : visibleView;
+    navLinks.forEach(link => {
+      if (link.dataset.nav === activeNav) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
+
+    if (canonicalEl) {
+      const cleanPath = (location.pathname || "/").replace(/\/+$/, "") || "/";
+      canonicalEl.setAttribute("href", `https://aliyalcinkaya.com${cleanPath}`);
+    }
+
+    if (onRoute) onRoute(section, slug, params);
+    if (scrollTop && section !== "play") {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+  }
+
+  function navigate(section, slug = null, { replace = false, query = "", scrollTop = true } = {}) {
+    const targetUrl = buildRoutePath(section, slug, query);
+    const currentUrl = `${location.pathname}${location.search}`;
+    if (currentUrl !== targetUrl || location.hash) {
+      if (replace) history.replaceState(null, "", targetUrl);
+      else history.pushState(null, "", targetUrl);
+    }
+    applyRoute({ scrollTop });
   }
 
   document.addEventListener("click", e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
     const trigger = e.target.closest("[data-nav]");
     if (!trigger) return;
     e.preventDefault();
     navigate(trigger.dataset.nav);
   });
 
-  window.addEventListener("hashchange", applyHash);
-  return { navigate, applyHash };
+  window.addEventListener("popstate", () => applyRoute({ scrollTop: false }));
+  window.addEventListener("hashchange", () => applyRoute({ scrollTop: true }));
+  return { navigate, applyRoute };
 }
 
 async function loadJson(path) {
@@ -292,15 +347,15 @@ async function boot() {
   initTheme();
   initTooltips();
   initOutboundTracking();
-  const { openModal } = initModal();
+  const { openModal, closeModal } = initModal();
 
   const player = initPlayerWidget({ openModal });
 
   const [portfolio, experiments, bookmarks, gh] = await Promise.all([
-    loadJson("data/portfolio.json"),
-    loadJson("data/experiments.json"),
-    loadJson("data/bookmarks.json"),
-    loadJson("data/github-stats.json"),
+    loadJson("/data/portfolio.json"),
+    loadJson("/data/experiments.json"),
+    loadJson("/data/bookmarks.json"),
+    loadJson("/data/github-stats.json"),
   ]);
 
   if (portfolio) renderPortfolio(portfolio);
@@ -308,16 +363,28 @@ async function boot() {
 
   let feedApi;
   const router = createRouter({
-    onRoute: (section, slug, presetSource) => {
+    onRoute: (section, slug, params) => {
       if (!feedApi) return;
       let pageTitle = "Ali Yalcin Kaya";
-      if (section === "post" && slug) {
-        const item = feedApi.renderPostDetail(slug);
-        if (item?.title) pageTitle = `${item.title} · Ali Yalcin Kaya`;
-      } else if (section === "feed") {
-        pageTitle = "Feed · Ali Yalcin Kaya";
-        if (presetSource) feedApi.filterBySource(presetSource);
+
+      if (section === "play" && slug) {
+        const exp = feedApi.openPlayableBySlug(slug);
+        if (exp?.title) {
+          pageTitle = `${exp.title} · Ali Yalcin Kaya`;
+        } else {
+          pageTitle = "Feed · Ali Yalcin Kaya";
+        }
+      } else {
+        closeModal({ silent: true });
+        if (section === "post" && slug) {
+          const item = feedApi.renderPostDetail(slug);
+          if (item?.title) pageTitle = `${item.title} · Ali Yalcin Kaya`;
+        } else if (section === "feed") {
+          pageTitle = "Feed · Ali Yalcin Kaya";
+          feedApi.applyQueryParams(params);
+        }
       }
+
       document.title = pageTitle;
       trackPageView({ section, slug, title: pageTitle });
     },
@@ -331,7 +398,7 @@ async function boot() {
     navigate: router.navigate,
   });
 
-  router.applyHash();
+  router.applyRoute();
 }
 
 boot();

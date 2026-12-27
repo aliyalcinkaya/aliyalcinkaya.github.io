@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <base href="/">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='5' fill='%23171614'/><text x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f5ef' font-family='sans-serif' font-weight='700' font-size='14'>YK</text></svg>">
   <title>Ali Yalcin Kaya</title>
   <meta name="description" content="Personal site of Ali Yalcin Kaya — founder of Vendo Data, Growth Analytics Marketing, GAM.so, and Piri Red. Open source, shipping velocity, bookmarks, and original music.">
@@ -15,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="/site.css">
   <!-- Vendo Web Tracking (Company HQ) -->
   <script>
     (function(w,d,s,e,l,k){w['VendoObject']=e;w[e]=w[e]||function(){
@@ -80,10 +81,10 @@
   <header class="site-header">
     <div class="header-inner">
       <div class="header-left">
-        <a class="brand-wordmark" href="#overview" data-nav="overview" aria-label="Ali Yalcin Kaya home">YK</a>
+        <a class="brand-wordmark" href="/" data-nav="overview" aria-label="Ali Yalcin Kaya home">YK</a>
         <nav class="segmented-nav" aria-label="Primary navigation">
-          <button class="nav-pill" type="button" data-nav="overview" aria-current="page">Overview</button>
-          <button class="nav-pill" type="button" data-nav="feed">Feed</button>
+          <a class="nav-pill" href="/" data-nav="overview" aria-current="page">Overview</a>
+          <a class="nav-pill" href="/feed" data-nav="feed">Feed</a>
         </nav>
       </div>
       <div class="header-right">
@@ -309,7 +310,7 @@
     <!-- ==================== DEDICATED POST / ITEM DETAIL PAGE ==================== -->
     <section id="view-post-detail" class="post-detail-shell" aria-label="Item detail" hidden>
       <div class="post-detail-topbar">
-        <button class="btn" type="button" data-nav="feed">← Back to Feed</button>
+        <a class="btn" href="/feed" data-nav="feed">← Back to Feed</a>
         <a id="post-detail-source-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer" hidden>Open original ↗</a>
       </div>
       <article id="post-detail-article" class="card post-detail-card"></article>
@@ -343,6 +344,6 @@
 
   <div id="chart-tooltip" class="chart-tooltip" hidden></div>
 
-  <script type="module" src="js/app.js"></script>
+  <script type="module" src="/js/app.js"></script>
 </body>
 </html>

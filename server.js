@@ -134,7 +134,7 @@ const files = new Set([
   "/robots.txt",
   "/sitemap.xml",
 ]);
-const allowedPrefixes = ["/assets/", "/js/", "/data/", "/experiments/"];
+const allowedPrefixes = ["/assets/", "/js/", "/data/", "/experiments/", "/feed", "/post/", "/play/"];
 const staticFiles = sirv(root, { dev: true, dotfiles: false });
 const notFound = res => sendJson(res, 404, { error: "Not found" });
 
@@ -151,7 +151,18 @@ const server = createServer(async (req, res) => {
         res.setHeader("Accept-Ranges", "bytes");
         res.setHeader("Cache-Control", "public, max-age=3600");
       }
-      return staticFiles(req, res, () => notFound(res));
+      const isSpaRoute =
+        pathname === "/feed" ||
+        pathname === "/feed/" ||
+        pathname.startsWith("/post/") ||
+        pathname.startsWith("/play/");
+      return staticFiles(req, res, () => {
+        if (isSpaRoute) {
+          req.url = "/index.html";
+          return staticFiles(req, res, () => notFound(res));
+        }
+        return notFound(res);
+      });
     }
     notFound(res);
   } catch (error) {
